@@ -1,6 +1,11 @@
 # 全球车市看板 · Auto Market Board
 
+[![daily-update](https://github.com/tindoreal-commits/auto-market-board/actions/workflows/daily.yml/badge.svg)](https://github.com/tindoreal-commits/auto-market-board/actions/workflows/daily.yml)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 51 个国家的车型价格与销量、中国品牌海外份额、出口关税与工厂情报、逐条真实车源，压进**一个可离线打开的单文件 HTML**，外加一份 8 表 Excel。
+
+仓库：**https://github.com/tindoreal-commits/auto-market-board**
 
 ![车型查价](docs/lookup.png)
 
@@ -14,8 +19,10 @@
 ## 安装（作为 DSH Skill）
 
 ```bash
-git clone https://github.com/<you>/auto-market-board.git ~/.dsh/skills/auto-market-board
+git clone https://github.com/tindoreal-commits/auto-market-board.git ~/.dsh/skills/auto-market-board
 ```
+
+或直接下载 HTML 看板：`全球车市看板.html`（克隆后双击即开，无网络请求）。
 
 之后在会话里说「刷新车市看板」「查一下 Corolla 在智利的价格」，skill 会被按需加载。
 
