@@ -1,0 +1,576 @@
+{
+ "countries": [
+  {
+   "code": "GB",
+   "name_zh": "英国",
+   "currency": "GBP",
+   "market_note": "年销约190万辆，SUV主导；Puma与Jaecoo 7争冠，中国品牌快速上位，纯电受ZEV令左右。",
+   "models": [
+    {
+     "name": "Ford Puma",
+     "name_zh": "福特 Puma",
+     "segment": "SUV",
+     "price_local": 27145,
+     "price_basis": "new",
+     "price_note": "Titanium 1.0 mHEV 起售 OTR",
+     "sales": 46295,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://fullcarchecks.co.uk/blog/uk-best-selling-cars"
+    },
+    {
+     "name": "Jaecoo 7",
+     "name_zh": "Jaecoo 7（奇瑞子品牌）",
+     "segment": "SUV",
+     "price_local": 29210,
+     "price_basis": "new",
+     "price_note": "1.6T 汽油起售 OTR 2026款",
+     "sales": 42885,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://jaecoo.co.uk/news/jaecoo-7-car-dealer-power-awards-2026/"
+    },
+    {
+     "name": "Kia Sportage",
+     "name_zh": "起亚狮跑",
+     "segment": "SUV",
+     "price_local": 30885,
+     "price_basis": "new",
+     "price_note": "Pure 1.6 T-GDi 147 手动起售",
+     "sales": 37085,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.kia.com/uk/new-cars/sportage-navigation-test/pricing/"
+    },
+    {
+     "name": "Nissan Qashqai",
+     "name_zh": "日产逍客",
+     "segment": "SUV",
+     "price_local": 34385,
+     "price_basis": "new",
+     "price_note": "1.5 e-Power Acenta Premium 起售",
+     "sales": 35502,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.carwow.co.uk/nissan/qashqai"
+    },
+    {
+     "name": "Volkswagen Golf",
+     "name_zh": "大众高尔夫",
+     "segment": "C",
+     "price_local": 28910,
+     "price_basis": "new",
+     "price_note": "Life 1.5 TSI 起售",
+     "sales": 26702,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.carwow.co.uk/volkswagen/golf/news/10927/which-volkswagen-golf-should-you-buy-jamie-edkins"
+    },
+    {
+     "name": "Vauxhall Corsa",
+     "name_zh": "沃克斯豪尔 Corsa",
+     "segment": "B",
+     "price_local": 21595,
+     "price_basis": "new",
+     "price_note": "1.2 Turbo Design 指导价，终端折扣大",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.topgear.com/car-reviews/corsa/specs"
+    }
+   ],
+   "news": [
+    {
+     "title": "英国预算案确认电动车按英里征税 3p",
+     "source": "TransportXtra",
+     "date": "2026-10-28",
+     "url": "https://www.transportxtra.com/publications/evolution/news/82081/new-eved-tariff-plans-confirmed",
+     "tag": "政策",
+     "summary": "2028年起纯电3p/英里、插混1.5p，填补燃油税缺口。"
+    },
+    {
+     "title": "英国启动 ZEV 强制令修订，拟放宽纯电占比",
+     "source": "中国汽车报网",
+     "date": "2026-09-07",
+     "url": "http://www.cnautonews.com/shendu/2026/09/07/detail_20260907393147.html",
+     "tag": "政策",
+     "summary": "新首相7月启动修订，或下调目标、延后达标时间。"
+    },
+    {
+     "title": "英国10月新车注册15.27万辆，同比增5.4%",
+     "source": "Full Car Checks / SMMT",
+     "date": "2026-11-11",
+     "url": "https://fullcarchecks.co.uk/blog/uk-best-selling-cars",
+     "tag": "市场",
+     "summary": "车队需求支撑增长，纯电与插混份额继续上升。"
+    },
+    {
+     "title": "欧盟新规或让英国免于中国车关税",
+     "source": "NFDA",
+     "date": "2026-11-27",
+     "url": "https://nfda-uk.co.uk/eu-presidents-plan-could-let-uk-avoid-tariffs-on-chinese-cars/",
+     "tag": "产业",
+     "summary": "折中方案拟给英国“伙伴”地位，12月部长级审议。"
+    },
+    {
+     "title": "英国 ZEV 配额修订案拟年底前公布",
+     "source": "AM Online",
+     "date": "2026-12-02",
+     "url": "https://www.am-online.com/news/government-targets-year-end-announcement-on-revised-zev-mandate",
+     "tag": "政策",
+     "summary": "2026 年车企零排放目标 33%，修订或放宽"
+    },
+    {
+     "title": "奥迪英国总经理呼吁 2030 电动目标从 80% 降至 60%",
+     "source": "Electrifying.com",
+     "date": "2026-12-04",
+     "url": "https://www.electrifying.com/blog/article/cut-ev-targets-says-audi-uk-boss",
+     "tag": "政策",
+     "summary": "称无家充人群难达标，政府年底前回应 ZEV 咨询"
+    },
+    {
+     "title": "英国预计将迎中国电动车价格战",
+     "source": "Kosmo / The Guardian",
+     "date": "2026-12-06",
+     "url": "https://www.kosmo.com.my/2026/12/06/britain-dijangka-berdepan-perang-harga-ev-china/",
+     "tag": "市场",
+     "summary": "新品牌涌入或压低整体车价，触发 EV 价格战"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SMMT",
+     "url": "https://www.smmt.co.uk/"
+    },
+    {
+     "name": "Carwow",
+     "url": "https://www.carwow.co.uk/"
+    },
+    {
+     "name": "Parkers",
+     "url": "https://www.parkers.co.uk/"
+    },
+    {
+     "name": "Ford UK",
+     "url": "https://www.ford.co.uk/cars/puma"
+    },
+    {
+     "name": "Top Gear",
+     "url": "https://www.topgear.com/car-reviews/corsa/specs"
+    }
+   ]
+  },
+  {
+   "code": "PL",
+   "name_zh": "波兰",
+   "currency": "PLN",
+   "market_note": "年销约55万辆，Corolla与Octavia领跑，企业批量注册占比高，中国品牌份额约15%。",
+   "models": [
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "C",
+     "price_local": 114100,
+     "price_basis": "new",
+     "price_note": "1.8 Hybrid 2026款促销起售价",
+     "sales": 19981,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://toyota-bialapodlaska.com.pl/swiat-toyoty/nowosci/toyota-corolla-dostepna-w-specjalnej-ofercie-z-rabatem-12-500-zl"
+    },
+    {
+     "name": "Škoda Octavia",
+     "name_zh": "斯柯达明锐",
+     "segment": "C",
+     "price_local": 97300,
+     "price_basis": "new",
+     "price_note": "1.5 TSI Essence 115KM liftback",
+     "sales": 18232,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://moto.pl/MotoPL/7,88389,33062323,nowy-samochod-prosto-z-salonu-oto-co-kupuja-polacy-najnowszy.html"
+    },
+    {
+     "name": "Kia Sportage",
+     "name_zh": "起亚狮跑",
+     "segment": "SUV",
+     "price_local": 123900,
+     "price_basis": "new",
+     "price_note": "1.6 T-GDI 150KM M 前驱手动",
+     "sales": 14147,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.kia.com/pl/dealers/landcar/sprzedaz/promocje/oferta/2026/nowy-sportage/"
+    },
+    {
+     "name": "Hyundai Tucson",
+     "name_zh": "现代途胜",
+     "segment": "SUV",
+     "price_local": 109400,
+     "price_basis": "new",
+     "price_note": "1.6 T-GDI 150KM 促销价，指导价更高",
+     "sales": 10924,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.tvp.pl/moto/wiadomosci/to-dlatego-polacy-wykupuja-hyundaie-tucsony-duzy-suv-kosztuje-109-400-zl,96288569"
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "name_zh": "丰田 Yaris Cross",
+     "segment": "SUV",
+     "price_local": 105300,
+     "price_basis": "new",
+     "price_note": "1.5 Hybrid 含优惠起售价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.toyotanews.eu/pl/aktualnosci/4548-item-dni-otwarte-nowej-toyoty-yaris-cross-bestseller-segmentu-b-suv-z-odswiezonym-designem-i-wydajna-hybryda"
+    },
+    {
+     "name": "Toyota C-HR",
+     "name_zh": "丰田 C-HR",
+     "segment": "SUV",
+     "price_local": 161400,
+     "price_basis": "new",
+     "price_note": "1.8 Hybrid Style 指导价，另有折扣",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.superauto.pl/tani-leasing/toyota-c-hr-style-1-8-hybrid-140km-329385"
+    }
+   ],
+   "news": [
+    {
+     "title": "波兰10月新车注册创纪录，电动车占6.1%",
+     "source": "Otomoto",
+     "date": "2026-11-03",
+     "url": "https://www.otomoto.pl/news/na-rynku-szokujace-zmiany-udzial-chinskich-marek-spada",
+     "tag": "市场",
+     "summary": "中国品牌份额13.5%，纯电占比回落。"
+    },
+    {
+     "title": "丰田波兰下调卡罗拉价格，最高优惠1.25万兹罗提",
+     "source": "Toyota 经销商",
+     "date": "2026-09-01",
+     "url": "https://toyota-bialapodlaska.com.pl/swiat-toyoty/nowosci/toyota-corolla-dostepna-w-specjalnej-ofercie-z-rabatem-12-500-zl",
+     "tag": "市场",
+     "summary": "2026款混动卡罗拉起售11.41万兹罗提，全系三厢两厢旅行。"
+    },
+    {
+     "title": "波兰9月新车注册同比增6.0%（ACEA）",
+     "source": "PAP Biznes",
+     "date": "2026-11-24",
+     "url": "https://biznes.pap.pl/wiadomosci/przemysl/liczba-nowo-zarejestrowanych-w-polsce-samochodow-w-x-wzrosla-o-60-proc-rdr-acea",
+     "tag": "市场",
+     "summary": "连续多月同比增长，全年销量有望创新高。"
+    },
+    {
+     "title": "中国品牌占波兰新车15.6%，增速趋缓",
+     "source": "Polska Izba Motoryzacji",
+     "date": "2026-10-07",
+     "url": "https://www.pim.pl/artykul/16749/europa-o-wlos-za-chinami-w-wyscigu-o-auta-elektryczne-przewaga-stopniala-do-1-pkt-proc",
+     "tag": "产业",
+     "summary": "9月为连续第八个月同比增长，中国品牌份额仍升。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Otomoto",
+     "url": "https://www.otomoto.pl/"
+    },
+    {
+     "name": "IBRM Samar",
+     "url": "https://www.samar.pl/"
+    },
+    {
+     "name": "Polska Izba Motoryzacji (PZPM)",
+     "url": "https://pim.pl/"
+    },
+    {
+     "name": "Autocentrum",
+     "url": "https://www.autocentrum.pl/"
+    },
+    {
+     "name": "Kia Polska",
+     "url": "https://www.kia.com/pl/"
+    },
+    {
+     "name": "Toyota Polska",
+     "url": "https://www.toyota.pl/"
+    }
+   ]
+  },
+  {
+   "code": "HU",
+   "name_zh": "匈牙利",
+   "currency": "HUF",
+   "market_note": "年销约16万辆，Octavia长期第一，丰田三款进前六，Suzuki本地生产但份额下滑。",
+   "models": [
+    {
+     "name": "Škoda Octavia",
+     "name_zh": "斯柯达明锐",
+     "segment": "C",
+     "price_local": 10806580,
+     "price_basis": "new",
+     "price_note": "Octavia Combi Joy 1.5 TSI 2026款",
+     "sales": 5945,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://azonnalelviheto.skoda.hu/d-4904/search/car-sheet/C-2026-0135588-HU"
+    },
+    {
+     "name": "Hyundai Tucson",
+     "name_zh": "现代途胜",
+     "segment": "SUV",
+     "price_local": 8999000,
+     "price_basis": "new",
+     "price_note": "Comfort 1.6 T-GDi 150LE 库存促销价",
+     "sales": 2978,
+     "sales_period": "2026 YTD",
+     "conf": "C",
+     "source": "https://carnet.hu/hyundai/akciok-2/hyundai-tucson-keszletrol"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "C",
+     "price_local": 9280000,
+     "price_basis": "new",
+     "price_note": "Sedan 1.8 Hybrid Comfort e-CVT",
+     "sales": 2816,
+     "sales_period": "2026 YTD",
+     "conf": "C",
+     "source": "https://toyotaszalonautok.hu/ajanlatok/additional/hybrid"
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "name_zh": "丰田 Yaris Cross",
+     "segment": "SUV",
+     "price_local": 9470000,
+     "price_basis": "new",
+     "price_note": "1.5 Hybrid 优惠起售价（降40万）",
+     "sales": 2633,
+     "sales_period": "2026 YTD",
+     "conf": "C",
+     "source": "https://www.carnet.hu/toyota/akciok-2/vadonatuj-toyota-yaris-cross"
+    },
+    {
+     "name": "Dacia Duster",
+     "name_zh": "达契亚 Duster",
+     "segment": "SUV",
+     "price_local": 6599000,
+     "price_basis": "new",
+     "price_note": "essential Eco-G 120 起售价",
+     "sales": 2208,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://dacia.inicial.hu/"
+    },
+    {
+     "name": "Toyota C-HR",
+     "name_zh": "丰田 C-HR",
+     "segment": "SUV",
+     "price_local": 10660000,
+     "price_basis": "new",
+     "price_note": "1.8 Hybrid Comfort e-CVT 2026款",
+     "sales": 1958,
+     "sales_period": "2026 YTD",
+     "conf": "C",
+     "source": "https://toyotaminositetthasznalt.hu/ajanlatok/dealers/"
+    }
+   ],
+   "news": [
+    {
+     "title": "匈牙利1–9月新车12.5万辆，同比增10.6%",
+     "source": "Infostart",
+     "date": "2026-10-12",
+     "url": "https://infostart.hu/auto/2026/10/12/a-legnepszerubb-automarka-magyarorszagon-nem-kinai",
+     "tag": "市场",
+     "summary": "丰田为最畅销品牌，市场基本恢复至疫情前水平。"
+    },
+    {
+     "title": "中国品牌上位、Suzuki 份额下滑",
+     "source": "Pénzcentrum",
+     "date": "2026-10-05",
+     "url": "https://www.penzcentrum.hu/auto/20261005/visszaesoben-a-suzuki-nagyon-jonnek-fel-a-kinaiak-ki-nem-talalod-melyik-magyarorszag-kedvenc-autoja-2026-ban-1206669",
+     "tag": "市场",
+     "summary": "Octavia领跑，丰田三款车型进入前六。"
+    },
+    {
+     "title": "Suzuki 埃斯泰尔戈姆工厂追加投资产电动车",
+     "source": "TAITRA",
+     "date": "2026-07-31",
+     "url": "https://www.taitra.org.tw/News_Content.aspx?n=104&s=202591",
+     "tag": "产业",
+     "summary": "约400亿日元，含纯电车型与电池包产线。"
+    },
+    {
+     "title": "Fót 经销商单台新车让利5800万福林",
+     "source": "Vezess",
+     "date": "2026-09-05",
+     "url": "https://www.vezess.hu/magazin/2026/09/05/58-millio-forint-kedvezmenyt-adnak-egy-uj-autora-foton/",
+     "tag": "市场",
+     "summary": "高端库存车大幅折让，反映年底清库压力。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Autószektor",
+     "url": "https://www.autoszektor.hu/"
+    },
+    {
+     "name": "Carnet.hu",
+     "url": "https://carnet.hu/"
+    },
+    {
+     "name": "Toyota Szalonautók",
+     "url": "https://toyotaszalonautok.hu/"
+    },
+    {
+     "name": "Infostart",
+     "url": "https://infostart.hu/"
+    },
+    {
+     "name": "Dacia (ICL Autó)",
+     "url": "https://dacia.inicial.hu/"
+    }
+   ]
+  },
+  {
+   "code": "RS",
+   "name_zh": "塞尔维亚",
+   "currency": "EUR",
+   "market_note": "年销约4万辆，Škoda品牌第一、Octavia最畅销，混动近半，BYD等中国品牌快速进入。",
+   "models": [
+    {
+     "name": "Škoda Octavia",
+     "name_zh": "斯柯达明锐",
+     "segment": "C",
+     "price_local": 22490,
+     "price_basis": "new",
+     "price_note": "起售价，0%利率分期促销",
+     "sales": 1313,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.skoda-auto.rs/promotions/promotion-detail/octavia-lizing-ponuda"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "C",
+     "price_local": 19990,
+     "price_basis": "new",
+     "price_note": "Sedan 1.5 汽油起售价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://salonautomobila.rs/najjeftiniji-novi-automobili"
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "name_zh": "丰田 Yaris Cross",
+     "segment": "SUV",
+     "price_local": 24990,
+     "price_basis": "new",
+     "price_note": "1.5 HEV 起售价，0%利率",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://autoblog.rs/blog/auto/domace-trziste/stranica/4"
+    },
+    {
+     "name": "Škoda Scala",
+     "name_zh": "斯柯达 Scala",
+     "segment": "C",
+     "price_local": 17200,
+     "price_basis": "new",
+     "price_note": "起售价，2026车展优惠",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.automotorevija.rs/rubrike/sajamska-ponuda-skoda-popusti-automobili"
+    },
+    {
+     "name": "Škoda Kamiq",
+     "name_zh": "斯柯达 Kamiq",
+     "segment": "SUV",
+     "price_local": 17990,
+     "price_basis": "new",
+     "price_note": "起售价，车展优惠价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.automotorevija.rs/rubrike/sajamska-ponuda-skoda-popusti-automobili"
+    },
+    {
+     "name": "Fiat Grande Panda",
+     "name_zh": "菲亚特 Grande Panda",
+     "segment": "B",
+     "price_local": 15490,
+     "price_basis": "new",
+     "price_note": "1.2 汽油版起售价，克拉古耶瓦茨产",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.vesti.rs/Fiat/Fiat-Grande-Panda-od-15-490-evra.html"
+    }
+   ],
+   "news": [
+    {
+     "title": "塞尔维亚新车市场爆发，Škoda领跑、BYD第三",
+     "source": "Dnevnik",
+     "date": "2026-10-08",
+     "url": "https://www.dnevnik.rs/biznis/najnovije-vesti/auto-trziste-srbiji-dozivelo-pravi-bum-prodaja-novih-vozila-porasla-hibridi-sve-vise-osvajaju-vozace-2026-10-08",
+     "tag": "市场",
+     "summary": "前9月Škoda 5819辆、丰田3905、BYD 1499。"
+    },
+    {
+     "title": "混动占塞尔维亚新车近45%，首超汽油",
+     "source": "Blic",
+     "date": "2026-10-17",
+     "url": "https://www.blic.rs/biznis/vesti/hibridi-najprodavaniji-medju-novim-automobilima-u-srbiji/1v1t5rz",
+     "tag": "电动化",
+     "summary": "柴油份额持续萎缩，混动成首选动力形式。"
+    },
+    {
+     "title": "塞尔维亚电动车补贴申请延至12月1日",
+     "source": "Dnevnik",
+     "date": "2026-09-11",
+     "url": "https://www.dnevnik.rs/lat/biznis/novcanik/stize-5-000-evra-za-kupovinu-elektricnog-auta-rok-produzen-do-decembra-evo-ko-moze-da-dobi-novac-2026-09-11",
+     "tag": "政策",
+     "summary": "单车补贴最高5000欧元，仅限纯电新车。"
+    },
+    {
+     "title": "审计署：15亿第纳尔电动车补贴成效有限",
+     "source": "Bloomberg Adria",
+     "date": "2026-11-22",
+     "url": "https://rs.bloombergadria.com/green/zelena-tehnologija/117604/elektricni-automobili-drzava-dala-15-milijardi-dinara-za-ev-ali-rezultati-izostaju/news",
+     "tag": "政策",
+     "summary": "DRI指补贴拉动不足，建议调整发放机制。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Polovni automobili",
+     "url": "https://www.polovniautomobili.com/"
+    },
+    {
+     "name": "SalonAutomobila.rs",
+     "url": "https://salonautomobila.rs/"
+    },
+    {
+     "name": "Auto Pijaca",
+     "url": "https://autopijac.rs/"
+    },
+    {
+     "name": "Dnevnik",
+     "url": "https://www.dnevnik.rs/"
+    },
+    {
+     "name": "Škoda Srbija",
+     "url": "https://www.skoda-auto.rs/"
+    }
+   ]
+  }
+ ]
+}

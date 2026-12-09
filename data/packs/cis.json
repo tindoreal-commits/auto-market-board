@@ -1,0 +1,730 @@
+{
+ "countries": [
+  {
+   "code": "RU",
+   "name_zh": "俄罗斯",
+   "currency": "RUB",
+   "market_note": "10月销13.29万辆同比-19.8%，中国品牌占前15中8席；报废税2027年再涨10-20%。",
+   "models": [
+    {
+     "name": "Lada Granta",
+     "name_zh": "拉达Granta",
+     "segment": "紧凑型轿车",
+     "price_local": 850000,
+     "price_basis": "new",
+     "price_note": "2026款官方起售价",
+     "sales": 11594,
+     "sales_period": "2026-10",
+     "conf": "A",
+     "source": "https://auto.drom.ru/togliatti/lada/granta/year-2026/compl562034/new/"
+    },
+    {
+     "name": "Lada Vesta",
+     "name_zh": "拉达Vesta",
+     "segment": "紧凑型轿车",
+     "price_local": 1581000,
+     "price_basis": "new",
+     "price_note": "2026款起售价",
+     "sales": 4956,
+     "sales_period": "2026-10",
+     "conf": "A",
+     "source": "https://rg.ru/2026/02/10/kakie-novinki-poiavilis-na-avtomobilnom-rynke-rossii-v-ianvare.html"
+    },
+    {
+     "name": "Lada Iskra",
+     "name_zh": "拉达Iskra",
+     "segment": "紧凑型轿车",
+     "price_local": 1277000,
+     "price_basis": "new",
+     "price_note": "官方起售价",
+     "sales": 3567,
+     "sales_period": "2026-10",
+     "conf": "A",
+     "source": "https://www.autonews.ru/news/695370a79a7947f6e6491c26"
+    },
+    {
+     "name": "Haval Jolion",
+     "name_zh": "哈弗Jolion",
+     "segment": "紧凑型SUV",
+     "price_local": 2050000,
+     "price_basis": "new",
+     "price_note": "2026款起售价",
+     "sales": 7102,
+     "sales_period": "2026-10",
+     "conf": "B",
+     "source": "https://carsweek.ru/news/News_in_the_world/1293272/"
+    },
+    {
+     "name": "Chery Tiggo 7 Pro",
+     "name_zh": "奇瑞瑞虎7 Pro",
+     "segment": "紧凑型SUV",
+     "price_local": 2259000,
+     "price_basis": "new",
+     "price_note": "入门版经销商价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://ngs.ru/text/auto/2026/05/26/76440680/"
+    },
+    {
+     "name": "Tenet T7",
+     "name_zh": "Tenet T7",
+     "segment": "紧凑型SUV",
+     "price_local": 1892500,
+     "price_basis": "new",
+     "price_note": "经销商起售价",
+     "sales": 6337,
+     "sales_period": "2026-10",
+     "conf": "B",
+     "source": "https://www.avtogermes.ru/sale/new/tenet/t7/"
+    }
+   ],
+   "news": [
+    {
+     "title": "俄11月新车销量10.94万辆，同比降14.5%",
+     "source": "Известия/Автостат",
+     "date": "2026-12-03",
+     "url": "https://iz.ru/2212221/2026-12-03/prodazhi-novykh-legkovykh-avto-v-rf-snizilis-na-15-v-noiabre",
+     "tag": "市场",
+     "summary": "环比降17.7%，为5月以来最低，10月曾为年内最佳"
+    },
+    {
+     "title": "11月车市疲软，Tenet增37.6%、Changan增48.1%",
+     "source": "Автоновости дня",
+     "date": "2026-12-03",
+     "url": "https://avtonovostidnya.ru/news/427288",
+     "tag": "市场",
+     "summary": "Tenet升至品牌第三13.6万辆，中国品牌逆势增长"
+    },
+    {
+     "title": "俄报废税2027年起再涨10-20%，个人优惠收紧",
+     "source": "BFM.ru",
+     "date": "2026-11-10",
+     "url": "https://www.bfm.ru/news/618802",
+     "tag": "政策",
+     "summary": "工贸部拟改算法，160马力以上车型涨幅最大"
+    },
+    {
+     "title": "俄本土品牌份额跌至44%，中国品牌占前15中8席",
+     "source": "За рулем",
+     "date": "2026-11-17",
+     "url": "https://www.zr.ru/content/news/988592-analitiki-raskryli-prichinu-sok/",
+     "tag": "产业",
+     "summary": "Lada、Moskvich失补贴，Tenet等中国平台品牌上位"
+    },
+    {
+     "title": "俄罗斯 11 月新车销量 10.94 万辆，同比降 14.5%",
+     "source": "Autostat / Autonews",
+     "date": "2026-12-03",
+     "url": "https://www.autonews.ru/news/6b12fab3315f3e6684db38ce",
+     "tag": "市场",
+     "summary": "环比降 17.7%，1–11 月累计 121 万辆"
+    }
+   ],
+   "sources": [
+    "https://auto.drom.ru/",
+    "https://auto.ru/",
+    "https://www.autostat.ru/",
+    "https://www.autonews.ru/",
+    "https://autoreview.ru/"
+   ]
+  },
+  {
+   "code": "BY",
+   "name_zh": "白俄罗斯",
+   "currency": "BYN",
+   "market_note": "Belgee+Geely占新车销量60%以上，中国/白俄组装主导；电动车月销约3400辆。",
+   "models": [
+    {
+     "name": "Belgee X50+",
+     "name_zh": "Belgee X50+",
+     "segment": "紧凑型SUV",
+     "price_local": 57900,
+     "price_basis": "new",
+     "price_note": "含置换优惠起售",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://belgee.by/models/x70-new"
+    },
+    {
+     "name": "Belgee X50",
+     "name_zh": "Belgee X50",
+     "segment": "小型SUV",
+     "price_local": 54900,
+     "price_basis": "new",
+     "price_note": "含置换优惠起售",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://auto.onliner.by/2026/09/17/testiruem-novinku-ot-belgee-teper-eto-samyj-deshevyj-krossover-v-linejke"
+    },
+    {
+     "name": "Belgee S50",
+     "name_zh": "Belgee S50",
+     "segment": "紧凑型轿车",
+     "price_local": 45900,
+     "price_basis": "new",
+     "price_note": "置换优惠价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://belgee.by/models/x70-new"
+    },
+    {
+     "name": "Lada Vesta",
+     "name_zh": "拉达Vesta",
+     "segment": "紧凑型轿车",
+     "price_local": 39900,
+     "price_basis": "new",
+     "price_note": "9月起降价起售",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://lada-dabracar.by/all-news/lada-snizhaet-ceny-vesta-i-iskra-ot-39900-byn"
+    },
+    {
+     "name": "Lada Iskra",
+     "name_zh": "拉达Iskra",
+     "segment": "紧凑型轿车",
+     "price_local": 39900,
+     "price_basis": "new",
+     "price_note": "降价后起售",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://lada-dabracar.by/all-news/lada-snizhaet-ceny-vesta-i-iskra-ot-39900-byn"
+    },
+    {
+     "name": "Geely EX2",
+     "name_zh": "吉利EX2",
+     "segment": "小型纯电SUV",
+     "price_local": 44900,
+     "price_basis": "new",
+     "price_note": "当地售价区间下限",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.zr.ru/content/news/988474-41-l.s.-v-dokumentakh-i-395-km/"
+    }
+   ],
+   "news": [
+    {
+     "title": "白俄10月新车销量近1万辆，同比增49%",
+     "source": "БелТА/БАА",
+     "date": "2026-11-04",
+     "url": "https://belta.by/economics/view/v-belarusi-v-oktjabre-vyrosli-prodazhi-novyh-legkovyh-avto-809311-2026/",
+     "tag": "市场",
+     "summary": "环比增2%，市场回到稳定区间"
+    },
+    {
+     "title": "Belgee与Geely合计占白俄市场逾60%",
+     "source": "Myfin.by",
+     "date": "2026-11-04",
+     "url": "https://myfin.by/article/avto/rynok-novyh-avto-v-rb-vernulsa-k-rostu-60-prodaz-obespecili-dva-brenda-49591",
+     "tag": "市场",
+     "summary": "两品牌年内累计超4.5万辆，电动车月销约3400辆"
+    },
+    {
+     "title": "Lada Vesta与Iskra在白俄降至39900卢布起",
+     "source": "Lada官方经销商",
+     "date": "2026-09-17",
+     "url": "https://lada-dabracar.by/all-news/lada-snizhaet-ceny-vesta-i-iskra-ot-39900-byn",
+     "tag": "市场",
+     "summary": "Vesta由46900降至39900，降幅7000白俄卢布"
+    },
+    {
+     "title": "Belgee累计产量达20万辆",
+     "source": "ABW.BY",
+     "date": "2026-07-30",
+     "url": "https://abw.by/news/rb/2026/07/30/v-belarusi-sobrali-200-tysyach-avtomobilei-belgee-kakaya-model--ubileinaya",
+     "tag": "产业",
+     "summary": "鲍里索夫工厂下线第20万辆，X50系列为主力"
+    }
+   ],
+   "sources": [
+    "https://abw.by/",
+    "https://auto.onliner.by/",
+    "https://belgee.by/",
+    "https://belta.by/",
+    "https://myfin.by/"
+   ]
+  },
+  {
+   "code": "KZ",
+   "name_zh": "哈萨克斯坦",
+   "currency": "KZT",
+   "market_note": "9月销1.93万辆；Cobalt占Chevrolet 95%；对俄进口车报废税拟涨14.6-38.8倍。",
+   "models": [
+    {
+     "name": "Chevrolet Cobalt",
+     "name_zh": "雪佛兰Cobalt",
+     "segment": "小型轿车",
+     "price_local": 6290000,
+     "price_basis": "new",
+     "price_note": "Optimum AT起售",
+     "sales": 2906,
+     "sales_period": "2026-09",
+     "conf": "A",
+     "source": "https://kolesa.kz/cars/new/chevrolet-cobalt/"
+    },
+    {
+     "name": "Kia Sportage",
+     "name_zh": "起亚Sportage",
+     "segment": "紧凑型SUV",
+     "price_local": 16490000,
+     "price_basis": "new",
+     "price_note": "科斯塔奈本地组装起售",
+     "sales": 1187,
+     "sales_period": "2026-09",
+     "conf": "A",
+     "source": "https://avtozen.ru/v-kazahstane-startovali-prodazhi-obnovlennogo-kia-sportage-s-lokalnoj-sborkoj/"
+    },
+    {
+     "name": "Hyundai Tucson",
+     "name_zh": "现代途胜",
+     "segment": "紧凑型SUV",
+     "price_local": 11990000,
+     "price_basis": "new",
+     "price_note": "官方起售价",
+     "sales": 985,
+     "sales_period": "2026-09",
+     "conf": "A",
+     "source": "https://hyundai.kz/ru/find-a-car/crossovers/tucson-2024/specification/"
+    },
+    {
+     "name": "Hyundai Mufasa",
+     "name_zh": "现代Mufasa",
+     "segment": "紧凑型SUV",
+     "price_local": 11590000,
+     "price_basis": "new",
+     "price_note": "官方起售价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://hyundai.kz/ru/find-a-car/crossovers/mufasa-2024/design/"
+    },
+    {
+     "name": "Kia Soluto",
+     "name_zh": "起亚Soluto",
+     "segment": "小型轿车",
+     "price_local": 6490000,
+     "price_basis": "new",
+     "price_note": "Comfort起售",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://kia.com.kz/models/soluto/"
+    },
+    {
+     "name": "Chevrolet Onix",
+     "name_zh": "雪佛兰Onix",
+     "segment": "小型轿车",
+     "price_local": 6200000,
+     "price_basis": "new",
+     "price_note": "当地起售价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://kz.kursiv.media/2026-09-11/cntr-chevrolet-onix-sravnili-s-cobalt-stoit-li-svoih-deneg/"
+    }
+   ],
+   "news": [
+    {
+     "title": "哈9月新车销1.93万辆，同比增5.2%",
+     "source": "Kolesa.kz/ҚАО",
+     "date": "2026-10-21",
+     "url": "https://kolesa.kz/content/kz/news-kz/qyrkujektegi-avtonaryq-kia-sportage-uzdik-ushtikke-qajta-oraldy/",
+     "tag": "市场",
+     "summary": "前9月16.57万辆增2.6%，Cobalt占Chevrolet 95%"
+    },
+    {
+     "title": "AKAB发布9月新车分品牌分车型销量",
+     "source": "AKAB",
+     "date": "2026-10-17",
+     "url": "https://akab.kz/reports/statistika-prodazh-na-avtomobilnom-rynke-kazahstana-sentyabr-2026-g/",
+     "tag": "市场",
+     "summary": "含TOP-25车型与2025-2026对比数据"
+    },
+    {
+     "title": "哈拟对俄白进口车报废税上调14.6-38.8倍",
+     "source": "BFM.ru/ТАСС",
+     "date": "2026-11-17",
+     "url": "https://www.bfm.ru/news/600312",
+     "tag": "政策",
+     "summary": "现行约75万坚戈，俄车占进口3.7%，官方称不影响价格"
+    },
+    {
+     "title": "哈收紧灰色进口：车龄≤5年、欧5、每人每年1辆",
+     "source": "Bizmedia.kz",
+     "date": "2026-11-01",
+     "url": "https://bizmedia.kz/2026-11-01-sur-import-zhabyldy-5-zhyldan-eski-koelikke-tyjym-bagha-74-oese-me/",
+     "tag": "政策",
+     "summary": "个人进口需先缴报废税，灰色渠道成本上升"
+    }
+   ],
+   "sources": [
+    "https://kolesa.kz/",
+    "https://mycar.kz/",
+    "https://akab.kz/reports/",
+    "https://kao.kz/",
+    "https://kz.kursiv.media/"
+   ]
+  },
+  {
+   "code": "UZ",
+   "name_zh": "乌兹别克斯坦",
+   "currency": "UZS",
+   "market_note": "10月销3.62万辆同比-12%；Chevrolet份额74%、中国品牌18.4%、BYD 10.7%。",
+   "models": [
+    {
+     "name": "Chevrolet Cobalt",
+     "name_zh": "雪佛兰Cobalt",
+     "segment": "小型轿车",
+     "price_local": 156100000,
+     "price_basis": "new",
+     "price_note": "Style MCM官方价",
+     "sales": 40936,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://uz.kursiv.media/2026-04-28/uzauto-motors-otkryla-onlajn-kontrakty-na-chevrolet-cobalt-czeny/"
+    },
+    {
+     "name": "Chevrolet Damas",
+     "name_zh": "雪佛兰Damas",
+     "segment": "微型客车",
+     "price_local": 92909000,
+     "price_basis": "new",
+     "price_note": "D13起售价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://uz.kursiv.media/2026-04-07/skolko-stoyat-samye-populyarnye-avtomobili-v-uzbekistane-v-aprele-2026-goda/"
+    },
+    {
+     "name": "Chevrolet Tracker",
+     "name_zh": "雪佛兰Tracker",
+     "segment": "小型SUV",
+     "price_local": 215900000,
+     "price_basis": "new",
+     "price_note": "官方起售价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://uz.kursiv.media/2026-03-10/skolko-stoit-chevrolet-tracker-v-uzbekistane-i-rossii/"
+    },
+    {
+     "name": "Chevrolet Onix",
+     "name_zh": "雪佛兰Onix",
+     "segment": "小型轿车",
+     "price_local": 176900000,
+     "price_basis": "new",
+     "price_note": "LS MT指导价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://chevrolet.uz/ru/onix"
+    },
+    {
+     "name": "Chevrolet Nexia",
+     "name_zh": "雪佛兰Nexia",
+     "segment": "小型轿车",
+     "price_local": 120000000,
+     "price_basis": "used",
+     "price_note": "二手成交区间中值",
+     "sales": null,
+     "sales_period": null,
+     "conf": "C",
+     "source": "https://www.olx.uz/transport/legkovye-avtomobili/chevrolet/tashkent/q-nexia/"
+    },
+    {
+     "name": "Geely EX2",
+     "name_zh": "吉利EX2",
+     "segment": "小型纯电SUV",
+     "price_local": 236600000,
+     "price_basis": "new",
+     "price_note": "当地售价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.zr.ru/content/news/988474-41-l.s.-v-dokumentakh-i-395-km/"
+    }
+   ],
+   "news": [
+    {
+     "title": "乌10月新车销3.62万辆，同比降12%",
+     "source": "Kursiv Uzbekistan/AAB",
+     "date": "2026-11-17",
+     "url": "https://uz.kursiv.media/2026-11-17/prodazhi-avtomobilei-v-uzbekistane/",
+     "tag": "市场",
+     "summary": "前10月31.89万辆降6.5%，环比增6.3%"
+    },
+    {
+     "title": "中国品牌份额升至18.4%，销量同比增48%",
+     "source": "NUZ.uz",
+     "date": "2026-11-17",
+     "url": "https://nuz.uz/2026/11/17/dolya-kitajskih-avtobrendov-na-rynke-uzbekistana-prevysila-18/",
+     "tag": "市场",
+     "summary": "BYD占10.7%，Chevrolet份额降至74%"
+    },
+    {
+     "title": "UzAuto对Onix/Tracker降价最高4700万苏姆",
+     "source": "Kursiv Uzbekistan",
+     "date": "2026-11-13",
+     "url": "https://uz.kursiv.media/2026-11-13/skidki-na-chevrolet-onix-i-tracker/",
+     "tag": "市场",
+     "summary": "Onix降2500万、Tracker降4700万苏姆清库存"
+    },
+    {
+     "title": "一汽奔腾JOYEE S04与N09在塔什干上市",
+     "source": "新华财经",
+     "date": "2026-12-02",
+     "url": "https://www.cnfin.com/cq-lb/detail/20261202/4503537_1.html",
+     "tag": "新车",
+     "summary": "奔腾品牌正式进入乌市场，推出两款新车"
+    }
+   ],
+   "sources": [
+    "https://www.olx.uz/",
+    "https://chevrolet.uz/",
+    "https://uz.kursiv.media/",
+    "https://uzavtosavdo.uz/",
+    "https://nuz.uz/"
+   ]
+  },
+  {
+   "code": "KG",
+   "name_zh": "吉尔吉斯斯坦",
+   "currency": "KGS",
+   "market_note": "无官方销量；1-8月进口10.6万辆、9.26亿美元，电动车配额两度告罄，成转口枢纽。",
+   "models": [
+    {
+     "name": "Toyota Camry",
+     "name_zh": "丰田凯美瑞",
+     "segment": "中型轿车",
+     "price_local": 4090000,
+     "price_basis": "new",
+     "price_note": "官方起售价",
+     "sales": null,
+     "sales_period": null,
+     "attention": 685,
+     "conf": "A",
+     "source": "https://www.toyota-bishkek.kg/"
+    },
+    {
+     "name": "BYD Song Plus",
+     "name_zh": "比亚迪宋Plus",
+     "segment": "紧凑型SUV",
+     "price_local": 2509000,
+     "price_basis": "new",
+     "price_note": "Luxury版起售",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://mbank.kg/en/car_loan/catalog/20"
+    },
+    {
+     "name": "Hyundai Sonata",
+     "name_zh": "现代索纳塔",
+     "segment": "中型轿车",
+     "price_local": 1050000,
+     "price_basis": "used",
+     "price_note": "2019年款均价",
+     "sales": null,
+     "sales_period": null,
+     "attention": 634,
+     "conf": "B",
+     "source": "https://transport.kg/en/price/hyundai/sonata/2019"
+    },
+    {
+     "name": "Kia K5",
+     "name_zh": "起亚K5",
+     "segment": "中型轿车",
+     "price_local": 1130000,
+     "price_basis": "used",
+     "price_note": "2020年款均价",
+     "sales": null,
+     "sales_period": null,
+     "attention": 410,
+     "conf": "B",
+     "source": "https://transport.kg/en/price/kia/k5/2020"
+    },
+    {
+     "name": "Lexus RX",
+     "name_zh": "雷克萨斯RX",
+     "segment": "中大型SUV",
+     "price_local": 1180000,
+     "price_basis": "used",
+     "price_note": "2006年款均价",
+     "sales": null,
+     "sales_period": null,
+     "attention": 245,
+     "conf": "B",
+     "source": "https://transport.kg/en/price/lexus/rx/2006"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "紧凑型轿车",
+     "price_local": 910000,
+     "price_basis": "used",
+     "price_note": "2019年款均价",
+     "sales": null,
+     "sales_period": null,
+     "attention": 240,
+     "conf": "B",
+     "source": "https://transport.kg/en/price/toyota/corolla/2019"
+    }
+   ],
+   "news": [
+    {
+     "title": "吉1-8月进口整车10.6万辆、9.26亿美元",
+     "source": "24.kg",
+     "date": "2026-10-21",
+     "url": "https://24.kg/article/pochti-dollar1-milliard-kyrgyzstan-aktivno-zakupaet-legkovye-avto-v-kitae-i-koree",
+     "tag": "市场",
+     "summary": "同比增39%，主要来自中国与韩国，转口活跃"
+    },
+    {
+     "title": "吉免税电动车配额二度告罄，进口关税恢复15%",
+     "source": "Tazabek",
+     "date": "2026-10-30",
+     "url": "https://www.tazabek.kg/news:2542022/",
+     "tag": "政策",
+     "summary": "追加1万辆配额一个月内用完，现按15%征税"
+    },
+    {
+     "title": "吉新增1万辆电动车免税配额",
+     "source": "KyrTag/欧亚经济委员会",
+     "date": "2026-08-12",
+     "url": "https://kyrtag.kg/ru/news/kyrgyzstan-uvelichil-kvotu-na-besposhlinnyy-vvoz-elektromobiley-na-10-tys-shtuk",
+     "tag": "政策",
+     "summary": "年度配额由1.5万增至2.5万辆"
+    },
+    {
+     "title": "吉海关查获免税电动车违规转售，损失1740万索姆",
+     "source": "24.kg",
+     "date": "2026-11-30",
+     "url": "https://24.kg/article/lgoty-na-milliony-gts-kr-vyyavila-nezakonnoe-otchuzhdenie-elektromobilej",
+     "tag": "政策",
+     "summary": "免税车转卖俄籍买家，海关追缴并立案"
+    }
+   ],
+   "sources": [
+    "https://transport.kg/",
+    "https://www.lalafo.kg/",
+    "https://mashina.kg/",
+    "https://24.kg/",
+    "https://customs.gov.kg/"
+   ]
+  },
+  {
+   "code": "TM",
+   "name_zh": "土库曼斯坦",
+   "currency": "TMT",
+   "market_note": "数据稀缺：无公开销量，丰田占市场60-70%，中国品牌经经销商进入，报价仅供参考。",
+   "models": [
+    {
+     "name": "Toyota Camry",
+     "name_zh": "丰田凯美瑞",
+     "segment": "中型轿车",
+     "price_local": 84700,
+     "price_basis": "new",
+     "price_note": "混动版经销商报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://turavto.com/tk/cars/brand-6/series/71"
+    },
+    {
+     "name": "Chery Tiggo 8",
+     "name_zh": "奇瑞瑞虎8",
+     "segment": "中型SUV",
+     "price_local": 88500,
+     "price_basis": "new",
+     "price_note": "2026款旗舰报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://turavto.com/tk/cars/local/new"
+    },
+    {
+     "name": "Geely Xingyue L",
+     "name_zh": "吉利星越L",
+     "segment": "中型SUV",
+     "price_local": 102000,
+     "price_basis": "new",
+     "price_note": "i-HEV经销商报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://turavto.com/tk/cars/local/new"
+    },
+    {
+     "name": "BYD Song Plus DM-i",
+     "name_zh": "比亚迪宋Plus DM-i",
+     "segment": "紧凑型SUV",
+     "price_local": 94500,
+     "price_basis": "new",
+     "price_note": "2025款经销商报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://turavto.com/tk/cars/local/new"
+    },
+    {
+     "name": "BYD Seal 07",
+     "name_zh": "比亚迪海豹07",
+     "segment": "中型纯电轿车",
+     "price_local": 118000,
+     "price_basis": "new",
+     "price_note": "2026款纯电报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "C",
+     "source": "https://turavto.com/tk/cars/local/new"
+    }
+   ],
+   "news": [
+    {
+     "title": "Türkmentel-2026展出现代、吉利与福田新车型",
+     "source": "Anykhabar/Turkmenportal",
+     "date": "2026-11-26",
+     "url": "https://anykhabar.com/en/2026/11/na-vystavke-turkmentel-2026-v-ashhabade-predstavleny-avtomobili-hyundai-geely-i-foton/",
+     "tag": "市场",
+     "summary": "阿什哈巴德车展向公众开放试坐，韩系与中国品牌同台"
+    },
+    {
+     "title": "丰田在CIET-2026展出Hilux 2026",
+     "source": "Orient.tm",
+     "date": "2026-11-07",
+     "url": "https://www.orient.tm/ru/posts/106653",
+     "tag": "新车",
+     "summary": "官方经销商Beyik Yupek Yoly参展，主推皮卡"
+    },
+    {
+     "title": "阿什哈巴德限制私家车颜色，仅允许白色",
+     "source": "Autoplus",
+     "date": "2026-11-11",
+     "url": "https://www.autoplus.fr/actualite/insolite/au-turkemenistan-couleur-preferee-un-president-est-devenue-cauchemar-pour-automobilistes-1419889.html",
+     "tag": "政策",
+     "summary": "首都白色车规定引发车主成本与合规争议"
+    },
+    {
+     "title": "土国家电视台员工采购新丰田车",
+     "source": "TMCars",
+     "date": "2026-10-17",
+     "url": "https://news.tmcars.info/tm/post/4419401826/turkmen-teleradioyaylymlarynyn-isgarleri-ucin-taze-toyota-awtomobilleri-satyn-alyndy",
+     "tag": "产业",
+     "summary": "2026年产丰田批量交付，官方渠道主导市场"
+    }
+   ],
+   "sources": [
+    "https://turkmenportal.com/",
+    "https://turavto.com/",
+    "https://tmcars.info/",
+    "https://orient.tm/"
+   ]
+  }
+ ]
+}

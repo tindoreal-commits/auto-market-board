@@ -1,0 +1,23 @@
+{"countries":[
+{"code":"RU","cn":{"share":40,"sales":445000,"period":"2026 YTD","yoy":-17,"brands":[{"name":"哈弗","sales":145386,"share":13.2,"yoy":7},{"name":"长安","sales":80000,"share":7.3,"yoy":-14},{"name":"吉利","sales":78000,"share":7.1,"yoy":-13},{"name":"Belgee","sales":55000,"share":5,"yoy":-3},{"name":"捷途","sales":42000,"share":3.8,"yoy":10},{"name":"奇瑞","sales":22000,"share":2,"yoy":-45}],
+"models":[{"brand":"哈弗","model":"Jolion","price_local":2049000,"price_basis":"new"},{"brand":"奇瑞","model":"Tiggo 4","price_local":2039000,"price_basis":"new"}],
+"note":"Autostat口径不含Tenet等俄籍中国平台牌，计入约73%","source":"https://www.fontanka.ru/2026/11/18/76773585/","conf":"B"}},
+{"code":"BY","cn":{"share":66,"sales":49000,"period":"2026 YTD","yoy":20,"brands":[{"name":"Belgee","sales":37000,"share":50,"yoy":20},{"name":"吉利","sales":8000,"share":11,"yoy":5},{"name":"哈弗","sales":1500,"share":2,"yoy":30},{"name":"奇瑞","sales":1200,"share":1.6,"yoy":20},{"name":"东风","sales":900,"share":1.2}],
+"models":[{"brand":"Belgee","model":"X50","price_local":54900,"price_basis":"new"},{"brand":"Belgee","model":"X50+","price_local":57900,"price_basis":"new"}],
+"note":"Belgee为吉利白俄组装，计入中国系","source":"https://eng.belta.by/economics/view/new-car-sales-up-in-belarus-in-october-188481-2026/","conf":"B"}},
+{"code":"KZ","cn":{"share":41,"sales":77200,"period":"2026 YTD","yoy":23,"brands":[{"name":"长安","sales":17568,"share":9.4,"yoy":93},{"name":"奇瑞","sales":13650,"share":7.3,"yoy":20},{"name":"哈弗","sales":10898,"share":5.8,"yoy":17},{"name":"捷途","sales":9561,"share":5.1,"yoy":-18},{"name":"江淮","sales":7266,"share":3.9,"yoy":-11},{"name":"吉利","sales":5871,"share":3.1,"yoy":-28}],
+"models":[{"brand":"哈弗","model":"Jolion","price_local":8540700,"price_basis":"new"},{"brand":"长安","model":"CS55 Plus","price_local":9290000,"price_basis":"new"}],
+"note":"KAO官方口径，含乘用车及商用车","source":"https://kao.kz/en/novosti/103/","conf":"A"}},
+{"code":"UZ","cn":{"share":18.4,"sales":58687,"period":"2026 YTD","yoy":48,"brands":[{"name":"比亚迪","sales":34127,"share":10.7,"yoy":90},{"name":"奇瑞"},{"name":"吉利"},{"name":"哈弗"},{"name":"长安"}],
+"models":[{"brand":"比亚迪","model":"Song Pro DM-i","price_local":321800000,"price_basis":"new"},{"brand":"奇瑞","model":"Tiggo 7","price_local":274900000,"price_basis":"new"}],
+"note":"含比亚迪等；雪佛兰仍占74%","source":"https://www.abauzbekistan.uz/en/reviews/chinese-automotive-brands-share-of-uzbekistans-car-market-exceeds-18.htm","conf":"A"}},
+{"code":"KG","cn":{"share":46.7,"sales":56541,"period":"2026 YTD","yoy":null,"brands":[{"name":"奇瑞"},{"name":"哈弗"},{"name":"吉利"},{"name":"比亚迪"}],
+"models":[{"brand":"哈弗","model":"Jolion","price_local":1800000,"price_basis":"new"}],
+"note":"按进口/首次登记口径，非零售销量","source":"https://24.kg/en/article/nearly-half-of-newly-registered-cars-in-kyrgyzstan-imported-from-china","conf":"B"}},
+{"code":"PK","cn":{"share":13,"sales":22300,"period":"2026 YTD","yoy":30,"brands":[{"name":"哈弗","sales":13504,"share":7.6,"yoy":17},{"name":"捷途","sales":5000,"share":2.8},{"name":"江淮","sales":2253,"share":1.3,"yoy":77},{"name":"坦克","sales":1544,"share":0.9}],
+"models":[{"brand":"哈弗","model":"H6","price_local":8924000,"price_basis":"new"},{"brand":"捷途","model":"X70 Plus","price_local":8299000,"price_basis":"new"}],
+"note":"PAMA口径；长安/名爵未报送，实际约20%","source":"https://www.sohu.com/a/1105180032_236796","conf":"B"}},
+{"code":"IR","cn":{"share":4,"sales":null,"period":"2026 YTD","yoy":null,"brands":[{"name":"奇瑞"},{"name":"长安"},{"name":"江淮"},{"name":"吉利"}],
+"models":[{"brand":"奇瑞","model":"Tiggo 8","price_local":null,"price_basis":"new"}],
+"note":"战后CKD停产，吉利退出，份额跌破5%","source":"https://www.qcgys.com/show_article-90838.html","conf":"C"}}
+]}

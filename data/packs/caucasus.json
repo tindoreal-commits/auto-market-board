@@ -1,0 +1,54 @@
+{"countries":[
+{"code":"GE","name_zh":"格鲁吉亚","currency":"GEL","market_note":"二手车进口转口国，4月起新消费税按排量1.5/4.5拉里计征，老旧车成本大涨、进口与转口双降。","models":[
+{"name":"Toyota Prius","name_zh":"丰田普锐斯","segment":"紧凑型轿车","price_local":16300,"price_basis":"used","price_note":"四平台挂价中位数","sales":null,"sales_period":null,"attention":812,"conf":"A","source":"https://vinpasi.ge/en/ceny/toyota/prius"},
+{"name":"Toyota Camry","name_zh":"丰田凯美瑞","segment":"中型轿车","price_local":33200,"price_basis":"used","price_note":"四平台挂价中位数","sales":null,"sales_period":null,"attention":2744,"conf":"A","source":"https://vinpasi.ge/en/ceny/toyota/camry"},
+{"name":"Hyundai Elantra","name_zh":"现代伊兰特","segment":"紧凑型轿车","price_local":27200,"price_basis":"used","price_note":"四平台挂价中位数","sales":null,"sales_period":null,"attention":1859,"conf":"A","source":"https://vinpasi.ge/en/ceny/hyundai/elantra"},
+{"name":"Hyundai Tucson","name_zh":"现代途胜","segment":"紧凑型SUV","price_local":39500,"price_basis":"used","price_note":"四平台挂价中位数","sales":null,"sales_period":null,"attention":976,"conf":"B","source":"https://vinpasi.ge/en/ceny/hyundai/tucson"},
+{"name":"Kia Sportage","name_zh":"起亚狮跑","segment":"紧凑型SUV","price_local":47900,"price_basis":"used","price_note":"四平台挂价中位数","sales":null,"sales_period":null,"attention":447,"conf":"B","source":"https://vinpasi.ge/en/ceny/kia/sportage"},
+{"name":"Nissan Leaf","name_zh":"日产聆风","segment":"紧凑型电动车","price_local":16800,"price_basis":"used","price_note":"四平台挂价中位数","sales":null,"sales_period":null,"attention":145,"conf":"B","source":"https://vinpasi.ge/en/ceny/nissan/leaf"}
+],"news":[
+{"title":"格鲁吉亚前三季轻型车进口降13%、转口降26%","source":"TBC Capital","date":"2026-11-17","url":"https://www.tbccapital.ge/en/publications/all-publications/singleview/30007779-georgian-automotive-industry-9m-2026","tag":"市场","summary":"新消费税与中国车竞争拖累进口转口"},
+{"title":"中国产汽车进口9个月增76%至7443辆","source":"Georgia Today","date":"2026-11-15","url":"https://georgiatoday.ge/georgias-imports-of-passenger-cars-from-china-surge-76-in-first-nine-months-of-2026/","tag":"市场","summary":"金额由4000万增至7100万美元"},
+{"title":"转口市场萎缩，前9月汽车消费税收入2.599亿拉里","source":"bpn.ge","date":"2026-10-27","url":"https://www.bpn.ge/article/157999-paktobrivad-sakontrolo-gasrola-moxda-am-biznesze-mankanebis-reeksportis-bazari-moishala-avtoimportiorta-asociacia/","tag":"产业","summary":"进口商协会称转口业务受重创"},
+{"title":"美国进口降15.2%、中国进口增65%","source":"bpn.ge","date":"2026-10-19","url":"https://www.bpn.ge/article/157717-ashsh-dan-sakartveloshi-152-it-naklebi-avtomobili-shemovida-xolo-chinetidan-65-it-meti-rogoria-9-tvis-statistika/","tag":"市场","summary":"前9月进口结构明显东移"}
+],"sources":["https://myauto.ge","https://vinpasi.ge/en/ceny/toyota/prius","https://autohub.ge","https://www.tbccapital.ge/en/publications/all-publications/singleview/30007779-georgian-automotive-industry-9m-2026","https://georgiatoday.ge"]},
+{"code":"AM","name_zh":"亚美尼亚","currency":"AMD","market_note":"二手车进口为主，2026年电动车免税配额1.5万辆已用尽；关税与增值税政策仍是价格核心变量。","models":[
+{"name":"Toyota Prius","name_zh":"丰田普锐斯","segment":"紧凑型轿车","price_local":3380000,"price_basis":"used","price_note":"list.am 2010-15年主力价","sales":null,"sales_period":null,"conf":"B","source":"https://www.list.am/ru/category/1472"},
+{"name":"Hyundai Elantra","name_zh":"现代伊兰特","segment":"紧凑型轿车","price_local":4500000,"price_basis":"used","price_note":"list.am 2019-21年价","sales":null,"sales_period":null,"conf":"B","source":"https://www.list.am/ru/category/23/28"},
+{"name":"Toyota Camry","name_zh":"丰田凯美瑞","segment":"中型轿车","price_local":10700000,"price_basis":"used","price_note":"2021年混动挂牌折算","sales":null,"sales_period":null,"conf":"C","source":"https://www.list.am/ru/category/23/4"},
+{"name":"Toyota Corolla","name_zh":"丰田卡罗拉","segment":"紧凑型轿车","price_local":9335700,"price_basis":"new","price_note":"官方起售价","sales":null,"sales_period":null,"conf":"A","source":"https://www.toyota.am"},
+{"name":"Toyota RAV4","name_zh":"丰田RAV4","segment":"紧凑型SUV","price_local":15867000,"price_basis":"new","price_note":"混动版官方起售价","sales":null,"sales_period":null,"conf":"A","source":"https://www.toyota.am"},
+{"name":"Nissan Rogue","name_zh":"日产奇骏","segment":"紧凑型SUV","price_local":6500000,"price_basis":"used","price_note":"美规二手主流价","sales":null,"sales_period":null,"conf":"C","source":"https://auto.am"}
+],"news":[
+{"title":"个人进口电动车免税配额10月10日用尽，达99.86%","source":"Armenpress","date":"2026-10-09","url":"https://armenpress.am/hy/article/1262476","tag":"电动化","summary":"2026年配额提前耗尽，经销商额度亦紧张"},
+{"title":"电动车进口免税新规讨论中，拟先征增值税后退税","source":"Tert.am","date":"2026-11-05","url":"https://tert.am/am/news/2026/11/05/papoyan-elektromobile/4289385","tag":"政策","summary":"政府与业界尚未就免税门槛达成共识"},
+{"title":"埃里温汽车保有量呈指数级增长","source":"News Armenia","date":"2026-11-16","url":"https://www.newsarmenia.am/am/news/armenia/ashkhatategheri-tvi-avelatsman-shnorhiv-mardik-aveli-shat-gumar-en-vastakum-ev-meqaner-gnum-avinyan/","tag":"市场","summary":"市长称就业与收入推动购车潮"},
+{"title":"欧亚经济联盟追加5000辆电动车零关税配额","source":"Armenpress","date":"2026-10-20","url":"https://armenpress.am/hy/article/1257489","tag":"政策","summary":"配额用尽后额外争取零关税额度"}
+],"sources":["https://www.list.am/ru/category/1472","https://auto.am","https://www.toyota.am","https://armenpress.am","https://tert.am"]},
+{"code":"IR","name_zh":"伊朗","currency":"IRR","market_note":"制裁下外汇紧张、进口渠道反复开关；里亚尔贬值推高本土车价，产量同比大降约三成。","models":[
+{"name":"Pride 131","name_zh":"普莱德131","segment":"微型轿车","price_local":9000000000,"price_basis":"used","price_note":"托曼价×10折里亚尔","sales":null,"sales_period":null,"conf":"B","source":"https://bama.ir/car/pride"},
+{"name":"Peugeot 206 Type 2","name_zh":"标致206 2型","segment":"小型轿车","price_local":12980000000,"price_basis":"used","price_note":"托曼价×10折里亚尔","sales":null,"sales_period":null,"conf":"B","source":"https://bama.ir/car/peugeot-206ir"},
+{"name":"Peugeot 207","name_zh":"标致207","segment":"小型轿车","price_local":44900000000,"price_basis":"new","price_note":"托曼价×10折里亚尔","sales":null,"sales_period":null,"conf":"B","source":"https://www.khabaronline.ir/news/2309100"},
+{"name":"Samand Soren","name_zh":"萨曼德苏伦","segment":"中型轿车","price_local":19000000000,"price_basis":"new","price_note":"托曼价×10折里亚尔","sales":null,"sales_period":null,"conf":"C","source":"https://bama.ir/car/samand?mileage=0"},
+{"name":"Dena Plus Automatic","name_zh":"德纳Plus自动","segment":"中型轿车","price_local":45300000000,"price_basis":"new","price_note":"托曼价×10折里亚尔","sales":null,"sales_period":null,"conf":"B","source":"https://www.ilna.ir/بخش-سایر-رسانه-ها-10/1873521"},
+{"name":"Tara Automatic","name_zh":"塔拉自动","segment":"中型轿车","price_local":43500000000,"price_basis":"new","price_note":"托曼价×10折里亚尔","sales":null,"sales_period":null,"conf":"B","source":"https://www.khabaronline.ir/news/2309544"}
+],"news":[
+{"title":"政府放行2500cc以上进口车清关至11月30日","source":"Entekhab","date":"2026-11-30","url":"https://www.entekhab.ir/fa/news/950367","tag":"政策","summary":"依据预算“ر”条款，高排量车获临时清关"},
+{"title":"上半年轿车产量29.6万辆，同比降36%","source":"Iran Newspaper","date":"2026-09-15","url":"https://irannewspaper.ir/9140/14/164806","tag":"产业","summary":"零部件与资金短缺拖累整车产出"},
+{"title":"Autonovin启动7款进口车直售","source":"Asbe Bokhar","date":"2026-12-01","url":"https://asbe-bokhar.com/car-sales/autonovin-eighth-direct-sale-1405/","tag":"市场","summary":"进口车经官方平台直接投放市场"},
+{"title":"经济型车进口不停止，海外伊朗人渠道暂停","source":"Asre Khodro","date":"2026-10-15","url":"https://asrekhodro.com/News/620371","tag":"政策","summary":"工业部称仅暂停个人渠道，公司进口继续"}
+],"sources":["https://bama.ir","https://asbe-bokhar.com","https://www.eghtesadonline.com","https://www.khabaronline.ir","https://irannewspaper.ir"]},
+{"code":"PK","name_zh":"巴基斯坦","currency":"PKR","market_note":"10月乘用车2.16万辆同比+60%；高关税与高融资成本仍抑制需求，新政策定2030-31年关税降至15%。","models":[
+{"name":"Suzuki Alto","name_zh":"铃木奥拓","segment":"微型轿车","price_local":3150000,"price_basis":"new","price_note":"出厂价299.5-332.6万区间","sales":11363,"sales_period":"2026-10","attention":4157,"conf":"A","source":"https://www.pakwheels.com/new-cars/suzuki/alto/"},
+{"name":"Suzuki Cultus","name_zh":"铃木Cultus","segment":"小型轿车","price_local":4350000,"price_basis":"new","price_note":"VXL出厂价430-440万","sales":653,"sales_period":"2026-10","attention":4966,"conf":"A","source":"https://www.pakwheels.com/used-cars/suzuki-cultus/660"},
+{"name":"Suzuki Swift","name_zh":"铃木雨燕","segment":"小型轿车","price_local":4900000,"price_basis":"new","price_note":"出厂价483.7-496万","sales":3214,"sales_period":"2026-10","conf":"A","source":"https://www.pakwheels.com/used-cars/suzuki-swift/778"},
+{"name":"Toyota Corolla","name_zh":"丰田卡罗拉","segment":"紧凑型轿车","price_local":6600000,"price_basis":"new","price_note":"出厂价610-775万区间","sales":3496,"sales_period":"2026-10","attention":8800,"conf":"A","source":"https://www.pakwheels.com/new-cars/toyota/corolla/"},
+{"name":"Honda City","name_zh":"本田锋范","segment":"紧凑型轿车","price_local":5300000,"price_basis":"new","price_note":"出厂价474-615万区间","sales":1933,"sales_period":"2026-10","attention":5309,"conf":"A","source":"https://www.pakwheels.com/used-cars/honda-city/664"},
+{"name":"Hyundai Elantra","name_zh":"现代伊兰特","segment":"紧凑型轿车","price_local":10761000,"price_basis":"new","price_note":"混动版出厂价","sales":401,"sales_period":"2026-10","conf":"B","source":"https://www.pakwheels.com/new-cars/hyundai/elantra/"}
+],"news":[
+{"title":"10月乘用车销量2.16万辆，同比增60%","source":"The News","date":"2026-11-13","url":"https://www.thenews.pk/print/1448368-passenger-car-sales-surge-60pc-in-october","tag":"市场","summary":"奥拓1.14万辆占过半，雨燕增175%"},
+{"title":"2026-31汽车产业政策获批，NEV减税、关税逐步降至15%","source":"Profit Pakistan Today","date":"2026-09-09","url":"https://profit.pakistantoday.com.pk/2026/09/09/pm-approves-five-year-auto-policy-draft-with-major-nev-tax-relief-phased-tariff-cuts","tag":"政策","summary":"关税2030-31年降至15%，NEV获税收优惠"},
+{"title":"铃木Fronx ADAS版在巴上市","source":"ProPakistani","date":"2026-09-18","url":"https://propakistani.pk/category/automobile/","tag":"新车","summary":"Fronx新增旗舰ADAS配置"},
+{"title":"小鹏L03上市，纯电1220万、增程1150万卢比","source":"Gari.pk","date":"2026-09-20","url":"https://www.gari.pk/news/cars-c","tag":"电动化","summary":"中国品牌加速切入巴新能源市场"}
+],"sources":["https://www.pakwheels.com","https://www.pama.org.pk","https://auto.pk","https://profit.pakistantoday.com.pk","https://www.gari.pk"]}
+]}

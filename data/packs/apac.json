@@ -1,0 +1,960 @@
+{
+ "countries": [
+  {
+   "code": "JP",
+   "name_zh": "日本",
+   "name_en": "Japan",
+   "region": "apac",
+   "currency": "JPY",
+   "market_note": "轻自动车占四成，N-BOX连霸；进口EV补贴退坡后中国品牌仍仅0.1%份额。",
+   "models": [
+    {
+     "name": "Honda N-BOX",
+     "name_zh": "本田N-BOX",
+     "segment": "K-Car",
+     "price_local": 1768800,
+     "price_basis": "new",
+     "price_note": "2026/9 改良后 FF 起价含税",
+     "sales": 201354,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://car-info.tokyo/keijidousha-compact-kakakusa-2026/"
+    },
+    {
+     "name": "Toyota Yaris",
+     "name_zh": "丰田雅力士",
+     "segment": "小型车",
+     "price_local": 1697300,
+     "price_basis": "new",
+     "price_note": "2026/3 改良后 1.0 汽油起价",
+     "sales": 166533,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-YARIS/"
+    },
+    {
+     "name": "Suzuki Spacia",
+     "name_zh": "铃木Spacia",
+     "segment": "K-Car",
+     "price_local": 1530100,
+     "price_basis": "new",
+     "price_note": "HYBRID G 2WD 含税起价",
+     "sales": 165589,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://motor-fan.jp/headline/1394004/"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "紧凑型轿车",
+     "price_local": 2380400,
+     "price_basis": "new",
+     "price_note": "卡罗拉车系轿车起价含税",
+     "sales": 138829,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://toyota.jp/carlineup/compare/"
+    },
+    {
+     "name": "Honda Freed",
+     "name_zh": "本田Freed",
+     "segment": "紧凑MPV",
+     "price_local": 2673000,
+     "price_basis": "new",
+     "price_note": "2026/11 款汽油六座起价",
+     "sales": 90437,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://carview.yahoo.co.jp/ncar/catalog/honda/freed/FMC003-MC004/"
+    },
+    {
+     "name": "Toyota Alphard",
+     "name_zh": "丰田埃尔法",
+     "segment": "豪华MPV",
+     "price_local": 5599000,
+     "price_basis": "new",
+     "price_note": "2.5 汽油起价含税",
+     "sales": 86959,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://toyota.jp/carlineup/compare/"
+    }
+   ],
+   "cn": {
+    "share": 0.1,
+    "sales": 4782,
+    "period": "2026.1-10",
+    "yoy": 45,
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 0.1
+     }
+    ],
+    "note": "仅比亚迪一家在售，K-Car海獭占其七成",
+    "source": "https://chejiahao.m.autohome.com.cn/info/26826728",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "10月日本新车销量止住六连升，N-BOX以1.48万台重回榜首",
+     "source": "Car and Driver",
+     "date": "2026-11-06",
+     "url": "https://www.caranddriver.co.jp/business_technology/127602/",
+     "tag": "市场",
+     "summary": "轻型车市场同比降一成，N-BOX仍增16%"
+    },
+    {
+     "title": "2025年度车名别销量：N-BOX五年连续第一，Spacia升至第二",
+     "source": "读卖新闻",
+     "date": "2026-04-06",
+     "url": "https://www.yomiuri.co.jp/economy/20260406-GYT1T00134",
+     "tag": "市场",
+     "summary": "N-BOX 19.89万台，Spacia 16.31万台"
+    },
+    {
+     "title": "比亚迪1-10月在日上牌4782台，同比增45%",
+     "source": "车家号",
+     "date": "2026-11-14",
+     "url": "https://chejiahao.m.autohome.com.cn/info/26826728",
+     "tag": "电动化",
+     "summary": "10月785台排名第20，海獭K-Car贡献607台"
+    },
+    {
+     "title": "日本进口EV上半财年销2.3万台，同比增39%创纪录",
+     "source": "199IT/JAIA",
+     "date": "2026-10-08",
+     "url": "https://www.199it.com/archives/1856205.html",
+     "tag": "电动化",
+     "summary": "进口EV占进口乘用车19%，比亚迪份额约12%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "日本自动车贩卖协会连合会(JADA)",
+     "url": "https://www.jada.or.jp/",
+     "type": "机构"
+    },
+    {
+     "name": "全国轻自动车协会连合会",
+     "url": "https://www.zenkei.or.jp/",
+     "type": "机构"
+    },
+    {
+     "name": "日本汽车进口协会(JAIA)",
+     "url": "https://www.jaia-jp.org/",
+     "type": "机构"
+    }
+   ]
+  },
+  {
+   "code": "KR",
+   "name_zh": "韩国",
+   "name_en": "South Korea",
+   "region": "apac",
+   "currency": "KRW",
+   "market_note": "本土双雄垄断，SUV与MPV主导；比亚迪进入进口车前四，特斯拉Model Y居首。",
+   "models": [
+    {
+     "name": "Kia Sorento",
+     "name_zh": "起亚索兰托",
+     "segment": "中型SUV",
+     "price_local": 36050000,
+     "price_basis": "new",
+     "price_note": "2027款 2.5T 汽油起价",
+     "sales": 88596,
+     "sales_period": "2026.1-11",
+     "conf": "B",
+     "source": "https://carcatalog.co.kr/main/"
+    },
+    {
+     "name": "Hyundai Grandeur",
+     "name_zh": "现代雅尊",
+     "segment": "中大型轿车",
+     "price_local": 38570000,
+     "price_basis": "new",
+     "price_note": "2026款 2.5 汽油起价",
+     "sales": 73132,
+     "sales_period": "2026.1-11",
+     "conf": "B",
+     "source": "https://news.mt.co.kr/mtview.php?no=2025081215054276546"
+    },
+    {
+     "name": "Kia Sportage",
+     "name_zh": "起亚狮跑",
+     "segment": "紧凑SUV",
+     "price_local": 28360000,
+     "price_basis": "new",
+     "price_note": "2027款起价",
+     "sales": 61187,
+     "sales_period": "2026.1-11",
+     "conf": "B",
+     "source": "https://carcatalog.co.kr/main/"
+    },
+    {
+     "name": "Kia Carnival",
+     "name_zh": "起亚嘉华",
+     "segment": "MPV",
+     "price_local": 35510000,
+     "price_basis": "new",
+     "price_note": "2027款 3.5 汽油起价",
+     "sales": 57350,
+     "sales_period": "2026.1-11",
+     "conf": "B",
+     "source": "https://carcatalog.co.kr/main/"
+    },
+    {
+     "name": "Hyundai Avante",
+     "name_zh": "现代伊兰特",
+     "segment": "紧凑型轿车",
+     "price_local": 20650000,
+     "price_basis": "new",
+     "price_note": "2026款 1.6 汽油起价",
+     "sales": 54185,
+     "sales_period": "2026.1-11",
+     "conf": "A",
+     "source": "https://news.mt.co.kr/mtview.php?no=2025081215054276546"
+    },
+    {
+     "name": "Kia Seltos",
+     "name_zh": "起亚赛图斯",
+     "segment": "小型SUV",
+     "price_local": 21470000,
+     "price_basis": "new",
+     "price_note": "2026款起价",
+     "sales": 51277,
+     "sales_period": "2026.1-11",
+     "conf": "B",
+     "source": "https://carcatalog.co.kr/main/"
+    }
+   ],
+   "cn": {
+    "share": 1.4,
+    "sales": 23093,
+    "period": "2026.1-11",
+    "yoy": 366,
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 1.3
+     },
+     {
+      "name": "Zeekr",
+      "share": 0.1
+     }
+    ],
+    "note": "比亚迪升至进口品牌第四，超雷克萨斯",
+    "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282796",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "比亚迪在韩累计注册2.3万台，跃居进口品牌第四",
+     "source": "BusinessKorea",
+     "date": "2026-12-03",
+     "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282796",
+     "tag": "电动化",
+     "summary": "同比增366%，极氪11月注册307台"
+    },
+    {
+     "title": "索兰托连续三年蝉联韩国最畅销车，国产车年度成绩单出炉",
+     "source": "中央经济新闻",
+     "date": "2026-12-02",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=568180",
+     "tag": "市场",
+     "summary": "雅尊7.31万台、狮跑6.12万台紧随"
+    },
+    {
+     "title": "中国电动车如何撬动韩国市场",
+     "source": "新华社《环球》",
+     "date": "2026-07-21",
+     "url": "http://www.xinhuanet.com.cn/globe/20260721/45a32a87571e4152a056f42d26b06116/c.html",
+     "tag": "市场",
+     "summary": "1-5月比亚迪占进口乘用车注册4.8%"
+    },
+    {
+     "title": "起亚11月全球销量27.8万台，狮跑5.4万台居首",
+     "source": "Newsis",
+     "date": "2026-12-01",
+     "url": "https://www.newsis.com/view/NISX20261201_0003891053",
+     "tag": "产业",
+     "summary": "索兰托6879台、赛图斯6760台"
+    }
+   ],
+   "sources": [
+    {
+     "name": "韩国汽车移动产业协会(KAMA)",
+     "url": "https://www.kama.or.kr/",
+     "type": "机构"
+    },
+    {
+     "name": "韩国进口汽车协会(KAIDA)",
+     "url": "https://www.kaida.co.kr/",
+     "type": "机构"
+    },
+    {
+     "name": "Danawa汽车统计",
+     "url": "https://auto.danawa.com/auto/?Work=record",
+     "type": "平台"
+    }
+   ]
+  },
+  {
+   "code": "TH",
+   "name_zh": "泰国",
+   "name_en": "Thailand",
+   "region": "apac",
+   "currency": "THB",
+   "market_note": "皮卡为基盘，日系占前三；中国品牌10月单月份额已达35.4%，纯电占九成。",
+   "models": [
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田海拉克斯",
+     "segment": "皮卡",
+     "price_local": 584000,
+     "price_basis": "new",
+     "price_note": "Revo 单排标准斗 2.4 起价",
+     "sales": 61060,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.toyotalanna.com/th/cars/hilux-revo/"
+    },
+    {
+     "name": "Toyota Yaris ATIV",
+     "name_zh": "丰田Yaris ATIV",
+     "segment": "小型轿车",
+     "price_local": 569000,
+     "price_basis": "new",
+     "price_note": "1.2 Sport CVT 起价",
+     "sales": 53642,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.superbikemag.com/toyota-yaris-ativ-vs-honda-city-2026/"
+    },
+    {
+     "name": "Isuzu D-Max",
+     "name_zh": "五十铃D-Max",
+     "segment": "皮卡",
+     "price_local": 671000,
+     "price_basis": "new",
+     "price_note": "MY2026 Spacecab 2.2 Ddi S 起价",
+     "sales": 51268,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.grandprix.co.th/isuzu-d-max-2-doors-my2026/"
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "name_zh": "丰田Yaris Cross",
+     "segment": "小型SUV",
+     "price_local": 789000,
+     "price_basis": "new",
+     "price_note": "汽油版起价，HEV 809,000 起",
+     "sales": 34709,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.pcauto.com/th/sales-ranking/best-selling-cars-suv-and-petrol"
+    },
+    {
+     "name": "Honda City",
+     "name_zh": "本田City",
+     "segment": "小型轿车",
+     "price_local": 599000,
+     "price_basis": "new",
+     "price_note": "1.0 Turbo 起价",
+     "sales": 29097,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.superbikemag.com/toyota-ativ-vs-honda-city-comparison-specs-price/"
+    },
+    {
+     "name": "Honda HR-V",
+     "name_zh": "本田HR-V",
+     "segment": "紧凑SUV",
+     "price_local": 979000,
+     "price_basis": "new",
+     "price_note": "e:HEV E 起价",
+     "sales": 25250,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.pcauto.com/th/sales-ranking/best-selling-cars-suv-and-petrol"
+    }
+   ],
+   "cn": {
+    "share": 35.4,
+    "sales": 19012,
+    "period": "2026-10",
+    "yoy": null,
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 7.2
+     },
+     {
+      "name": "MG",
+      "share": 4.5
+     },
+     {
+      "name": "GAC Aion",
+      "share": 3.5
+     }
+    ],
+    "note": "10月单月27家中国品牌合计份额35.4%",
+    "source": "https://www.163.com/dy/article/LC1NBG3D0556DY5O_pdya11y.html",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "丰田前10月在泰销18.9万台，份额33%，Hilux领跑",
+     "source": "Thairath",
+     "date": "2026-11-27",
+     "url": "https://en.thairath.co.th/news/auto/2975005",
+     "tag": "市场",
+     "summary": "纯皮卡群累计59,091台，同比增4.02%"
+    },
+    {
+     "title": "泰国10月新车增16.7%，六个中国品牌进前十",
+     "source": "汽车之家车家号",
+     "date": "2026-11-18",
+     "url": "https://chejiahao.autohome.com.cn/info/26906958",
+     "tag": "市场",
+     "summary": "日系稳居前三，比亚迪份额升至7.2%"
+    },
+    {
+     "title": "泰国前10月纯电注册增91.2%，中国厂商份额90.3%",
+     "source": "AMZ123",
+     "date": "2026-12-03",
+     "url": "https://www.amz123.com/kx/zpWuj73y",
+     "tag": "电动化",
+     "summary": "纯电乘用车注册18.53万台，比亚迪居第二"
+    },
+    {
+     "title": "中国品牌拿下泰国纯电九成份额，日系后花园失守",
+     "source": "太平洋汽车",
+     "date": "2026-11-11",
+     "url": "https://www.pcauto.com.cn/hj/article/3620949.html",
+     "tag": "电动化",
+     "summary": "10月纯电注册1.73万台，占当月35.1%"
+    },
+    {
+     "title": "泰国 12 月 4 日启动以旧换新，最高补贴 8 万泰铢",
+     "source": "MGR Online",
+     "date": "2026-12-04",
+     "url": "https://en.mgronline.com/economy/kickoff-4-dec-conditions-for-old-for-new-car-trade-in-with-80000-baht-discount-r/",
+     "tag": "政策",
+     "summary": "另设 EV 摩托车 1.7 万泰铢补贴，初期目标 10–15 万辆"
+    },
+    {
+     "title": "中国车企东南亚本地化进入兑现期",
+     "source": "经济参考网",
+     "date": "2026-12-04",
+     "url": "http://biz.zgyww.cn/system/2026/12/04/010310766.shtml",
+     "tag": "产业",
+     "summary": "泰印进口优惠车企 2026–27 须兑现本地生产"
+    }
+   ],
+   "sources": [
+    {
+     "name": "泰国汽车工业协会(TAIA)",
+     "url": "https://www.thaiauto.or.th/",
+     "type": "机构"
+    },
+    {
+     "name": "泰国工业联合会(FTI)",
+     "url": "https://www.fti.or.th/",
+     "type": "机构"
+    },
+    {
+     "name": "丰田泰国官网",
+     "url": "https://www.toyota.co.th/",
+     "type": "厂商"
+    }
+   ]
+  },
+  {
+   "code": "ID",
+   "name_zh": "印度尼西亚",
+   "name_en": "Indonesia",
+   "region": "apac",
+   "currency": "IDR",
+   "market_note": "MPV与LCGC为主战场，Innova长期霸榜；中国品牌零售份额已升至18.1%。",
+   "models": [
+    {
+     "name": "Toyota Kijang Innova",
+     "name_zh": "丰田Kijang Innova",
+     "segment": "MPV",
+     "price_local": 417800000,
+     "price_basis": "new",
+     "price_note": "2.4 G 柴油 MT OTR雅加达起价",
+     "sales": 61164,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://moladin.com/news/harga-otr-toyota-oktober-2026/"
+    },
+    {
+     "name": "Daihatsu Gran Max PU",
+     "name_zh": "大发Gran Max皮卡",
+     "segment": "商用皮卡",
+     "price_local": 167050000,
+     "price_basis": "new",
+     "price_note": "1.3 Pick Up 起价",
+     "sales": 40761,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.autofun.co.id/berita/harga-mobil-rp-100-jutaan-pilih-lcgc-komersial-atau-ev-475994-475994"
+    },
+    {
+     "name": "Toyota Avanza",
+     "name_zh": "丰田Avanza",
+     "segment": "MPV",
+     "price_local": 244200000,
+     "price_basis": "new",
+     "price_note": "1.3E MT OTR起价",
+     "sales": 40148,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.oto.com/mobil-populer"
+    },
+    {
+     "name": "Daihatsu Sigra",
+     "name_zh": "大发Sigra",
+     "segment": "LCGC MPV",
+     "price_local": 144400000,
+     "price_basis": "new",
+     "price_note": "1.0 起价 OTR",
+     "sales": 34452,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.oto.com/cari/mobil-daihatsu+dibawah-200-juta"
+    },
+    {
+     "name": "Honda Brio",
+     "name_zh": "本田Brio",
+     "segment": "小型掀背",
+     "price_local": 170400000,
+     "price_basis": "new",
+     "price_note": "Satya S MT OTR起价",
+     "sales": 33233,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.oto.com/mobil-populer"
+    },
+    {
+     "name": "Toyota Calya",
+     "name_zh": "丰田Calya",
+     "segment": "LCGC MPV",
+     "price_local": 170700000,
+     "price_basis": "new",
+     "price_note": "1.2 E STD MT 起价",
+     "sales": 31378,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://otodriver.com/daftar-harga/2026/daftar-harga-lcgc-terbaru-oktober-2026-dafeffea026"
+    }
+   ],
+   "cn": {
+    "share": 18.1,
+    "sales": 132172,
+    "period": "2026.1-9",
+    "yoy": null,
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 6.4
+     },
+     {
+      "name": "Chery",
+      "share": 3.0
+     },
+     {
+      "name": "Wuling",
+      "share": 2.5
+     }
+    ],
+    "note": "零售份额1-10月18.1%，20个中国品牌在售",
+    "source": "https://oto.detik.com/mobil/d-8758119/segini-pangsa-pasar-mobil-china-di-indonesia",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "中国车在印尼零售份额1-10月突破18.1%",
+     "source": "detikOto",
+     "date": "2026-11-18",
+     "url": "https://oto.detik.com/mobil/d-8758119/segini-pangsa-pasar-mobil-china-di-indonesia",
+     "tag": "市场",
+     "summary": "较去年同期继续爬升，BYD贡献最大"
+    },
+    {
+     "title": "印尼10月销量榜：Innova重夺第一，反超比亚迪Atto 1",
+     "source": "detikOto",
+     "date": "2026-11-11",
+     "url": "https://oto.detik.com/mobil/d-8747512/20-mobil-terlaris-di-indonesia-oktober-2026-innova-ngegas-lagi-salip-atto-1",
+     "tag": "市场",
+     "summary": "Avanza 3552台、Brio 2182台跌出前十"
+    },
+    {
+     "title": "20个中国品牌前三季累计销13.2万台，BYD占6.4%",
+     "source": "Kompas",
+     "date": "2026-10-09",
+     "url": "https://otomotif.kompas.com/copy/2026/10/09/152100815/daftar-merek-mobil-china-terlaris-hingga-september-2026",
+     "tag": "市场",
+     "summary": "BYD累计43,727台领跑中国品牌"
+    },
+    {
+     "title": "2025年印尼销量榜：Innova 6.1万台夺冠，比亚迪Atto 1创历史",
+     "source": "Kompas",
+     "date": "2026-01-14",
+     "url": "https://otomotif.kompas.com/read/2026/01/14/062200115/daftar-mobil-terlaris-2025--innova-di-puncak-byd-atto-1-unjuk-gigi",
+     "tag": "市场",
+     "summary": "Avanza 4.01万台、Brio 3.32万台"
+    },
+    {
+     "title": "印尼 1–10 月汽车批发 76.0 万辆，同比增 19.7%",
+     "source": "Bisnis",
+     "date": "2026-12-02",
+     "url": "https://otomotif.bisnis.com/read/20261202/46/2026200/gaikindo-auto-week-2026-catatkan-197953-pengunjung-di-jakarta",
+     "tag": "市场",
+     "summary": "Gaikindo 维持全年 85 万辆目标"
+    },
+    {
+     "title": "印尼业界吁勿骤停 EV 补贴，渗透率仅 15–17%",
+     "source": "Kompas",
+     "date": "2026-12-07",
+     "url": "https://otomotif.kompas.com/read/2026/12/07/072200815/insentif-ev-jangan-dicabut-mendadak-pasar-masih-lemah",
+     "tag": "政策",
+     "summary": "称财政支持需渐进退出，参照泰国经验"
+    }
+   ],
+   "sources": [
+    {
+     "name": "印尼机动车工业联合会(GAIKINDO)",
+     "url": "https://www.gaikindo.or.id/",
+     "type": "机构"
+    },
+    {
+     "name": "Oto.com 价格库",
+     "url": "https://www.oto.com/",
+     "type": "平台"
+    },
+    {
+     "name": "Moladin 车价",
+     "url": "https://moladin.com/",
+     "type": "平台"
+    }
+   ]
+  },
+  {
+   "code": "MY",
+   "name_zh": "马来西亚",
+   "name_en": "Malaysia",
+   "region": "apac",
+   "currency": "MYR",
+   "market_note": "Perodua一家占近四成，Bezza破十万；中国品牌份额升至8.9%，首超本田。",
+   "models": [
+    {
+     "name": "Perodua Bezza",
+     "name_zh": "第二国产车Bezza",
+     "segment": "小型轿车",
+     "price_local": 34580,
+     "price_basis": "new",
+     "price_note": "1.0 G 手动 OTR西马起价",
+     "sales": 100488,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.zigwheels.my/new-cars/perodua/bezza"
+    },
+    {
+     "name": "Perodua Axia",
+     "name_zh": "第二国产车Axia",
+     "segment": "小型掀背",
+     "price_local": 33900,
+     "price_basis": "new",
+     "price_note": "2026款 1.0 G 车价起",
+     "sales": 84291,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.carbase.my/search?on_sale=1&esptc=1&sort=price_low"
+    },
+    {
+     "name": "Perodua Myvi",
+     "name_zh": "第二国产车Myvi",
+     "segment": "小型掀背",
+     "price_local": 46500,
+     "price_basis": "new",
+     "price_note": "1.3 标准版 OTR起价",
+     "sales": 72724,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.zigwheels.my/new-cars/rm-20000-to-50000"
+    },
+    {
+     "name": "Proton Saga",
+     "name_zh": "宝腾Saga",
+     "segment": "小型轿车",
+     "price_local": 34800,
+     "price_basis": "new",
+     "price_note": "1.3 Standard OTR起价",
+     "sales": 70903,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.zigwheels.my/new-cars/below-1500cc"
+    },
+    {
+     "name": "Perodua Alza",
+     "name_zh": "第二国产车Alza",
+     "segment": "紧凑MPV",
+     "price_local": 62500,
+     "price_basis": "new",
+     "price_note": "1.5 X CVT OTR起价",
+     "sales": 45534,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.zigwheels.my/new-cars/below-1500cc"
+    },
+    {
+     "name": "Perodua Ativa",
+     "name_zh": "第二国产车Ativa",
+     "segment": "小型SUV",
+     "price_local": 62500,
+     "price_basis": "new",
+     "price_note": "1.0 X CVT OTR起价",
+     "sales": 38609,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.zigwheels.my/new-cars/below-1500cc"
+    }
+   ],
+   "cn": {
+    "share": 8.9,
+    "sales": 50638,
+    "period": "2026.1-8",
+    "yoy": null,
+    "brands": [
+     {
+      "name": "Chery",
+      "share": 2.1
+     },
+     {
+      "name": "Omoda Jaecoo",
+      "share": 1.6
+     },
+     {
+      "name": "BYD",
+      "share": 1.5
+     }
+    ],
+    "note": "1-8月注册50,638台，首次超过本田",
+    "source": "https://productnation.co/my/32024/chinese-car-brands-overtake-honda-malaysia-SkWm/",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "中国品牌车在马注册量首超本田，份额达8.9%",
+     "source": "ProductNation",
+     "date": "2026-10-02",
+     "url": "https://productnation.co/my/32024/chinese-car-brands-overtake-honda-malaysia-SkWm/",
+     "tag": "市场",
+     "summary": "从2018年0.4%升至8.9%，每11台有1台"
+    },
+    {
+     "title": "马来西亚10月汽车销量同比降7%，Perodua累销27.6万台",
+     "source": "GlobalData",
+     "date": "2026-11-13",
+     "url": "https://verdictcontent.globaldata.com/malaysia-vehicle-sales-decline-7-in-october/",
+     "tag": "市场",
+     "summary": "Bezza 8.12万台、Axia 6.79万台领跑"
+    },
+    {
+     "title": "Perodua 2025年销量创新高，市占近44%，Bezza连续两年破十万",
+     "source": "Perodua",
+     "date": "2026-01-13",
+     "url": "https://www.perodua.com.my/articles/perodua-expects-2025-tiv-to-surpass-2024-and-looks-at-a-better-2026",
+     "tag": "产业",
+     "summary": "Bezza 100,488、Axia 84,291、Myvi 72,724"
+    },
+    {
+     "title": "Proton e.MAS以40.9%份额稳居马来西亚电动车市场第一",
+     "source": "RTM",
+     "date": "2026-05-25",
+     "url": "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/proton-e-mas-kekal-kuasai-pasaran-ev-malaysia/",
+     "tag": "电动化",
+     "summary": "比亚迪24%、奇瑞9.5%分列二三位"
+    }
+   ],
+   "sources": [
+    {
+     "name": "马来西亚汽车协会(MAA)",
+     "url": "https://www.maa.org.my/",
+     "type": "机构"
+    },
+    {
+     "name": "陆路交通局(JPJ)注册数据",
+     "url": "https://www.jpj.gov.my/",
+     "type": "机构"
+    },
+    {
+     "name": "Paultan 销量专栏",
+     "url": "https://paultan.org/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "VN",
+   "name_zh": "越南",
+   "name_en": "Vietnam",
+   "region": "apac",
+   "currency": "VND",
+   "market_note": "VinFast本土称王占近半，2026年10月单月2.3万台；中国品牌仅3.6%。",
+   "models": [
+    {
+     "name": "VinFast VF 3",
+     "name_zh": "VinFast VF3",
+     "segment": "微型电动SUV",
+     "price_local": 285000000,
+     "price_basis": "new",
+     "price_note": "Eco 版含电池 2026/10 售价",
+     "sales": 44585,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://truonghuyauto.com/news/393/40/gia-o-to-vinfast-thang-102026-cap-nhat-day-du-cac-mau-xe"
+    },
+    {
+     "name": "VinFast VF 5",
+     "name_zh": "VinFast VF5",
+     "segment": "小型电动SUV",
+     "price_local": 471200000,
+     "price_basis": "new",
+     "price_note": "Plus 版 2026/9 起价",
+     "sales": 43913,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://baoquocte.vn/cap-nhat-bang-gia-xe-hang-vinfast-moi-nhat-thang-92026-442969.html"
+    },
+    {
+     "name": "VinFast Limo Green",
+     "name_zh": "VinFast Limo Green",
+     "segment": "电动MPV",
+     "price_local": 749000000,
+     "price_basis": "new",
+     "price_note": "2026/2 起价 749 triệu",
+     "sales": 27127,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://baoquocte.vn/cap-nhat-bang-gia-xe-hang-vinfast-moi-nhat-thang-22026-359353.html"
+    },
+    {
+     "name": "VinFast VF 6",
+     "name_zh": "VinFast VF6",
+     "segment": "紧凑电动SUV",
+     "price_local": 613700000,
+     "price_basis": "new",
+     "price_note": "Eco 版 2026/9 起价",
+     "sales": 23291,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://baoquocte.vn/cap-nhat-bang-gia-xe-hang-vinfast-moi-nhat-thang-92026-442969.html"
+    },
+    {
+     "name": "Mitsubishi Xpander",
+     "name_zh": "三菱Xpander",
+     "segment": "MPV",
+     "price_local": 555000000,
+     "price_basis": "new",
+     "price_note": "MT 版起价",
+     "sales": 19891,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://yeuvohai.com/gia-xe/mitsubishi"
+    },
+    {
+     "name": "Ford Ranger",
+     "name_zh": "福特Ranger",
+     "segment": "皮卡",
+     "price_local": 707000000,
+     "price_basis": "new",
+     "price_note": "2026/7 新车型 XLS 起价",
+     "sales": 18692,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.ford.com.vn/about/news/2026/ford-viet-nam-nang-cap-dai-san-pham-ranger/"
+    }
+   ],
+   "cn": {
+    "share": 3.6,
+    "sales": null,
+    "period": "2026.1-9",
+    "yoy": null,
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 1.0
+     },
+     {
+      "name": "MG",
+      "share": 0.8
+     },
+     {
+      "name": "Geely",
+      "share": 0.7
+     }
+    ],
+    "note": "9座以下乘用车注册仅占3.6%，品牌多销量小",
+    "source": "https://en.diendandoanhnghiep.vn/chinese-automakers-in-vietnam-new-competitive-landscape-and-power-of-local-partners-n46725.html",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "越南10月车市：短期低点与20万辆电动车历史里程碑",
+     "source": "VnEconomy",
+     "date": "2026-11-10",
+     "url": "https://vneconomy.vn/automotive/thi-truong-o-to-thang-102026-diem-trung-ngan-han-va-cot-moc-lich-su-200000-xe-dien.htm",
+     "tag": "电动化",
+     "summary": "VinFast 10月交付22,896台，前10月20.06万台"
+    },
+    {
+     "title": "VinFast年内第二次下调售价，最低188 triệu起",
+     "source": "Dân trí",
+     "date": "2026-07-06",
+     "url": "https://dantri.com.vn/o-to-xe-may/vinfast-cong-bo-gia-o-to-dien-moi-thap-nhat-188-trieu-dong-20260706113226586.htm",
+     "tag": "政策",
+     "summary": "7月5日起全系调价，最高降幅数千万盾"
+    },
+    {
+     "title": "中国车企进入越南：新竞争格局与本土伙伴的力量",
+     "source": "Diễn đàn Doanh nghiệp",
+     "date": "2026-11-10",
+     "url": "https://en.diendandoanhnghiep.vn/chinese-automakers-in-vietnam-new-competitive-landscape-and-power-of-local-partners-n46725.html",
+     "tag": "市场",
+     "summary": "前9月中国品牌乘用车注册仅占3.6%"
+    },
+    {
+     "title": "2025年越南十大畅销车：VinFast包揽前四",
+     "source": "Thanh Niên",
+     "date": "2026-01-14",
+     "url": "https://thanhnienviet.vn/10-o-to-ban-chay-nhat-viet-nam-trong-nam-2025-vinfast-chiem-4-vi-tri-dau-209262301005741457.htm",
+     "tag": "市场",
+     "summary": "VF3 44,585台、VF5 43,913台领跑"
+    }
+   ],
+   "sources": [
+    {
+     "name": "越南汽车制造商协会(VAMA)",
+     "url": "https://vama.org.vn/",
+     "type": "机构"
+    },
+    {
+     "name": "VinFast 官网",
+     "url": "https://vinfastauto.com/vn_vi",
+     "type": "厂商"
+    },
+    {
+     "name": "XE 价格库",
+     "url": "https://giaxe.net/",
+     "type": "平台"
+    }
+   ]
+  }
+ ]
+}

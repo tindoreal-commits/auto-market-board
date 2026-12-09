@@ -1,0 +1,613 @@
+{
+ "countries": [
+  {
+   "code": "AE",
+   "name_zh": "阿联酋",
+   "currency": "AED",
+   "market_note": "2025年新车销量33.58万辆增5.3%，皮卡与硬派SUV主导，中国品牌份额快速提升。",
+   "models": [
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田海拉克斯",
+     "segment": "皮卡",
+     "price_local": 135000,
+     "price_basis": "new",
+     "price_note": "2026款2.7L双排AT起价",
+     "sales": 19185,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.qcgys.com/show_article-87409.html"
+    },
+    {
+     "name": "Nissan Patrol",
+     "name_zh": "日产途乐",
+     "segment": "全尺寸SUV",
+     "price_local": 329800,
+     "price_basis": "new",
+     "price_note": "2026款3.5T LE迪拜报价",
+     "sales": 16769,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.qcgys.com/show_article-87409.html"
+    },
+    {
+     "name": "Toyota Land Cruiser",
+     "name_zh": "丰田兰德酷路泽",
+     "segment": "全尺寸SUV",
+     "price_local": 276900,
+     "price_basis": "new",
+     "price_note": "2026款4.0L GXR起价",
+     "sales": null,
+     "sales_period": null,
+     "attention": null,
+     "conf": "B",
+     "source": "https://uae.yallamotor.com/new-cars/toyota/land-cruiser"
+    },
+    {
+     "name": "Jetour T2",
+     "name_zh": "捷途T2",
+     "segment": "硬派SUV",
+     "price_local": 159990,
+     "price_basis": "new",
+     "price_note": "i-DM四驱PHEV报价",
+     "sales": null,
+     "sales_period": null,
+     "attention": null,
+     "conf": "B",
+     "source": "https://www.drivearabia.com/cars-for-sale/uae/jetour/t2-i-dm/t2-idm-4wd-600-hp-gcc-specs-elite-agency-warranty-25d7c46b87cb473bac141bb7e2d58ee9/"
+    },
+    {
+     "name": "Nissan Sunny",
+     "name_zh": "日产阳光",
+     "segment": "紧凑轿车",
+     "price_local": 66500,
+     "price_basis": "new",
+     "price_note": "2026款1.6L SV起价",
+     "sales": null,
+     "sales_period": null,
+     "attention": null,
+     "conf": "C",
+     "source": "https://uae.yallamotor.com/new-cars/nissan/sunny"
+    },
+    {
+     "name": "Mitsubishi Pajero",
+     "name_zh": "三菱帕杰罗",
+     "segment": "中大型SUV",
+     "price_local": 131900,
+     "price_basis": "new",
+     "price_note": "2026款3.0L GLS起价",
+     "sales": null,
+     "sales_period": null,
+     "attention": null,
+     "conf": "C",
+     "source": "https://uae.yallamotor.com/tools/compare/mitsubishi-pajero-2026-48819-vs-isuzu-d-max-2026-46609"
+    }
+   ],
+   "news": [
+    {
+     "title": "迪拜国际电动车展吸引300余家全球机构参展",
+     "source": "Al Khaleej 海湾报",
+     "date": "2026-11-11",
+     "url": "https://www.alkhaleej.ae/2026-11-11/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/300-%D8%AC%D9%87%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9",
+     "tag": "电动化",
+     "summary": "超300家机构、120位讲者参会，聚焦可持续出行与充电设施"
+    },
+    {
+     "title": "法拉利Luce纯电车型在迪拜完成海湾首次私密亮相",
+     "source": "Oto-Drive",
+     "date": "2026-10-15",
+     "url": "https://www.oto-drive.com/launches/middle-east-car-launches",
+     "tag": "新车",
+     "summary": "法拉利首款纯电Luce于10月15日在迪拜Alserkal Avenue私下展出"
+    },
+    {
+     "title": "沙迦推出The Motor Show滨水车展",
+     "source": "Gulf Today",
+     "date": "2026-10-05",
+     "url": "https://www.magzter.com/stories/dhnews/Gulf+Today/Shurooq+presents+The+Motor+Show+Sharjah+A+Waterfront+celebration+of+cars+community+and+family+fun-newsid-n729302967",
+     "tag": "市场",
+     "summary": "沙迦投资局与UAE Cars Club合作，10月3日起在Al Qasba开展"
+    },
+    {
+     "title": "阿联酋2025年商用车销量跃升、电动车快速增长",
+     "source": "JETRO 日本贸易振兴机构",
+     "date": "2026-07-15",
+     "url": "https://www.jetro.go.jp/biz/areareports/2026/7d003ca1ce996e3e.html",
+     "tag": "产业",
+     "summary": "海拉克斯增36.7%、途乐增27.1%，商用车与EV成增长双引擎"
+    },
+    {
+     "title": "海湾成中国车第二大出口市场，车企加速本地化",
+     "source": "Fortune",
+     "date": "2026-12-02",
+     "url": "https://fortune.com/2026/12/02/chinese-ev-investment-gathers-pace-as-gulf-pushes-for-local-production/",
+     "tag": "产业",
+     "summary": "2025 年海湾进口中国车 139 万辆，约占中国出口 1/6"
+    }
+   ],
+   "sources": [
+    "https://uae.yallamotor.com",
+    "https://www.dubicars.com",
+    "https://carswitch.com",
+    "https://gulfnews.com/business/automotive",
+    "https://www.drivearabia.com"
+   ]
+  },
+  {
+   "code": "SA",
+   "name_zh": "沙特阿拉伯",
+   "currency": "SAR",
+   "market_note": "2025年凯美瑞与雅绅特领跑，皮卡需求稳定，中国品牌加速进入。",
+   "models": [
+    {
+     "name": "Toyota Camry",
+     "name_zh": "丰田凯美瑞",
+     "segment": "中型轿车",
+     "price_local": 109825,
+     "price_basis": "new",
+     "price_note": "2026款E含税价",
+     "sales": 48317,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://ksa.motory.com/en/new-cars/toyota/camry/2026/toyota-camry-grande-2026-276702/"
+    },
+    {
+     "name": "Hyundai Accent",
+     "name_zh": "现代雅绅特",
+     "segment": "紧凑轿车",
+     "price_local": 71484,
+     "price_basis": "new",
+     "price_note": "2026款1.5L起价",
+     "sales": 41827,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://hyundaiksa.com/en/mynaghi/models/accent"
+    },
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田海拉克斯",
+     "segment": "皮卡",
+     "price_local": 112500,
+     "price_basis": "new",
+     "price_note": "2.8L单排4x4未含税",
+     "sales": 27370,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://carstore.toyota.com.sa/en/CV/2026/HILUX-SC/HILUX-SC-2-8-Pick-up-Diesel-AT-4x4/p/62238C0AFE4A4C6A6C1C49851E544484"
+    },
+    {
+     "name": "Kia Pegas",
+     "name_zh": "起亚Pegas",
+     "segment": "紧凑轿车",
+     "price_local": 50600,
+     "price_basis": "new",
+     "price_note": "2026款GL含税现金价",
+     "sales": 27077,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://syarah.com/en/years/2026/kia"
+    },
+    {
+     "name": "Nissan X-Trail",
+     "name_zh": "日产奇骏",
+     "segment": "中型SUV",
+     "price_local": 107999,
+     "price_basis": "new",
+     "price_note": "2026款S两驱5座起价",
+     "sales": 16283,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://en.nissan-saudiarabia.com/vehicles/new/x-trail/specifications.html"
+    },
+    {
+     "name": "Kia Sportage",
+     "name_zh": "起亚狮跑",
+     "segment": "紧凑SUV",
+     "price_local": 95335,
+     "price_basis": "new",
+     "price_note": "2026款GL含税价",
+     "sales": 9081,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.salehcars.com/en/cars/compare?carId1=695672a1ef81b67dcdef7a1d"
+    }
+   ],
+   "news": [
+    {
+     "title": "第20届吉达国际车展开幕，展至11月7日",
+     "source": "沙特通讯社 SPA",
+     "date": "2026-11-05",
+     "url": "https://www.spa.gov.sa/en/N2718739",
+     "tag": "新车",
+     "summary": "全球品牌与经销商参展，聚焦智能出行与2026款新车"
+    },
+    {
+     "title": "沙特汽修厂须允许客户现场观看维修",
+     "source": "Okaz／Saudi Life Guide",
+     "date": "2026-10-22",
+     "url": "https://saudilifeguide.com/car-workshop-rules-saudi-arabia/",
+     "tag": "政策",
+     "summary": "市政与住房部新规按维修类别分组并要求安装监控"
+    },
+    {
+     "title": "一汽豪华中国车批量出口沙特",
+     "source": "Sada News",
+     "date": "2026-10-09",
+     "url": "https://www.sadanews.ps/business/77716.html",
+     "tag": "市场",
+     "summary": "自天津港发运，一个月内进入沙特这一新海湾市场"
+    },
+    {
+     "title": "吉达车展落幕，签署新能源车与充电网络协议",
+     "source": "沙特通讯社 SPA",
+     "date": "2026-11-07",
+     "url": "https://www.spa.gov.sa/en/N2720398",
+     "tag": "电动化",
+     "summary": "经销商与厂商签供应链及替代能源车、充电设施协议"
+    }
+   ],
+   "sources": [
+    "https://ksa.hatla2ee.com",
+    "https://ksa.motory.com",
+    "https://syarah.com",
+    "https://www.spa.gov.sa",
+    "https://www.okaz.com.sa"
+   ]
+  },
+  {
+   "code": "ZA",
+   "name_zh": "南非",
+   "currency": "ZAR",
+   "market_note": "2025年销量创十年新高，Hilux居首；2026年前11月累计61.2万辆增11.6%。",
+   "models": [
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田海拉克斯",
+     "segment": "皮卡",
+     "price_local": 349324,
+     "price_basis": "new",
+     "price_note": "2026款2.0单排起价",
+     "sales": 36525,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.cars.co.za/for-sale/new/2026-Toyota-Hilux-2.0-VVTi-Single-Cab-Gauteng-Pretoria-North/11368245/"
+    },
+    {
+     "name": "Volkswagen Polo Vivo",
+     "name_zh": "大众Polo Vivo",
+     "segment": "小型掀背",
+     "price_local": 221900,
+     "price_basis": "new",
+     "price_note": "2026款1.4手动起价",
+     "sales": 26067,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.cfaomobility.co.za/used-cars/volkswagen/polo-vivo/polo-vivo-hatch-1-4/2026-0417-1578513"
+    },
+    {
+     "name": "Ford Ranger",
+     "name_zh": "福特Ranger",
+     "segment": "皮卡",
+     "price_local": 739600,
+     "price_basis": "new",
+     "price_note": "2026款2.0 XLT四驱双排",
+     "sales": 25465,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.nttgroup.co.za/new-cars-for-sale/?_make_model=ranger"
+    },
+    {
+     "name": "Suzuki Swift",
+     "name_zh": "铃木雨燕",
+     "segment": "小型掀背",
+     "price_local": 270900,
+     "price_basis": "new",
+     "price_note": "2026款1.2 GL起价",
+     "sales": 23921,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.nttgroup.co.za/new-car/model/suzuki/swift/"
+    },
+    {
+     "name": "Toyota Corolla Cross",
+     "name_zh": "丰田卡罗拉锐放",
+     "segment": "紧凑SUV",
+     "price_local": 454900,
+     "price_basis": "new",
+     "price_note": "2026款1.8 XR",
+     "sales": 22191,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.cfaomobility.co.za/used-cars/toyota/corolla-cross/corolla-cross-1-8-xr/2026-0194-1589050"
+    },
+    {
+     "name": "Isuzu D-Max",
+     "name_zh": "五十铃D-Max",
+     "segment": "皮卡",
+     "price_local": 457000,
+     "price_basis": "new",
+     "price_note": "2025款起价",
+     "sales": 21194,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://topauto.co.za/features/136625/best-selling-cars-in-south-africa-38/"
+    }
+   ],
+   "news": [
+    {
+     "title": "五十铃回升：南非2026年11月新车销量",
+     "source": "Cars.co.za",
+     "date": "2026-12-01",
+     "url": "https://www.cars.co.za/motoring-news/isuzu-bounces-back-sas-new-vehicle-sales-in-november-2026/366810/",
+     "tag": "市场",
+     "summary": "丰田南非以12623辆、21.9%份额继续领跑11月车市"
+    },
+    {
+     "title": "铃木创历史新高：南非2026年10月新车销量",
+     "source": "Cars.co.za",
+     "date": "2026-11-02",
+     "url": "https://www.cars.co.za/motoring-news/suzuki-hits-all-time-high-sas-new-vehicle-sales-in-october-2026/363573/",
+     "tag": "市场",
+     "summary": "10月出口增6.3%至38117辆，为今年1月以来首次正增长"
+    },
+    {
+     "title": "Naamsa：11月新车销量57659辆同比增5.0%",
+     "source": "Naamsa",
+     "date": "2026-12-01",
+     "url": "https://naamsa.net/wp-content/uploads/2026/12/20261201-naamsa-November-2026-New-Vehicle-Sales-Media-Release.pdf",
+     "tag": "产业",
+     "summary": "前11个月累计611747辆，同比增长11.6%"
+    },
+    {
+     "title": "南非10月汽车销量创2006年以来同月新高",
+     "source": "Trading Economics",
+     "date": "2026-11-02",
+     "url": "https://tradingeconomics.com/south-africa/total-vehicle-sales/news/597374",
+     "tag": "市场",
+     "summary": "10月总销量61890辆同比增10.4%，出口同步回升"
+    }
+   ],
+   "sources": [
+    "https://www.cars.co.za",
+    "https://www.autotrader.co.za",
+    "https://naamsa.net",
+    "https://www.gumtree.co.za",
+    "https://topauto.co.za"
+   ]
+  },
+  {
+   "code": "EG",
+   "name_zh": "埃及",
+   "currency": "EGP",
+   "market_note": "2025年销量17.37万辆增70%，2026年前9月再增26.3%，本地组装提速。",
+   "models": [
+    {
+     "name": "Nissan Sunny",
+     "name_zh": "日产阳光",
+     "segment": "紧凑轿车",
+     "price_local": 765000,
+     "price_basis": "new",
+     "price_note": "2026款Base AT起价",
+     "sales": 18020,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://en.nissan.com.eg/vehicles/new/sunny.html"
+    },
+    {
+     "name": "Hyundai Elantra AD",
+     "name_zh": "现代伊兰特AD",
+     "segment": "紧凑轿车",
+     "price_local": 935000,
+     "price_basis": "new",
+     "price_note": "2026款Baseline起价",
+     "sales": 8710,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://egypt.yallamotor.com/new-cars/search/hyundai/elantra-ad"
+    },
+    {
+     "name": "Chevrolet Optra",
+     "name_zh": "雪佛兰Optra",
+     "segment": "紧凑轿车",
+     "price_local": 724900,
+     "price_basis": "new",
+     "price_note": "2026款1.5 Luxury",
+     "sales": 6660,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://egypt.yallamotor.com/new-cars/search/chevrolet/optra/cn_new"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "紧凑轿车",
+     "price_local": 1280000,
+     "price_basis": "new",
+     "price_note": "2026款Active官方价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.contactcars.com/en/new-cars/toyota-corolla/year-2026"
+    },
+    {
+     "name": "MG 5",
+     "name_zh": "名爵5",
+     "segment": "紧凑轿车",
+     "price_local": 885000,
+     "price_basis": "new",
+     "price_note": "2026款经销商报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "C",
+     "source": "https://www.contactcars.com/en/new-cars/mg-5/for-sale/0d4e0ef96ec7"
+    },
+    {
+     "name": "Chery Tiggo 7",
+     "name_zh": "奇瑞瑞虎7",
+     "segment": "紧凑SUV",
+     "price_local": 1010000,
+     "price_basis": "new",
+     "price_note": "2026款官方价区间下限",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.contactcars.com/en/new-cars/chery-tiggo_7"
+    }
+   ],
+   "news": [
+    {
+     "title": "丰田在埃及发布海拉克斯改款与FG，售价最高1215万埃镑",
+     "source": "Masrawy 埃及今日",
+     "date": "2026-11-29",
+     "url": "https://www.masrawy.com/news/masrawytv/details/2026/11/29/3086291/",
+     "tag": "新车",
+     "summary": "海拉克斯前脸改款与FG同场上市，顶配达1215万埃镑"
+    },
+    {
+     "title": "埃及2026年前9月乘用车销量同比增26.3%",
+     "source": "Shorouk News 曙光报",
+     "date": "2026-11-18",
+     "url": "https://www.shorouknews.com/news/print.aspx?cdate=18112026&id=1c89eb29-ed45-4e42-b026-c1cfca885c25",
+     "tag": "市场",
+     "summary": "乘用车达11.61万辆，较去年同期增加逾2.1万辆"
+    },
+    {
+     "title": "2026埃及中国品牌官方代理盘点，三款车型转本地组装",
+     "source": "YallaMotor",
+     "date": "2026-11-22",
+     "url": "https://www.yallamotor.com/news/chinese-car-brands-egypt-2026-official-agents-55943",
+     "tag": "产业",
+     "summary": "CKD本地组装降低关税，今年秋季三款中国车型落地埃及"
+    },
+    {
+     "title": "海关专家：谣言直接影响埃及车市价格",
+     "source": "Masrawy 埃及今日",
+     "date": "2026-10-25",
+     "url": "https://www.masrawy.com/autos/autos_news/details/2026/10/25/3068353",
+     "tag": "政策",
+     "summary": "汇率、航运与区域局势共同推高进口成本，扰动定价"
+    }
+   ],
+   "sources": [
+    "https://www.contactcars.com",
+    "https://egypt.yallamotor.com",
+    "https://www.dubizzle.com.eg",
+    "https://biddex.com",
+    "https://www.amic.org.eg"
+   ]
+  },
+  {
+   "code": "MA",
+   "name_zh": "摩洛哥",
+   "currency": "MAD",
+   "market_note": "2025年洛根领跑，2026年前10月20.86万辆，全年有望创纪录。",
+   "models": [
+    {
+     "name": "Dacia Logan",
+     "name_zh": "达契亚Logan",
+     "segment": "紧凑轿车",
+     "price_local": 153000,
+     "price_basis": "new",
+     "price_note": "2026款1.0 TCe CVT展厅价",
+     "sales": 18282,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.moteur.ma/fr/neuf/voiture/dacia/logan/dacia-logan-10-tce-100-cvt-4456.html"
+    },
+    {
+     "name": "Dacia Sandero",
+     "name_zh": "达契亚Sandero",
+     "segment": "小型掀背",
+     "price_local": 122100,
+     "price_basis": "new",
+     "price_note": "Awel Move特惠起价",
+     "sales": 15572,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.dacia.ma/offres/offre-awel-move.html"
+    },
+    {
+     "name": "Renault Clio",
+     "name_zh": "雷诺Clio",
+     "segment": "小型掀背",
+     "price_local": 270000,
+     "price_basis": "new",
+     "price_note": "2026款Esprit Alpine顶配",
+     "sales": 13349,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://moteur.ma/fr/neuf/voiture/renault/clio/renault-clio-12-tce-essence-115-ch-edc-esprit-alpine-4634.html"
+    },
+    {
+     "name": "Peugeot 208",
+     "name_zh": "标致208",
+     "segment": "小型掀背",
+     "price_local": 189900,
+     "price_basis": "new",
+     "price_note": "2026款1.2 PureTech Active",
+     "sales": 11151,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://zylinders.com/guides/meilleure-citadine-maroc"
+    },
+    {
+     "name": "Dacia Duster",
+     "name_zh": "达契亚Duster",
+     "segment": "紧凑SUV",
+     "price_local": 232000,
+     "price_basis": "new",
+     "price_note": "2026款柴油Essential起价",
+     "sales": 8130,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.dacia.ma/notre-gamme/suv-duster/compare-specifications.html"
+    },
+    {
+     "name": "Dacia Jogger",
+     "name_zh": "达契亚Jogger",
+     "segment": "紧凑MPV",
+     "price_local": null,
+     "price_basis": "new",
+     "price_note": null,
+     "sales": 3191,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.wandaloo.com/autonews/marque/modele/top-100-des-meilleures-ventes-automobile-au-maroc-en-2025/4810.html"
+    }
+   ],
+   "news": [
+    {
+     "title": "摩洛哥车市前十个月售出20.86万辆，中国品牌改写格局",
+     "source": "L'Observateur du Maroc",
+     "date": "2026-11-04",
+     "url": "https://www.lodj.ma/Marche-Automobile-le-Maroc-bat-des-records-la-Chine-change-les-regles-du-jeu-_a190865.html",
+     "tag": "市场",
+     "summary": "AIVAM数据：1至10月20.86万辆，全年破纪录需再售2.67万辆"
+    },
+    {
+     "title": "摩洛哥车市料创年度纪录，商用车与电动化拉动",
+     "source": "Medias24",
+     "date": "2026-11-03",
+     "url": "https://medias24.com/2026/11/03/le-marche-automobile-se-dirige-vers-un-record-annuel-porte-par-les-utilitaires-et-lelectrique-1787299/",
+     "tag": "电动化",
+     "summary": "10月表现强劲，MG以2496辆居次、奇瑞2147辆创新高"
+    },
+    {
+     "title": "2026上半年摩洛哥新车注册13.17万辆同比增17.6%",
+     "source": "中国商务部",
+     "date": "2026-07-15",
+     "url": "https://ma.mofcom.gov.cn/mlgjj/art/2026/art_fc7071bab49e42a9a7abc5ed5eef8c62.html",
+     "tag": "市场",
+     "summary": "轻型商用车1.49万辆增17.5%，占市场份额11.3%"
+    }
+   ],
+   "sources": [
+    "https://www.avito.ma",
+    "https://www.moteur.ma",
+    "https://www.wandaloo.com",
+    "https://medias24.com",
+    "https://www.aivam.org.ma"
+   ]
+  }
+ ]
+}

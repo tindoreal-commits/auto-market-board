@@ -1,0 +1,1094 @@
+{
+ "countries": [
+  {
+   "code": "DE",
+   "name_zh": "德国",
+   "name_en": "Germany",
+   "region": "europe",
+   "currency": "EUR",
+   "market_note": "欧洲最大市场，2025年288万辆，BEV约22%，中国品牌份额快速上升。",
+   "models": [
+    {
+     "name": "VW Golf",
+     "name_zh": "大众高尔夫",
+     "segment": "C",
+     "price_local": 32080,
+     "price_basis": "new",
+     "price_note": "1.5 TSI 116PS Life 指导价，含19% VAT",
+     "sales": 85023,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.netzwelt.de/schnaeppchen/259322-vw-golf-8-leasing-angebote-0910.html"
+    },
+    {
+     "name": "VW T-Roc",
+     "name_zh": "大众T-Roc",
+     "segment": "C",
+     "price_local": 30995,
+     "price_basis": "new",
+     "price_note": "1.5 eTSI Trend DSG 起价，含VAT",
+     "sales": 78264,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/2generation/"
+    },
+    {
+     "name": "VW Tiguan",
+     "name_zh": "大众途观",
+     "segment": "C",
+     "price_local": 36995,
+     "price_basis": "new",
+     "price_note": "1.5 eTSI DSG Life 新车报价，含VAT",
+     "sales": 63316,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.meinauto.de/fahrzeugsuche/detail/d2e46032e456f95b93c19701143b0a7f345386a0"
+    },
+    {
+     "name": "Opel Corsa",
+     "name_zh": "欧宝Corsa",
+     "segment": "B",
+     "price_local": 28590,
+     "price_basis": "new",
+     "price_note": "1.2 Turbo 74kW GS 指导价",
+     "sales": 48581,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.meinauto.de/fahrzeugsuche/detail/081c47224887f5b2e995bf694ec6ae4edbd27cc8/"
+    },
+    {
+     "name": "BMW X1",
+     "name_zh": "宝马X1",
+     "segment": "C",
+     "price_local": 53830,
+     "price_basis": "new",
+     "price_note": "sDrive18i M Sportpaket Pro 指导价",
+     "sales": 47143,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/340927/"
+    },
+    {
+     "name": "Skoda Octavia",
+     "name_zh": "斯柯达明锐",
+     "segment": "C",
+     "price_local": 32140,
+     "price_basis": "new",
+     "price_note": "1.5 TSI MHEV Essence 指导价，含VAT",
+     "sales": 44890,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.carwow.de/skoda/octavia"
+    }
+   ],
+   "cn": {
+    "share": 2.4,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 0.8
+     },
+     {
+      "name": "MG",
+      "share": 0.6
+     }
+    ],
+    "note": "BYD与MG合计过半，BEV为主",
+    "source": "https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm01_2026_n_12_25_pm_komplett.html",
+    "conf": "A"
+   },
+   "news": [
+    {
+     "title": "德国11月新车26.17万辆，纯电占比38%",
+     "source": "KBA/press.news",
+     "date": "2026-12-03",
+     "url": "https://press.news/de/article/254552-fahrzeugzulassungen-im-november-2026",
+     "tag": "电动化",
+     "summary": "11月新乘用车同比+4.4%，纯电9.94万辆、份额38.0%创新高"
+    },
+    {
+     "title": "德国纯电单月注册近10万辆，同比增78%",
+     "source": "mobiflip",
+     "date": "2026-12-02",
+     "url": "https://www.mobiflip.de/elektroautos-explodieren-bei-neuzulassungen-elektroautos-erreichen-38-prozent/",
+     "tag": "电动化",
+     "summary": "KBA数据显示11月纯电99,389辆，同比+78.3%"
+    },
+    {
+     "title": "德国10月纯电份额37%，首超汽油加柴油",
+     "source": "tportal",
+     "date": "2026-11-08",
+     "url": "https://www.tportal.hr/autozona/clanak/na-najvecem-europskom-trzistu-automobila-dogodio-se-povijesni-zaokret-pogledajte-tko-sada-dominira-20261108",
+     "tag": "市场",
+     "summary": "10月注册超25.4万辆，纯电37%"
+    },
+    {
+     "title": "德国电动车补贴资金或提前耗尽",
+     "source": "DPA/Zonebourse",
+     "date": "2026-11-11",
+     "url": "https://ch.zonebourse.com/actualite-bourse/le-ministere-previent-qua-il-pourrait-ne-plus-y-avoir-de-fonds-pour-les-voitures-electriques-ce785edbdf8ff72d",
+     "tag": "政策",
+     "summary": "联邦部门称新购车补贴申请踊跃，资金可能提前用完"
+    },
+    {
+     "title": "德国电动车折扣收窄，补贴按收入 1500–6000 欧元",
+     "source": "Volksstimme / dpa",
+     "date": "2026-12-05",
+     "url": "https://www.volksstimme.de/deutschland-und-welt/wirtschaft/auf-neue-e-autos-gibt-es-weniger-rabatt-4368437",
+     "tag": "市场",
+     "summary": "高收入家庭不再享补贴，交付周期同步拉长"
+    },
+    {
+     "title": "大众 ID. Polo 等车周期最长 21 个月",
+     "source": "n-tv",
+     "date": "2026-12-05",
+     "url": "https://www.n-tv.de/wirtschaft/Warum-VW-und-Co-mit-der-Nachfrage-nach-E-Autos-kaempfen-id31603966.html",
+     "tag": "产业",
+     "summary": "奔驰部分车型订单也已排到明年"
+    },
+    {
+     "title": "奔驰与工会达成降本协议，承诺不关德国工厂",
+     "source": "联合早报",
+     "date": "2026-12-06",
+     "url": "https://www.zaobao.com.sg/finance/world/story20261206-10113486",
+     "tag": "产业",
+     "summary": "员工每周多 2.5 小时无薪工作换岗位保障"
+    },
+    {
+     "title": "奔驰以免费工时换保厂，人工成本降 8%",
+     "source": "环球时报 / 光明网",
+     "date": "2026-12-08",
+     "url": "https://m.gmw.cn/2026-12/08/content_1304592922.htm",
+     "tag": "产业",
+     "summary": "中国区三季度销量降 31%，距 20% 降本目标仍远"
+    }
+   ],
+   "sources": [
+    {
+     "name": "KBA",
+     "url": "https://www.kba.de/",
+     "type": "机构"
+    },
+    {
+     "name": "auto-stats.eu",
+     "url": "https://auto-stats.eu/",
+     "type": "数据"
+    },
+    {
+     "name": "ADAC Autokatalog",
+     "url": "https://www.adac.de/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "FR",
+   "name_zh": "法国",
+   "name_en": "France",
+   "region": "europe",
+   "currency": "EUR",
+   "market_note": "2025年约172万辆，Clio领跑，BEV份额约20%，中国品牌仍低但增速快。",
+   "models": [
+    {
+     "name": "Renault Clio",
+     "name_zh": "雷诺Clio",
+     "segment": "B",
+     "price_local": 19900,
+     "price_basis": "new",
+     "price_note": "新一代Clio起价，含20% TVA",
+     "sales": 101892,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.renault.fr/gamme.html"
+    },
+    {
+     "name": "Peugeot 208",
+     "name_zh": "标致208",
+     "segment": "B",
+     "price_local": 20500,
+     "price_basis": "new",
+     "price_note": "Turbo 100 Style 起价，含TVA",
+     "sales": 73092,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.groupe-bernier.com/voitures/neuves/peugeot/"
+    },
+    {
+     "name": "Dacia Sandero",
+     "name_zh": "达契亚Sandero",
+     "segment": "B",
+     "price_local": 13290,
+     "price_basis": "new",
+     "price_note": "1.0 SCe 65 Essential，含TVA",
+     "sales": 64399,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.largus.fr/actualite-automobile/prix-dacia-sandero-2026-labandon-du-plus-petit-moteur-fait-grimper-les-tarifs-40005454.html"
+    },
+    {
+     "name": "Renault 5 E-Tech",
+     "name_zh": "雷诺5 E-Tech",
+     "segment": "B",
+     "price_local": 24990,
+     "price_basis": "new",
+     "price_note": "Five城市版目录价，含TVA",
+     "sales": 37997,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://media.renault.com/"
+    },
+    {
+     "name": "Renault Captur",
+     "name_zh": "雷诺Captur",
+     "segment": "B",
+     "price_local": 26400,
+     "price_basis": "new",
+     "price_note": "Evolution Eco-G 120 起价，含TVA",
+     "sales": 36912,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://media.renault.com/"
+    },
+    {
+     "name": "Peugeot 3008",
+     "name_zh": "标致3008",
+     "segment": "C",
+     "price_local": 38900,
+     "price_basis": "new",
+     "price_note": "1.2 Hybrid 145 Allure 起价，含TVA",
+     "sales": 38675,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.largus.fr/prix-du-neuf/peugeot/3008.html"
+    }
+   ],
+   "cn": {
+    "share": 1.4,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 0.4
+     },
+     {
+      "name": "MG",
+      "share": 0.3
+     }
+    ],
+    "note": "纯电车型中中国品牌占约7.5%",
+    "source": "https://www.autojournal.fr/environnement/voitures-electriques/comment-se-sont-porte-les-constructeurs-automobiles-chinois-en-2025-401115.html",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "法国11月车市+13%，纯电47%首超混动",
+     "source": "Le Blog Auto",
+     "date": "2026-12-02",
+     "url": "https://www.leblogauto.com/actualites/marche-francais-de-novembre-2026-lelectrique-en-tete/",
+     "tag": "电动化",
+     "summary": "特斯拉与中国品牌为本轮增长主要受益者"
+    },
+    {
+     "title": "法国10月车市回暖，电动化加速",
+     "source": "Automobile Magazine",
+     "date": "2026-11-02",
+     "url": "https://www.automobile-magazine.fr/economie-politique/article/53692-marche-automobile-en-france-les-chiffres-d-octobre-2026-revelent-un-bouleversement-inattendu",
+     "tag": "市场",
+     "summary": "电动车份额远超上年同期24%，CEE补贴最高5,700欧元"
+    },
+    {
+     "title": "11月法国电动车销量榜：雷诺领先标致",
+     "source": "Journal Auto",
+     "date": "2026-12-01",
+     "url": "https://journalauto.com/constructeurs/qui-sont-les-champions-de-lelectrique-en-novembre-2026/",
+     "tag": "市场",
+     "summary": "Kia EV2第七、Dacia Spring第十三"
+    },
+    {
+     "title": "法国“电动车助推”补贴取代旧奖金",
+     "source": "SDES",
+     "date": "2026-10-30",
+     "url": "https://www.statistiques.developpement-durable.gouv.fr/publicationweb/866?type=versionimprimable",
+     "tag": "政策",
+     "summary": "补贴规则不变、金额略升，由CEE融资"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PFA/AAA Data",
+     "url": "https://www.auto-moto.com/",
+     "type": "数据"
+    },
+    {
+     "name": "Renault France",
+     "url": "https://www.renault.fr/",
+     "type": "厂商"
+    },
+    {
+     "name": "L'Argus",
+     "url": "https://www.largus.fr/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "IT",
+   "name_zh": "意大利",
+   "name_en": "Italy",
+   "region": "europe",
+   "currency": "EUR",
+   "market_note": "2025年152.6万辆，混动44%，中国品牌份额升至8.4%。",
+   "models": [
+    {
+     "name": "Fiat Panda",
+     "name_zh": "菲亚特Panda",
+     "segment": "A",
+     "price_local": 12000,
+     "price_basis": "new",
+     "price_note": "1.0轻混，区间1.2万–1.51万欧元，含22% IVA",
+     "sales": 102485,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.corriere.it/motori/cards/le-auto-piu-economiche-attualmente-in-vendita-in-italia/fiat-panda.shtml"
+    },
+    {
+     "name": "Dacia Sandero",
+     "name_zh": "达契亚Sandero",
+     "segment": "B",
+     "price_local": 14800,
+     "price_basis": "new",
+     "price_note": "SCe 65 Essential，含IVA",
+     "sales": 49445,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.quattroruote.it/"
+    },
+    {
+     "name": "Jeep Avenger",
+     "name_zh": "Jeep Avenger",
+     "segment": "B",
+     "price_local": 25700,
+     "price_basis": "new",
+     "price_note": "Turbo 100 Longitude，含IVA",
+     "sales": 48376,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://it.motor1.com/news/795687/jeep-avenger-2026-foto-motori-prezzi/"
+    },
+    {
+     "name": "Citroen C3",
+     "name_zh": "雪铁龙C3",
+     "segment": "B",
+     "price_local": 17156,
+     "price_basis": "new",
+     "price_note": "Turbo 100 YOU 目录价，含IVA",
+     "sales": 38442,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.citroen.it/landingpage/c3.html"
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "name_zh": "丰田Yaris Cross",
+     "segment": "B",
+     "price_local": 29600,
+     "price_basis": "new",
+     "price_note": "1.5H E-CVT 起价，含IVA",
+     "sales": 37386,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.barchetti.it/"
+    },
+    {
+     "name": "Toyota Yaris",
+     "name_zh": "丰田Yaris",
+     "segment": "B",
+     "price_local": 24750,
+     "price_basis": "new",
+     "price_note": "Hybrid 115 目录价，含IVA",
+     "sales": 33846,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.toyota.it/promozione/yaris-hybrid"
+    }
+   ],
+   "cn": {
+    "share": 8.4,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "MG",
+      "share": 3.3
+     },
+     {
+      "name": "BYD",
+      "share": 1.5
+     }
+    ],
+    "note": "MG 4.99万辆、BYD 2.36万辆（+748%）",
+    "source": "https://www.automoto.it/news/auto-cinesi-in-italia-nel-2025-e-boom-di-vendite-una-su-dodici-e-made-in-china.html",
+    "conf": "A"
+   },
+   "news": [
+    {
+     "title": "意大利11月新车注册+5.2%，连续增长",
+     "source": "la Repubblica",
+     "date": "2026-12-01",
+     "url": "https://finanza.repubblica.it/News/2026/12/01/mercato_auto_italiano_ancora_in_crescita_+5_2percento_a_novembre-243/",
+     "tag": "市场",
+     "summary": "增幅高于10月，但低于受补贴推动的2025年11月"
+    },
+    {
+     "title": "11月意大利纯电份额7.4%，同比大降",
+     "source": "Automoto.it",
+     "date": "2026-12-02",
+     "url": "https://www.automoto.it/news/mercato-auto-novembre-2026-il-ribaltone-che-spiazza-tutti-crollano-due-motorizzazioni-storiche-ma-un-altra-quasi-raddoppia.html",
+     "tag": "电动化",
+     "summary": "BEV仅9,760辆(-36.2%)，PHEV升至12.6%"
+    },
+    {
+     "title": "11月意大利畅销车榜出炉",
+     "source": "Motor1 Italia",
+     "date": "2026-12-01",
+     "url": "https://it.motor1.com/news/817410/auto-piu-vendute-italia-novembre-2026-classifica/",
+     "tag": "市场",
+     "summary": "Panda仍领跑，BEV与PHEV走势分化"
+    },
+    {
+     "title": "意大利车市12连涨，中国品牌继续扩张",
+     "source": "Il Gazzettino",
+     "date": "2026-12-01",
+     "url": "https://www.ilgazzettino.it/economia/news/mercato_auto_12_mese_in_crescita_in_italia_5_16_ma_l_elettrico_arranca_brand_cinesi_sempre_in_grande_crescita-9926813.html",
+     "tag": "产业",
+     "summary": "+5.16%，纯电停滞、经销商信心下滑"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNRAE",
+     "url": "https://unrae.it/",
+     "type": "机构"
+    },
+    {
+     "name": "L'Automobile (ACI)",
+     "url": "https://www.lautomobile.aci.it/",
+     "type": "媒体"
+    },
+    {
+     "name": "Quattroruote",
+     "url": "https://www.quattroruote.it/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "ES",
+   "name_zh": "西班牙",
+   "name_en": "Spain",
+   "region": "europe",
+   "currency": "EUR",
+   "market_note": "2025年114.9万辆(+12.9%)，Sandero三连冠，中国车约占一成。",
+   "models": [
+    {
+     "name": "Dacia Sandero",
+     "name_zh": "达契亚Sandero",
+     "segment": "B",
+     "price_local": 13490,
+     "price_basis": "new",
+     "price_note": "SCe 65 起价，含21% IVA",
+     "sales": 38548,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.km77.com/coches/dacia/sandero/2026/stepway"
+    },
+    {
+     "name": "Renault Clio",
+     "name_zh": "雷诺Clio",
+     "segment": "B",
+     "price_local": 20340,
+     "price_basis": "new",
+     "price_note": "汽油版起价，含IVA",
+     "sales": 27104,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.km77.com/"
+    },
+    {
+     "name": "MG ZS",
+     "name_zh": "MG ZS",
+     "segment": "B",
+     "price_local": 20840,
+     "price_basis": "new",
+     "price_note": "1.5 舒适版，含IVA",
+     "sales": 23731,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.mgmotor.es/configurator/zs"
+    },
+    {
+     "name": "Seat Ibiza",
+     "name_zh": "西雅特Ibiza",
+     "segment": "B",
+     "price_local": 19900,
+     "price_basis": "new",
+     "price_note": "2026款1.0 MPI起价，含IVA",
+     "sales": 23201,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://periodismodelmotor.com/"
+    },
+    {
+     "name": "Hyundai Tucson",
+     "name_zh": "现代途胜",
+     "segment": "C",
+     "price_local": 31900,
+     "price_basis": "new",
+     "price_note": "1.6T 起价，含IVA",
+     "sales": 21974,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://etiqueta0.com/coches/hyundai/tucson"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "C",
+     "price_local": 32300,
+     "price_basis": "new",
+     "price_note": "Hybrid 140 Active 目录价，含IVA",
+     "sales": 20833,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.ahorrove.es/modelos/toyota-corolla-hybrid/"
+    }
+   ],
+   "cn": {
+    "share": 10.0,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "MG",
+      "share": 3.9
+     },
+     {
+      "name": "BYD",
+      "share": 2.2
+     },
+     {
+      "name": "Omoda",
+      "share": 1.2
+     }
+    ],
+    "note": "每10辆新车约1辆中国品牌",
+    "source": "https://www.motor16.com/noticias/ventas-coches-toyota-sandero/",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "西班牙11月电动车注册创历史新高",
+     "source": "Forocoches Eléctricos",
+     "date": "2026-12-02",
+     "url": "https://forococheselectricos.com/noticias/ventas-de-coches-electricos-en-espana-noviembre-2026-20261202-43011.html",
+     "tag": "电动化",
+     "summary": "特斯拉收复失地，中国品牌继续扩大份额，补贴已近枯竭"
+    },
+    {
+     "title": "11月电动化车注册同比增49.8%",
+     "source": "GANVAM",
+     "date": "2026-12-01",
+     "url": "https://ganvam.es/las-matriculaciones-de-vehiculos-electrificados-suben-casi-un-50-en-noviembre/",
+     "tag": "市场",
+     "summary": "纯电与插混合计继续放量，11月创同期新高"
+    },
+    {
+     "title": "西班牙电动车补贴数日内告罄",
+     "source": "Forocoches Eléctricos",
+     "date": "2026-11-19",
+     "url": "https://forococheselectricos.com/noticias/ayudas-coches-electricos-espana-agotan-2026-20261119-42859.html",
+     "tag": "政策",
+     "summary": "已申请3.26亿欧元，占3.5亿预算逾93%"
+    },
+    {
+     "title": "Plan Auto+补贴月底结束且无追加资金",
+     "source": "Forocoches Eléctricos",
+     "date": "2026-11-09",
+     "url": "https://forococheselectricos.com/noticias/plan-auto-se-acabara-finales-mes-20261109-42725.html",
+     "tag": "政策",
+     "summary": "今年BEV+PHEV已占注册量24.6%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ANFAC/DGT",
+     "url": "https://www.anfac.com/",
+     "type": "机构"
+    },
+    {
+     "name": "km77",
+     "url": "https://www.km77.com/",
+     "type": "媒体"
+    },
+    {
+     "name": "MG España",
+     "url": "https://www.mgmotor.es/",
+     "type": "厂商"
+    }
+   ]
+  },
+  {
+   "code": "BE",
+   "name_zh": "比利时",
+   "name_en": "Belgium",
+   "region": "europe",
+   "currency": "EUR",
+   "market_note": "2025年约43万辆，公司与租赁占比高，纯电近四成，中国品牌加速。",
+   "models": [
+    {
+     "name": "BMW X1",
+     "name_zh": "宝马X1",
+     "segment": "C",
+     "price_local": 41000,
+     "price_basis": "new",
+     "price_note": "汽油版起价，含21% VAT",
+     "sales": 15270,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.moniteurautomobile.be/"
+    },
+    {
+     "name": "Dacia Sandero",
+     "name_zh": "达契亚Sandero",
+     "segment": "B",
+     "price_local": 19890,
+     "price_basis": "new",
+     "price_note": "Hybrid 155 Expression 起价，含VAT",
+     "sales": 10522,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.vroom.be/"
+    },
+    {
+     "name": "Opel Corsa",
+     "name_zh": "欧宝Corsa",
+     "segment": "B",
+     "price_local": 15990,
+     "price_basis": "new",
+     "price_note": "1.2 Turbo 100 Start 促销价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "C",
+     "source": "https://www.opel.be/fr/offers/offres-vehicules-particuliers/corsa.html"
+    },
+    {
+     "name": "VW Golf",
+     "name_zh": "大众高尔夫",
+     "segment": "C",
+     "price_local": 34500,
+     "price_basis": "new",
+     "price_note": "1.5 eTSI 起价，含VAT",
+     "sales": null,
+     "sales_period": null,
+     "conf": "C",
+     "source": "https://www.vroom.be/fr/information/top-immatriculations-voitures-populaires-belgique-2025"
+    },
+    {
+     "name": "Peugeot 2008",
+     "name_zh": "标致2008",
+     "segment": "B",
+     "price_local": 29900,
+     "price_basis": "new",
+     "price_note": "1.2 Hybrid 起价，含VAT",
+     "sales": null,
+     "sales_period": null,
+     "conf": "C",
+     "source": "https://www.peugeot.be/fr/acheter/offres-vehicules-particuliers/peugeot-2008-essence-offre.html"
+    },
+    {
+     "name": "Renault Clio",
+     "name_zh": "雷诺Clio",
+     "segment": "B",
+     "price_local": 21900,
+     "price_basis": "new",
+     "price_note": "汽油版起价，含VAT",
+     "sales": null,
+     "sales_period": null,
+     "conf": "C",
+     "source": "https://www.vroom.be/"
+    }
+   ],
+   "cn": {
+    "share": 5.0,
+    "period": "2026 YTD",
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 2.1
+     },
+     {
+      "name": "MG",
+      "share": 1.8
+     }
+    ],
+    "note": "BYD首破2%，MG靠ZS/HS放量",
+    "source": "https://press.bydauto.be/byd-belgium-franchit-pour-la-premiere-fois-la-barre-des-2-de-part-de-marche-en-belgique",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "比利时11月新车注册+5.3%",
+     "source": "DH/Febiac",
+     "date": "2026-12-01",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/hausse-de-53-des-immatriculations-de-vehicules-neufs-en-novembre-RYTM4J7O4VAEPEZQDUOZOLL3NA/",
+     "tag": "市场",
+     "summary": "11月注册逾2.95万辆，前11月38.18万辆微降1%"
+    },
+    {
+     "title": "比利时10月车市-5.9%，BYD加速",
+     "source": "Moniteur Automobile",
+     "date": "2026-11-05",
+     "url": "https://www.moniteurautomobile.be/actu-auto/marche/photos--marche-auto-belge-59-en-octobre-2026-dacia-decroche-byd-accelere.html",
+     "tag": "市场",
+     "summary": "10月新车31,949辆，工作日减少是部分原因"
+    },
+    {
+     "title": "比利时柴油仅剩1.5%，纯电48.5%创纪录",
+     "source": "Gocar",
+     "date": "2026-11-12",
+     "url": "https://gocar.be/fr/actu-auto/marche-auto/en-belgique-le-diesel-a-1-virgule-5-pourcents-du-marche-neuf-qui-laurait-cru",
+     "tag": "电动化",
+     "summary": "10月纯电份额48.5%，为公司车税务改革结果"
+    },
+    {
+     "title": "比利时2026年最畅销车型榜更新",
+     "source": "Autonieuws",
+     "date": "2026-10-15",
+     "url": "https://autonieuws.be/ook-heel-nieuwsgierig-naar-de-populairste-automodellen-in-belgie/",
+     "tag": "市场",
+     "summary": "FEBIAC前20榜：Sandero等紧凑级车型居前"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FEBIAC",
+     "url": "https://febiac.be/",
+     "type": "机构"
+    },
+    {
+     "name": "Moniteur Automobile",
+     "url": "https://www.moniteurautomobile.be/",
+     "type": "媒体"
+    },
+    {
+     "name": "Vroom.be",
+     "url": "https://www.vroom.be/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "NL",
+   "name_zh": "荷兰",
+   "name_en": "Netherlands",
+   "region": "europe",
+   "currency": "EUR",
+   "market_note": "2025年38.8万辆，纯电约45%，税制推高车价、租赁占比过半。",
+   "models": [
+    {
+     "name": "Skoda Elroq",
+     "name_zh": "斯柯达Elroq",
+     "segment": "C",
+     "price_local": 33605,
+     "price_basis": "new",
+     "price_note": "Elroq 50 起价（含BPM/21% VAT）",
+     "sales": 11960,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.autotrack.nl/"
+    },
+    {
+     "name": "Kia EV3",
+     "name_zh": "起亚EV3",
+     "segment": "C",
+     "price_local": 36995,
+     "price_basis": "new",
+     "price_note": "Air 版起价，含VAT",
+     "sales": 10973,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.kia.com/nl/kies-je-kia/acties/ev3/"
+    },
+    {
+     "name": "Tesla Model Y",
+     "name_zh": "特斯拉Model Y",
+     "segment": "D",
+     "price_local": 39990,
+     "price_basis": "new",
+     "price_note": "Standard 起价，含VAT",
+     "sales": 10790,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.autoblog.nl/"
+    },
+    {
+     "name": "Kia Picanto",
+     "name_zh": "起亚Picanto",
+     "segment": "A",
+     "price_local": 20090,
+     "price_basis": "new",
+     "price_note": "1.0 DynamicLine 新车报价，含VAT",
+     "sales": 8858,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.viabovag.nl/"
+    },
+    {
+     "name": "Toyota Aygo X",
+     "name_zh": "丰田Aygo X",
+     "segment": "A",
+     "price_local": 23045,
+     "price_basis": "new",
+     "price_note": "Hybrid 115 Play 新车报价，含VAT",
+     "sales": 6947,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://occasions.toyota.nl/"
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "name_zh": "丰田Yaris Cross",
+     "segment": "B",
+     "price_local": 28900,
+     "price_basis": "new",
+     "price_note": "1.5 Hybrid 起价，含VAT",
+     "sales": 6839,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.allecijfers.nl/auto/toyota-yaris-cross/"
+    }
+   ],
+   "cn": {
+    "share": 2.8,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 1.1
+     },
+     {
+      "name": "MG",
+      "share": 0.7
+     }
+    ],
+    "note": "纯电为主，Lynk&Co另计",
+    "source": "https://www.autovisie.nl/",
+    "conf": "C"
+   },
+   "news": [
+    {
+     "title": "荷兰11月新车36,286辆，同比+2.9%",
+     "source": "BOVAG/RAI（ANP）",
+     "date": "2026-12-01",
+     "url": "https://persportaal.anp.nl/artikel/aca22aa0-51c5-4dae-8770-3ca508ae016e/meer-nieuwe-personenautos-in-november",
+     "tag": "市场",
+     "summary": "RDC数据，全年预计约38.4万辆"
+    },
+    {
+     "title": "11月销量：特斯拉居首，中国品牌逼近",
+     "source": "TopGear NL",
+     "date": "2026-12-02",
+     "url": "https://topgear.nl/autonieuws/autoverkoop-november-2026-tesla-chinese-merken/",
+     "tag": "市场",
+     "summary": "Kia同比多卖逾千辆，Elroq单月回落至281辆"
+    },
+    {
+     "title": "Leapmotor B03荷兰起价公布",
+     "source": "AutoRAI",
+     "date": "2026-12-02",
+     "url": "https://autorai.nl/vanafprijs-leapmotor-b03-concurrenten/",
+     "tag": "新车",
+     "summary": "入门纯电与同级车型价格对比"
+    },
+    {
+     "title": "荷兰消费者转向可负担车型",
+     "source": "AutoTrack",
+     "date": "2026-12-01",
+     "url": "https://www.autotrack.nl/blog/nieuws/de-nederlandse-autokoper-gaat-voor-betaalbaarheid-in-augustus-2025",
+     "tag": "市场",
+     "summary": "BPM与bijtelling使小型车更受青睐"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RAI Vereniging/BOVAG",
+     "url": "https://www.rai.nl/",
+     "type": "机构"
+    },
+    {
+     "name": "AutoRAI.nl",
+     "url": "https://autorai.nl/",
+     "type": "媒体"
+    },
+    {
+     "name": "Kia Nederland",
+     "url": "https://www.kia.com/nl/",
+     "type": "厂商"
+    }
+   ]
+  },
+  {
+   "code": "NO",
+   "name_zh": "挪威",
+   "name_en": "Norway",
+   "region": "europe",
+   "currency": "NOK",
+   "market_note": "2025年17.96万辆创纪录，纯电95.9%，2026年起加征增值税。",
+   "models": [
+    {
+     "name": "Tesla Model Y",
+     "name_zh": "特斯拉Model Y",
+     "segment": "D",
+     "price_local": 450560,
+     "price_basis": "new",
+     "price_note": "Standard后驱起价，含税及冬季胎",
+     "sales": 27621,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://elbil.no/billigere-variant-av-tesla-model-y-ute-na/"
+    },
+    {
+     "name": "VW ID.4",
+     "name_zh": "大众ID.4",
+     "segment": "C",
+     "price_local": 490900,
+     "price_basis": "new",
+     "price_note": "ID.4起价，含25% MVA",
+     "sales": 8802,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.volkswagen.no/no/alle-bilmodeller/id4.html"
+    },
+    {
+     "name": "Toyota bZ4X",
+     "name_zh": "丰田bZ4X",
+     "segment": "C",
+     "price_local": 521500,
+     "price_basis": "new",
+     "price_note": "bZ4X Touring 2WD Active Tech 起价",
+     "sales": 7274,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://toyotanews.no/"
+    },
+    {
+     "name": "VW ID.7",
+     "name_zh": "大众ID.7",
+     "segment": "D",
+     "price_local": 599900,
+     "price_basis": "new",
+     "price_note": "ID.7 Tourer 起价，含MVA",
+     "sales": 6976,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.volkswagen.no/no/alle-bilmodeller/id7-tourer.html"
+    },
+    {
+     "name": "Tesla Model 3",
+     "name_zh": "特斯拉Model 3",
+     "segment": "D",
+     "price_local": 330000,
+     "price_basis": "new",
+     "price_note": "Standard版起价约33万克朗",
+     "sales": 6608,
+     "sales_period": "2025",
+     "conf": "C",
+     "source": "https://www.tek.no/"
+    },
+    {
+     "name": "VW ID.3",
+     "name_zh": "大众ID.3",
+     "segment": "C",
+     "price_local": 329900,
+     "price_basis": "new",
+     "price_note": "ID.3 Neo Life Limited 50kWh 促销起价",
+     "sales": 5572,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.volkswagen.no/no/kampanje/id3-neo.html"
+    }
+   ],
+   "cn": {
+    "share": 13.7,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "BYD",
+      "share": 4.0
+     },
+     {
+      "name": "MG",
+      "share": 2.0
+     },
+     {
+      "name": "XPeng",
+      "share": 1.5
+     }
+    ],
+    "note": "中国品牌占13.7%，BYD列品牌第10",
+    "source": "https://www.electrive.com/2026/01/03/battery-electric-cars-dominate-norway-and-its-fleets/",
+    "conf": "A"
+   },
+   "news": [
+    {
+     "title": "中国品牌拿下挪威11月新车五分之一",
+     "source": "新华社",
+     "date": "2026-12-01",
+     "url": "https://english.news.cn/europe/20261201/52e3c5a2205d40f4bd00aa5c1c38f84a/c.html",
+     "tag": "市场",
+     "summary": "11月新车20,669辆(+3.9%)，纯电占97.71%"
+    },
+    {
+     "title": "挪威11月纯电注册超2万辆创同期新高",
+     "source": "electrive",
+     "date": "2026-12-02",
+     "url": "https://www.electrive.com/2026/12/02/over-20000-new-evs-norway-records-its-strongest-november-sales-to-date/",
+     "tag": "电动化",
+     "summary": "11月为OFV记录中最强11月"
+    },
+    {
+     "title": "11月挪威：BYD 967辆领跑中国品牌",
+     "source": "Xinhua/丝路",
+     "date": "2026-12-02",
+     "url": "https://en.imsilkroad.com/p/353269.html",
+     "tag": "市场",
+     "summary": "XPeng 830辆、MG 595辆紧随其后"
+    },
+    {
+     "title": "挪威11月新车注册20,669辆创纪录",
+     "source": "Elbil24",
+     "date": "2026-12-01",
+     "url": "https://www.elbil24.no/nyheter/hoyeste-tall-noensinne/85490668",
+     "tag": "市场",
+     "summary": "同比+3.9%，为历史最强11月"
+    }
+   ],
+   "sources": [
+    {
+     "name": "OFV",
+     "url": "https://ofv.no/",
+     "type": "机构"
+    },
+    {
+     "name": "elbil.no",
+     "url": "https://elbil.no/",
+     "type": "媒体"
+    },
+    {
+     "name": "Toyota Norge",
+     "url": "https://toyotanews.no/",
+     "type": "厂商"
+    }
+   ]
+  }
+ ]
+}

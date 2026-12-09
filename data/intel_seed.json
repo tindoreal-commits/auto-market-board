@@ -1,0 +1,1507 @@
+{
+ "iSeedMarketStats": {
+  "asOf": "2026-Q3",
+  "note": "内置快照：按各国海关 / 汽车协会公开口径整理，数值为估算中值，仅作结构参考；接入 CSV 或接口后以真实数据为准。",
+  "countries": [
+   {
+    "code": "BY",
+    "name": "白俄罗斯",
+    "flag": "🇧🇾",
+    "region": "东欧",
+    "focus": true,
+    "imports": {
+     "new": 12000,
+     "used": 28000,
+     "total": 40000,
+     "yoy": 15
+    },
+    "sales": {
+     "new": 31000,
+     "used": 41000,
+     "total": 72000,
+     "yoy": 9
+    },
+    "brands": [
+     {
+      "name": "吉利",
+      "share": 18
+     },
+     {
+      "name": "比亚迪",
+      "share": 12
+     },
+     {
+      "name": "大众",
+      "share": 9
+     },
+     {
+      "name": "丰田",
+      "share": 8
+     }
+    ]
+   },
+   {
+    "code": "UA",
+    "name": "乌克兰",
+    "flag": "🇺🇦",
+    "region": "东欧",
+    "focus": true,
+    "imports": {
+     "new": 45000,
+     "used": 155000,
+     "total": 200000,
+     "yoy": 22
+    },
+    "sales": {
+     "new": 72000,
+     "used": 190000,
+     "total": 262000,
+     "yoy": 18
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 14
+     },
+     {
+      "name": "大众",
+      "share": 11
+     },
+     {
+      "name": "雷诺",
+      "share": 8
+     },
+     {
+      "name": "比亚迪",
+      "share": 6
+     }
+    ]
+   },
+   {
+    "code": "RS",
+    "name": "塞尔维亚",
+    "flag": "🇷🇸",
+    "region": "东欧",
+    "focus": true,
+    "imports": {
+     "new": 22000,
+     "used": 38000,
+     "total": 60000,
+     "yoy": 12
+    },
+    "sales": {
+     "new": 32000,
+     "used": 58000,
+     "total": 90000,
+     "yoy": 10
+    },
+    "brands": [
+     {
+      "name": "大众",
+      "share": 13
+     },
+     {
+      "name": "斯柯达",
+      "share": 11
+     },
+     {
+      "name": "菲亚特",
+      "share": 9
+     },
+     {
+      "name": "中国品牌",
+      "share": 8
+     }
+    ]
+   },
+   {
+    "code": "KG",
+    "name": "吉尔吉斯斯坦",
+    "flag": "🇰🇬",
+    "region": "中亚",
+    "focus": true,
+    "imports": {
+     "new": 25000,
+     "used": 95000,
+     "total": 120000,
+     "yoy": 28
+    },
+    "sales": {
+     "new": 30000,
+     "used": 100000,
+     "total": 130000,
+     "yoy": 25
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 16
+     },
+     {
+      "name": "比亚迪",
+      "share": 12
+     },
+     {
+      "name": "现代",
+      "share": 9
+     },
+     {
+      "name": "吉利",
+      "share": 8
+     }
+    ]
+   },
+   {
+    "code": "HU",
+    "name": "匈牙利",
+    "flag": "🇭🇺",
+    "region": "中东欧",
+    "focus": true,
+    "imports": {
+     "new": 85000,
+     "used": 35000,
+     "total": 120000,
+     "yoy": 6
+    },
+    "sales": {
+     "new": 95000,
+     "used": 38000,
+     "total": 133000,
+     "yoy": 5
+    },
+    "brands": [
+     {
+      "name": "大众",
+      "share": 12
+     },
+     {
+      "name": "铃木",
+      "share": 10
+     },
+     {
+      "name": "丰田",
+      "share": 9
+     },
+     {
+      "name": "比亚迪",
+      "share": 5
+     }
+    ]
+   },
+   {
+    "code": "GE",
+    "name": "格鲁吉亚",
+    "flag": "🇬🇪",
+    "region": "高加索",
+    "focus": true,
+    "imports": {
+     "new": 18000,
+     "used": 62000,
+     "total": 80000,
+     "yoy": 20
+    },
+    "sales": {
+     "new": 22000,
+     "used": 68000,
+     "total": 90000,
+     "yoy": 17
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 18
+     },
+     {
+      "name": "比亚迪",
+      "share": 10
+     },
+     {
+      "name": "现代",
+      "share": 8
+     },
+     {
+      "name": "吉利",
+      "share": 7
+     }
+    ]
+   },
+   {
+    "code": "AM",
+    "name": "亚美尼亚",
+    "flag": "🇦🇲",
+    "region": "高加索",
+    "focus": true,
+    "imports": {
+     "new": 8000,
+     "used": 42000,
+     "total": 50000,
+     "yoy": 24
+    },
+    "sales": {
+     "new": 10000,
+     "used": 45000,
+     "total": 55000,
+     "yoy": 21
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 20
+     },
+     {
+      "name": "比亚迪",
+      "share": 9
+     },
+     {
+      "name": "日产",
+      "share": 8
+     },
+     {
+      "name": "吉利",
+      "share": 6
+     }
+    ]
+   },
+   {
+    "code": "AL",
+    "name": "阿尔巴尼亚",
+    "flag": "🇦🇱",
+    "region": "巴尔干",
+    "focus": true,
+    "imports": {
+     "new": 9000,
+     "used": 31000,
+     "total": 40000,
+     "yoy": 16
+    },
+    "sales": {
+     "new": 12000,
+     "used": 33000,
+     "total": 45000,
+     "yoy": 14
+    },
+    "brands": [
+     {
+      "name": "大众",
+      "share": 16
+     },
+     {
+      "name": "奔驰",
+      "share": 11
+     },
+     {
+      "name": "菲亚特",
+      "share": 9
+     },
+     {
+      "name": "中国品牌",
+      "share": 6
+     }
+    ]
+   },
+   {
+    "code": "RU",
+    "name": "俄罗斯",
+    "flag": "🇷🇺",
+    "region": "东欧",
+    "focus": false,
+    "imports": {
+     "new": 450000,
+     "used": 250000,
+     "total": 700000,
+     "yoy": 12
+    },
+    "sales": {
+     "new": 1100000,
+     "used": 320000,
+     "total": 1420000,
+     "yoy": 8
+    },
+    "brands": [
+     {
+      "name": "拉达",
+      "share": 24
+     },
+     {
+      "name": "哈弗",
+      "share": 12
+     },
+     {
+      "name": "奇瑞",
+      "share": 10
+     },
+     {
+      "name": "吉利",
+      "share": 8
+     }
+    ]
+   },
+   {
+    "code": "KZ",
+    "name": "哈萨克斯坦",
+    "flag": "🇰🇿",
+    "region": "中亚",
+    "focus": false,
+    "imports": {
+     "new": 140000,
+     "used": 60000,
+     "total": 200000,
+     "yoy": 14
+    },
+    "sales": {
+     "new": 165000,
+     "used": 55000,
+     "total": 220000,
+     "yoy": 12
+    },
+    "brands": [
+     {
+      "name": "现代",
+      "share": 15
+     },
+     {
+      "name": "雪佛兰",
+      "share": 12
+     },
+     {
+      "name": "比亚迪",
+      "share": 9
+     },
+     {
+      "name": "奇瑞",
+      "share": 8
+     }
+    ]
+   },
+   {
+    "code": "AE",
+    "name": "阿联酋",
+    "flag": "🇦🇪",
+    "region": "中东",
+    "focus": false,
+    "imports": {
+     "new": 320000,
+     "used": 80000,
+     "total": 400000,
+     "yoy": 11
+    },
+    "sales": {
+     "new": 240000,
+     "used": 60000,
+     "total": 300000,
+     "yoy": 9
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 22
+     },
+     {
+      "name": "日产",
+      "share": 11
+     },
+     {
+      "name": "比亚迪",
+      "share": 7
+     },
+     {
+      "name": "名爵",
+      "share": 6
+     }
+    ]
+   },
+   {
+    "code": "MX",
+    "name": "墨西哥",
+    "flag": "🇲🇽",
+    "region": "拉美",
+    "focus": false,
+    "imports": {
+     "new": 620000,
+     "used": 80000,
+     "total": 700000,
+     "yoy": 13
+    },
+    "sales": {
+     "new": 1350000,
+     "used": 150000,
+     "total": 1500000,
+     "yoy": 10
+    },
+    "brands": [
+     {
+      "name": "日产",
+      "share": 17
+     },
+     {
+      "name": "雪佛兰",
+      "share": 13
+     },
+     {
+      "name": "大众",
+      "share": 9
+     },
+     {
+      "name": "比亚迪",
+      "share": 6
+     }
+    ]
+   },
+   {
+    "code": "BR",
+    "name": "巴西",
+    "flag": "🇧🇷",
+    "region": "拉美",
+    "focus": false,
+    "imports": {
+     "new": 450000,
+     "used": 50000,
+     "total": 500000,
+     "yoy": 18
+    },
+    "sales": {
+     "new": 2250000,
+     "used": 150000,
+     "total": 2400000,
+     "yoy": 14
+    },
+    "brands": [
+     {
+      "name": "菲亚特",
+      "share": 20
+     },
+     {
+      "name": "大众",
+      "share": 16
+     },
+     {
+      "name": "雪佛兰",
+      "share": 12
+     },
+     {
+      "name": "比亚迪",
+      "share": 8
+     }
+    ]
+   },
+   {
+    "code": "DE",
+    "name": "德国",
+    "flag": "🇩🇪",
+    "region": "西欧",
+    "focus": false,
+    "imports": {
+     "new": 2900000,
+     "used": 300000,
+     "total": 3200000,
+     "yoy": -2
+    },
+    "sales": {
+     "new": 2800000,
+     "used": 100000,
+     "total": 2900000,
+     "yoy": -1
+    },
+    "brands": [
+     {
+      "name": "大众",
+      "share": 19
+     },
+     {
+      "name": "奔驰",
+      "share": 10
+     },
+     {
+      "name": "宝马",
+      "share": 9
+     },
+     {
+      "name": "比亚迪",
+      "share": 2
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "name": "西班牙",
+    "flag": "🇪🇸",
+    "region": "西欧",
+    "focus": false,
+    "imports": {
+     "new": 950000,
+     "used": 150000,
+     "total": 1100000,
+     "yoy": 7
+    },
+    "sales": {
+     "new": 900000,
+     "used": 100000,
+     "total": 1000000,
+     "yoy": 6
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 12
+     },
+     {
+      "name": "西雅特",
+      "share": 10
+     },
+     {
+      "name": "大众",
+      "share": 9
+     },
+     {
+      "name": "名爵",
+      "share": 6
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "name": "波兰",
+    "flag": "🇵🇱",
+    "region": "中东欧",
+    "focus": false,
+    "imports": {
+     "new": 620000,
+     "used": 180000,
+     "total": 800000,
+     "yoy": 9
+    },
+    "sales": {
+     "new": 480000,
+     "used": 120000,
+     "total": 600000,
+     "yoy": 7
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 15
+     },
+     {
+      "name": "斯柯达",
+      "share": 12
+     },
+     {
+      "name": "大众",
+      "share": 10
+     },
+     {
+      "name": "名爵",
+      "share": 5
+     }
+    ]
+   },
+   {
+    "code": "IT",
+    "name": "意大利",
+    "flag": "🇮🇹",
+    "region": "西欧",
+    "focus": false,
+    "imports": {
+     "new": 1450000,
+     "used": 150000,
+     "total": 1600000,
+     "yoy": 3
+    },
+    "sales": {
+     "new": 1550000,
+     "used": 150000,
+     "total": 1700000,
+     "yoy": 2
+    },
+    "brands": [
+     {
+      "name": "菲亚特",
+      "share": 14
+     },
+     {
+      "name": "丰田",
+      "share": 11
+     },
+     {
+      "name": "大众",
+      "share": 10
+     },
+     {
+      "name": "比亚迪",
+      "share": 3
+     }
+    ]
+   },
+   {
+    "code": "US",
+    "name": "美国",
+    "flag": "🇺🇸",
+    "region": "北美",
+    "focus": false,
+    "imports": {
+     "new": 3000000,
+     "used": 300000,
+     "total": 3300000,
+     "yoy": 4
+    },
+    "sales": {
+     "new": 14500000,
+     "used": 1500000,
+     "total": 16000000,
+     "yoy": 3
+    },
+    "brands": [
+     {
+      "name": "丰田",
+      "share": 15
+     },
+     {
+      "name": "通用",
+      "share": 14
+     },
+     {
+      "name": "福特",
+      "share": 13
+     },
+     {
+      "name": "现代",
+      "share": 9
+     }
+    ]
+   }
+  ]
+ },
+ "iSeedFactories": [
+  {
+   "id": "f_byd_th",
+   "group": "china",
+   "brand": "比亚迪",
+   "name": "罗勇整车工厂",
+   "country": "泰国",
+   "city": "罗勇",
+   "status": "production",
+   "progress": 100,
+   "capacity": 150000,
+   "invest": "约 3.6 亿美元",
+   "sop": "2024-07",
+   "products": "海豚 / Atto 3 / 海豹",
+   "note": "东盟右舵车基地，含电池包产线，供应泰国及周边出口。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_byd_br",
+   "group": "china",
+   "brand": "比亚迪",
+   "name": "卡马萨里整车工厂",
+   "country": "巴西",
+   "city": "卡马萨里",
+   "status": "production",
+   "progress": 100,
+   "capacity": 150000,
+   "invest": "约 55 亿雷亚尔",
+   "sop": "2025-07",
+   "products": "海豚 Mini / 宋 Plus",
+   "note": "接手福特旧厂改造，巴西本地化率目标 60% 以上。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_byd_hu",
+   "group": "china",
+   "brand": "比亚迪",
+   "name": "塞格德整车工厂",
+   "country": "匈牙利",
+   "city": "塞格德",
+   "status": "trial",
+   "progress": 85,
+   "capacity": 200000,
+   "invest": "约 40 亿欧元",
+   "sop": "2026-Q4",
+   "products": "紧凑级纯电 / 插混",
+   "note": "欧盟首个乘用车基地，2026 年下半年量产，配套电池组装。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_byd_uz",
+   "group": "china",
+   "brand": "比亚迪",
+   "name": "CKD 组装（与 UzAuto 合作）",
+   "country": "乌兹别克斯坦",
+   "city": "塔什干",
+   "status": "production",
+   "progress": 100,
+   "capacity": 50000,
+   "invest": "未披露",
+   "sop": "2024-06",
+   "products": "秦 Plus / 宋 Plus",
+   "note": "SKD/CKD 组装，辐射中亚市场。",
+   "asOf": "2026-09"
+  },
+  {
+   "id": "f_byd_id",
+   "group": "china",
+   "brand": "比亚迪",
+   "name": "梳邦整车工厂",
+   "country": "印度尼西亚",
+   "city": "梳邦",
+   "status": "construction",
+   "progress": 70,
+   "capacity": 150000,
+   "invest": "约 13 亿美元",
+   "sop": "2026-12",
+   "products": "海豚 / 海豹",
+   "note": "印尼本地化要求下建设，规划含电池包产线。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_byd_tr",
+   "group": "china",
+   "brand": "比亚迪",
+   "name": "马尼萨整车工厂",
+   "country": "土耳其",
+   "city": "马尼萨",
+   "status": "planned",
+   "progress": 15,
+   "capacity": 150000,
+   "invest": "约 10 亿美元",
+   "sop": "2027",
+   "products": "待定",
+   "note": "为规避欧盟额外关税布局，尚在审批与选址推进阶段。",
+   "asOf": "2026-08"
+  },
+  {
+   "id": "f_chry_es",
+   "group": "china",
+   "brand": "奇瑞",
+   "name": "巴塞罗那工厂（原日产厂，与 Ebro 合作）",
+   "country": "西班牙",
+   "city": "巴塞罗那",
+   "status": "production",
+   "progress": 100,
+   "capacity": 150000,
+   "invest": "约 4 亿欧元",
+   "sop": "2024-11",
+   "products": "Omoda 5 / 燃油与插混",
+   "note": "首个中国车企在欧盟的整车投产项目，分阶段爬产。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_chry_br",
+   "group": "china",
+   "brand": "奇瑞",
+   "name": "雅卡雷伊工厂",
+   "country": "巴西",
+   "city": "雅卡雷伊",
+   "status": "production",
+   "progress": 100,
+   "capacity": 100000,
+   "invest": "约 8 亿美元",
+   "sop": "2025-08",
+   "products": "瑞虎系列",
+   "note": "南美核心基地，二期规划扩至 15 万辆。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_chry_th",
+   "group": "china",
+   "brand": "奇瑞",
+   "name": "罗勇工厂",
+   "country": "泰国",
+   "city": "罗勇",
+   "status": "production",
+   "progress": 100,
+   "capacity": 80000,
+   "invest": "未披露",
+   "sop": "2025-03",
+   "products": "瑞虎 / Omoda",
+   "note": "与当地合作方共建，主攻右舵市场。",
+   "asOf": "2026-09"
+  },
+  {
+   "id": "f_chry_vn",
+   "group": "china",
+   "brand": "奇瑞",
+   "name": "太平工厂",
+   "country": "越南",
+   "city": "太平",
+   "status": "planned",
+   "progress": 25,
+   "capacity": 200000,
+   "invest": "约 8 亿美元",
+   "sop": "2027",
+   "products": "待定",
+   "note": "越南本地化组装与出口基地，分三期建设。",
+   "asOf": "2026-07"
+  },
+  {
+   "id": "f_saic_th",
+   "group": "china",
+   "brand": "上汽",
+   "name": "春武里 MG 工厂",
+   "country": "泰国",
+   "city": "春武里",
+   "status": "production",
+   "progress": 100,
+   "capacity": 100000,
+   "invest": "未披露",
+   "sop": "2024-01",
+   "products": "MG4 / MG5",
+   "note": "上汽首个海外整车基地的扩产项目。",
+   "asOf": "2026-08"
+  },
+  {
+   "id": "f_saic_in",
+   "group": "china",
+   "brand": "上汽",
+   "name": "Halol 工厂（与 JSW 合资）",
+   "country": "印度",
+   "city": "古吉拉特",
+   "status": "production",
+   "progress": 100,
+   "capacity": 100000,
+   "invest": "约 15 亿美元",
+   "sop": "2024-04",
+   "products": "MG Hector / ZS",
+   "note": "合资模式落地，产能随需求爬坡。",
+   "asOf": "2026-08"
+  },
+  {
+   "id": "f_gwm_th",
+   "group": "china",
+   "brand": "长城",
+   "name": "罗勇工厂",
+   "country": "泰国",
+   "city": "罗勇",
+   "status": "production",
+   "progress": 100,
+   "capacity": 80000,
+   "invest": "未披露",
+   "sop": "2021-06",
+   "products": "哈弗 H6 / 欧拉好猫",
+   "note": "接手通用旧厂，主攻东盟右舵市场。",
+   "asOf": "2026-08"
+  },
+  {
+   "id": "f_gwm_br",
+   "group": "china",
+   "brand": "长城",
+   "name": "伊拉塞马波利斯工厂",
+   "country": "巴西",
+   "city": "圣保罗州",
+   "status": "production",
+   "progress": 100,
+   "capacity": 50000,
+   "invest": "约 100 亿雷亚尔",
+   "sop": "2025-08",
+   "products": "哈弗 H6 / 皮卡",
+   "note": "南美基地，规划后续扩产至 10 万辆。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_ca_th",
+   "group": "china",
+   "brand": "长安",
+   "name": "罗勇工厂",
+   "country": "泰国",
+   "city": "罗勇",
+   "status": "production",
+   "progress": 100,
+   "capacity": 100000,
+   "invest": "约 18 亿元人民币",
+   "sop": "2025-05",
+   "products": "深蓝 / 启源",
+   "note": "右舵新能源基地，出口东盟与澳新。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_gac_th",
+   "group": "china",
+   "brand": "广汽",
+   "name": "罗勇工厂",
+   "country": "泰国",
+   "city": "罗勇",
+   "status": "construction",
+   "progress": 60,
+   "capacity": 50000,
+   "invest": "未披露",
+   "sop": "2026-11",
+   "products": "埃安系列",
+   "note": "首期 5 万辆，后续按销量扩产。",
+   "asOf": "2026-09"
+  },
+  {
+   "id": "f_nt_th",
+   "group": "china",
+   "brand": "哪吒",
+   "name": "曼谷工厂",
+   "country": "泰国",
+   "city": "曼谷",
+   "status": "production",
+   "progress": 100,
+   "capacity": 20000,
+   "invest": "未披露",
+   "sop": "2024-03",
+   "products": "哪吒 V / AYA",
+   "note": "规模较小，以本地组装为主。",
+   "asOf": "2026-06"
+  },
+  {
+   "id": "f_geely_my",
+   "group": "china",
+   "brand": "吉利",
+   "name": "丹戎马林工厂（Proton）",
+   "country": "马来西亚",
+   "city": "霹雳州",
+   "status": "production",
+   "progress": 100,
+   "capacity": 250000,
+   "invest": "扩产约 10 亿马币",
+   "sop": "2025-12",
+   "products": "Proton / 吉利车型",
+   "note": "东盟右舵产能中心，含新能源产线改造。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_leap_pl",
+   "group": "china",
+   "brand": "零跑",
+   "name": "Tychy CKD（与 Stellantis）",
+   "country": "波兰",
+   "city": "蒂黑",
+   "status": "production",
+   "progress": 100,
+   "capacity": 50000,
+   "invest": "未披露",
+   "sop": "2025-09",
+   "products": "T03 / B10",
+   "note": "借力 Stellantis 欧洲产能，CKD 组装规避关税。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_tsl_cn",
+   "group": "tesla",
+   "brand": "特斯拉",
+   "name": "上海超级工厂",
+   "country": "中国",
+   "city": "上海",
+   "status": "production",
+   "progress": 100,
+   "capacity": 950000,
+   "invest": "约 500 亿元人民币",
+   "sop": "2019-12",
+   "products": "Model 3 / Model Y",
+   "note": "全球最大生产基地，承担大量出口。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_tsl_de",
+   "group": "tesla",
+   "brand": "特斯拉",
+   "name": "柏林超级工厂",
+   "country": "德国",
+   "city": "格林海德",
+   "status": "production",
+   "progress": 100,
+   "capacity": 500000,
+   "invest": "约 58 亿欧元",
+   "sop": "2022-03",
+   "products": "Model Y",
+   "note": "扩产受环保与审批节奏影响，实际产出低于名义产能。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_tsl_us",
+   "group": "tesla",
+   "brand": "特斯拉",
+   "name": "得州超级工厂",
+   "country": "美国",
+   "city": "奥斯汀",
+   "status": "production",
+   "progress": 100,
+   "capacity": 500000,
+   "invest": "约 100 亿美元",
+   "sop": "2022-04",
+   "products": "Model Y / Cybertruck",
+   "note": "含 4680 电池与 Cybertruck 产线。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_tsl_mx",
+   "group": "tesla",
+   "brand": "特斯拉",
+   "name": "蒙特雷超级工厂",
+   "country": "墨西哥",
+   "city": "新莱昂州",
+   "status": "paused",
+   "progress": 20,
+   "capacity": 1000000,
+   "invest": "约 100 亿美元",
+   "sop": "待定",
+   "products": "待定",
+   "note": "2023 年宣布后多次推迟，受美国关税与需求影响暂缓。",
+   "asOf": "2026-09"
+  },
+  {
+   "id": "f_tsl_in",
+   "group": "tesla",
+   "brand": "特斯拉",
+   "name": "印度工厂",
+   "country": "印度",
+   "city": "待定",
+   "status": "planned",
+   "progress": 10,
+   "capacity": 500000,
+   "invest": "约 20-30 亿美元",
+   "sop": "2027",
+   "products": "待定",
+   "note": "与印度政府就关税与本地化条件谈判中。",
+   "asOf": "2026-08"
+  },
+  {
+   "id": "f_hyu_us",
+   "group": "other",
+   "brand": "现代",
+   "name": "佐治亚 Metaplant",
+   "country": "美国",
+   "city": "萨凡纳",
+   "status": "production",
+   "progress": 100,
+   "capacity": 300000,
+   "invest": "约 76 亿美元",
+   "sop": "2024-10",
+   "products": "IONIQ 5 / EV6",
+   "note": "配套电池合资，享受美国 IRA 补贴。",
+   "asOf": "2026-10"
+  },
+  {
+   "id": "f_stla_ma",
+   "group": "other",
+   "brand": "Stellantis",
+   "name": "盖尼特拉工厂扩产",
+   "country": "摩洛哥",
+   "city": "盖尼特拉",
+   "status": "construction",
+   "progress": 65,
+   "capacity": 500000,
+   "invest": "约 3 亿欧元",
+   "sop": "2027",
+   "products": "小型车 / 电动版",
+   "note": "面向欧洲与非洲的低成本产能。",
+   "asOf": "2026-09"
+  },
+  {
+   "id": "f_toyota_us",
+   "group": "other",
+   "brand": "丰田",
+   "name": "北卡电池工厂",
+   "country": "美国",
+   "city": "格林斯伯勒",
+   "status": "construction",
+   "progress": 75,
+   "capacity": 300000,
+   "invest": "约 139 亿美元",
+   "sop": "2027",
+   "products": "电池（HEV/PHEV/BEV）",
+   "note": "整车产能另计，此条为电池配套项目。",
+   "asOf": "2026-09"
+  }
+ ],
+ "iSeedAlerts": [
+  {
+   "id": "n_seed_1",
+   "title": "欧盟对华电动车反补贴税进入复审窗口",
+   "level": "high",
+   "topic": "关税",
+   "country": "欧盟",
+   "publishedAt": "2026-12-03T08:01:15.645Z",
+   "summary": "欧盟委员会启动对华纯电动车反补贴措施的中期复审，价格承诺方案与最低进口价成为焦点，出口报价结构可能再次调整。",
+   "source": {
+    "name": "内置示例",
+    "url": ""
+   },
+   "tags": [
+    "关税",
+    "欧盟"
+   ],
+   "actions": [
+    "重算到岸价与配额成本",
+    "核对经销商毛利是否被压缩"
+   ]
+  },
+  {
+   "id": "n_seed_2",
+   "title": "俄罗斯报废税上调，二手车进口成本抬升",
+   "level": "high",
+   "topic": "二手车",
+   "country": "俄罗斯",
+   "publishedAt": "2026-12-03T03:01:15.645Z",
+   "summary": "俄方调整进口车报废税系数，排量 2.0L 以上车型涨幅明显，中亚转口链条的成本结构随之变化。",
+   "source": {
+    "name": "内置示例",
+    "url": ""
+   },
+   "tags": [
+    "二手车",
+    "俄罗斯"
+   ],
+   "actions": [
+    "重算 2.0L 以上车型落地成本"
+   ]
+  },
+  {
+   "id": "n_seed_3",
+   "title": "墨西哥对无自贸协定国家整车关税上调方案落地",
+   "level": "high",
+   "topic": "关税",
+   "country": "墨西哥",
+   "publishedAt": "2026-12-02T15:01:15.645Z",
+   "summary": "墨西哥对未签署自贸协定的来源国提高整车与部分零部件关税，最高至 50%，报关估价与原产地规则同步收紧。",
+   "source": {
+    "name": "内置示例",
+    "url": ""
+   },
+   "tags": [
+    "关税",
+    "墨西哥"
+   ],
+   "actions": [
+    "核对原产地证与本地化比例"
+   ]
+  },
+  {
+   "id": "n_seed_4",
+   "title": "比亚迪匈牙利工厂进入试生产，欧洲本地化提速",
+   "level": "mid",
+   "topic": "工厂",
+   "country": "匈牙利",
+   "publishedAt": "2026-12-02T09:01:15.645Z",
+   "summary": "塞格德工厂进入试生产阶段，规划年产能 20 万辆，欧盟本地化供应将改变进口与本地生产的价格竞争格局。",
+   "source": {
+    "name": "内置示例",
+    "url": ""
+   },
+   "tags": [
+    "工厂",
+    "欧洲"
+   ],
+   "actions": [
+    "关注对欧报价的本地化竞争压力"
+   ]
+  },
+  {
+   "id": "n_seed_5",
+   "title": "吉尔吉斯斯坦收紧平行进口车辆上牌要求",
+   "level": "mid",
+   "topic": "准入",
+   "country": "吉尔吉斯斯坦",
+   "publishedAt": "2026-12-02T01:01:15.645Z",
+   "summary": "吉方要求进口车辆提供更完整的合规与环保文件，欧亚经济联盟框架下的转口车辆上牌审核趋严。",
+   "source": {
+    "name": "内置示例",
+    "url": ""
+   },
+   "tags": [
+    "准入",
+    "中亚"
+   ],
+   "actions": [
+    "确认 OTTS 与环保文件清单"
+   ]
+  },
+  {
+   "id": "n_seed_6",
+   "title": "红海航线运价波动，欧洲线船期延长",
+   "level": "mid",
+   "topic": "运输",
+   "country": "全球",
+   "publishedAt": "2026-12-01T19:01:15.645Z",
+   "summary": "受航线绕行影响，欧洲方向滚装船期普遍延长 7-14 天，运费与滞港成本上行，需重排交付承诺。",
+   "source": {
+    "name": "内置示例",
+    "url": ""
+   },
+   "tags": [
+    "运输",
+    "物流"
+   ],
+   "actions": [
+    "重排交付时间并通知客户"
+   ]
+  }
+ ],
+ "iSeedSignals": [
+  {
+   "id": "sig_cctv_i3",
+   "time": "2026-11-12T09:20:00+08:00",
+   "title": "新世代 BMW i3 将在 2026 广州车展上市并开启订购",
+   "source": "央视网",
+   "url": "https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml",
+   "tag": "新车",
+   "risk": "low"
+  },
+  {
+   "id": "sig_usedcar",
+   "time": "2026-11-12T08:45:00+08:00",
+   "title": "前 8 个月二手车出口超过 45 万辆，零公里车逐步退出",
+   "source": "央广网",
+   "url": "https://auto.cnr.cn/2015xc/20261008/t20261008_527835916.shtml",
+   "tag": "二手车",
+   "risk": "medium"
+  },
+  {
+   "id": "sig_mx",
+   "time": "2026-11-12T08:20:00+08:00",
+   "title": "墨西哥对非自贸伙伴整车关税升至 50%，中国车份额仍增长",
+   "source": "Mexico Business News",
+   "url": "https://mexicobusiness.news/automotive/news/mexico-hikes-car-import-tariffs-50-non-fta-markets",
+   "tag": "北美",
+   "risk": "high"
+  },
+  {
+   "id": "sig_ca",
+   "time": "2026-11-11T21:10:00+08:00",
+   "title": "加拿大开放中国电动车配额，配额内税率降至 6.1%",
+   "source": "China Daily",
+   "url": "https://global.chinadaily.com.cn/a/202601/26/WS6976c2d3a310d6866eb35b13.html",
+   "tag": "北美",
+   "risk": "medium"
+  },
+  {
+   "id": "sig_eu",
+   "time": "2026-11-11T18:30:00+08:00",
+   "title": "欧盟价格承诺指导文件进入实操，最低进口价与配额逐案谈",
+   "source": "贸法通",
+   "url": "https://www.ctils.com/articles/24306",
+   "tag": "欧洲",
+   "risk": "high"
+  },
+  {
+   "id": "sig_sep",
+   "time": "2026-11-11T16:40:00+08:00",
+   "title": "9 月汽车整车出口 118.2 万辆，新能源出口 61.2 万辆",
+   "source": "中汽协",
+   "url": "https://www.163.com/dy/article/LATCQROC05198UNI.html",
+   "tag": "数据",
+   "risk": "low"
+  },
+  {
+   "id": "sig_id",
+   "time": "2026-11-11T14:05:00+08:00",
+   "title": "印尼电动车本地含量门槛升至 40%，认证与工厂审核同步",
+   "source": "印尼工业部",
+   "url": "https://www.kemenperin.go.id/",
+   "tag": "亚太",
+   "risk": "medium"
+  },
+  {
+   "id": "sig_ru",
+   "time": "2026-11-11T11:25:00+08:00",
+   "title": "俄罗斯上调报废税与认证门槛，平行出口进入高成本期",
+   "source": "Portstar Auto",
+   "url": "https://portstarauto.com/export-cars-from-china-to-russia/",
+   "tag": "欧洲",
+   "risk": "high"
+  }
+ ],
+ "iSeedLaunches": [
+  {
+   "id": "l_bmw_i3",
+   "brand": "BMW",
+   "model": "新世代 i3",
+   "market": "中国",
+   "country": "中国",
+   "date": "2026-11-27",
+   "status": "upcoming",
+   "body": "轿车",
+   "power": "纯电",
+   "price": "待公布",
+   "range": "待公布",
+   "highlight": "新世代首款轿车，广州车展上市并开启订购，全国统一价模式。",
+   "source": {
+    "name": "央视网",
+    "url": "https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml"
+   },
+   "color": "#6ea8ff",
+   "featured": true
+  },
+  {
+   "id": "l_bmw_ix3",
+   "brand": "BMW",
+   "model": "新世代 iX3",
+   "market": "中国",
+   "country": "中国",
+   "date": "2026-11-26",
+   "status": "upcoming",
+   "body": "SUV",
+   "power": "纯电",
+   "price": "待公布",
+   "range": "待公布",
+   "highlight": "广州车展前夕上市，预订客户可转大订，交付陆续开启。",
+   "source": {
+    "name": "央视网",
+    "url": "https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml"
+   },
+   "color": "#8b9cff",
+   "featured": true
+  },
+  {
+   "id": "l_bmw_7",
+   "brand": "BMW",
+   "model": "全新 7 系 双质感涂装",
+   "market": "中国",
+   "country": "中国",
+   "date": "2026-11-27",
+   "status": "upcoming",
+   "body": "旗舰轿车",
+   "power": "燃油/纯电",
+   "price": "待公布",
+   "range": "—",
+   "highlight": "广州车展首次展示全新 7 系个性化定制双质感涂装。",
+   "source": {
+    "name": "央视网",
+    "url": "https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml"
+   },
+   "color": "#c9a86a",
+   "featured": false
+  },
+  {
+   "id": "l_mini",
+   "brand": "MINI",
+   "model": "多款重磅产品",
+   "market": "中国",
+   "country": "中国",
+   "date": "2026-11-27",
+   "status": "upcoming",
+   "body": "多车型",
+   "power": "燃油/纯电",
+   "price": "待公布",
+   "range": "—",
+   "highlight": "与宝马新世代车型同台，覆盖豪华、电动化与个性化。",
+   "source": {
+    "name": "央视网",
+    "url": "https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml"
+   },
+   "color": "#ff8f6b",
+   "featured": false
+  },
+  {
+   "id": "l_volvo_ex60",
+   "brand": "Volvo",
+   "model": "EX60",
+   "market": "全球",
+   "country": "瑞典",
+   "date": "2026-01-21",
+   "status": "launched",
+   "body": "SUV",
+   "power": "纯电",
+   "price": "约 6 万欧元起",
+   "range": "约 600 km",
+   "highlight": "沃尔沃新一代纯电中型 SUV，基于 SPA3 平台，主打安全与续航。",
+   "source": {
+    "name": "Volvo Cars",
+    "url": "https://www.media.volvocars.com/"
+   },
+   "color": "#9fb4c7",
+   "featured": true
+  },
+  {
+   "id": "l_rivian_r2",
+   "brand": "Rivian",
+   "model": "R2",
+   "market": "全球",
+   "country": "美国",
+   "date": "2026-06-30",
+   "status": "launched",
+   "body": "SUV",
+   "power": "纯电",
+   "price": "约 4.5 万美元起",
+   "range": "约 480 km",
+   "highlight": "Rivian 向下走量的中型纯电 SUV，2026 年上半年开启交付。",
+   "source": {
+    "name": "Rivian",
+    "url": "https://rivian.com/"
+   },
+   "color": "#66d19e",
+   "featured": true
+  },
+  {
+   "id": "l_benz_glc",
+   "brand": "Mercedes-Benz",
+   "model": "全新 GLC 纯电",
+   "market": "全球",
+   "country": "德国",
+   "date": "2026-09-30",
+   "status": "launched",
+   "body": "SUV",
+   "power": "纯电",
+   "price": "待公布",
+   "range": "约 650 km",
+   "highlight": "奔驰中型纯电 SUV 换代，800V 架构与 MB.OS 上车。",
+   "source": {
+    "name": "Mercedes-Benz",
+    "url": "https://group.mercedes-benz.com/"
+   },
+   "color": "#b8c0cc",
+   "featured": false
+  },
+  {
+   "id": "l_porsche_cayenne",
+   "brand": "Porsche",
+   "model": "Cayenne Electric",
+   "market": "全球",
+   "country": "德国",
+   "date": "2026-11-30",
+   "status": "upcoming",
+   "body": "SUV",
+   "power": "纯电",
+   "price": "待公布",
+   "range": "约 600 km",
+   "highlight": "保时捷旗舰 SUV 纯电化，高性能版本对标豪华电动 SUV。",
+   "source": {
+    "name": "Porsche Newsroom",
+    "url": "https://newsroom.porsche.com/"
+   },
+   "color": "#d6a35f",
+   "featured": true
+  },
+  {
+   "id": "l_la_auto_show",
+   "brand": "LA Auto Show",
+   "model": "2026 洛杉矶车展",
+   "market": "全球",
+   "country": "美国",
+   "date": "2026-11-20",
+   "status": "upcoming",
+   "body": "展会",
+   "power": "多动力",
+   "price": "—",
+   "range": "—",
+   "highlight": "北美年度收官车展，全球首发与北美首秀集中。",
+   "source": {
+    "name": "LA Auto Show",
+    "url": "https://www.laautoshow.com/"
+   },
+   "color": "#7ad0e8",
+   "featured": false
+  },
+  {
+   "id": "l_ces_2027",
+   "brand": "CES",
+   "model": "CES 2027",
+   "market": "全球",
+   "country": "美国",
+   "date": "2027-01-06",
+   "status": "upcoming",
+   "body": "展会",
+   "power": "智能化",
+   "price": "—",
+   "range": "—",
+   "highlight": "智能座舱、自动驾驶与软件定义汽车的主场。",
+   "source": {
+    "name": "CES",
+    "url": "https://www.ces.tech/"
+   },
+   "color": "#7f8cff",
+   "featured": false
+  }
+ ]
+}

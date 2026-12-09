@@ -1,0 +1,1122 @@
+{
+ "countries": [
+  {
+   "code": "TR",
+   "name_zh": "土耳其",
+   "name_en": "Turkey",
+   "region": "mena",
+   "currency": "TRY",
+   "market_note": "2025年136.8万辆创纪录，车价含ÖTV/KDV；中国品牌份额7.9%。",
+   "models": [
+    {
+     "name": "Renault Clio",
+     "name_zh": "雷诺Clio",
+     "segment": "B",
+     "price_local": 1830000,
+     "price_basis": "new",
+     "price_note": "1.0 TCe 115 EDC evolution plus 起价，含税",
+     "sales": 51717,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.tgrthaber.com/otomobil/renault-ekim-2026-fiyat-listesinde-dikkat-ceken-detaylar-renault-clio-captur-megan-3366010"
+    },
+    {
+     "name": "Renault Megane Sedan",
+     "name_zh": "雷诺Megane三厢",
+     "segment": "C",
+     "price_local": 1791000,
+     "price_basis": "new",
+     "price_note": "Touch 1.3 TCe 140 起价",
+     "sales": 49099,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://haberglobal.com/otomobil/renault-mayis-2026-fiyat-listesi-belli-oldu-clio-megane-ve-dusterda-kampanya-522812"
+    },
+    {
+     "name": "Fiat Egea Sedan",
+     "name_zh": "菲亚特Egea三厢",
+     "segment": "C",
+     "price_local": 1594556,
+     "price_basis": "new",
+     "price_note": "1.4 Fire 95hp Limited，含KDV+ÖTV",
+     "sales": 42838,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://yeniarabafiyatlari.com/fiat/egea/2026/limited-1-4-fire-95-hp-gsr-fiyatlari"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "C",
+     "price_local": 1790000,
+     "price_basis": "new",
+     "price_note": "1.5 Vision Plus Multidrive S 起价",
+     "sales": 35907,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.tgrthaber.com/otomobil/toyota-temmuz-2026-fiyat-listesi-yayinlandi-kampanyali-modellerde-buyuk-indirim-firsa-3345623"
+    },
+    {
+     "name": "BYD Seal U",
+     "name_zh": "比亚迪海狮U",
+     "segment": "SUV-C",
+     "price_local": 2489000,
+     "price_basis": "new",
+     "price_note": "Seal U EV Design 起价",
+     "sales": 30380,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.sozcu.com.tr/byd-turkiye-fiyatlarina-ikinci-zam-subat-listesi-guncellendi-p290334"
+    },
+    {
+     "name": "Togg T10X",
+     "name_zh": "Togg T10X",
+     "segment": "SUV-C",
+     "price_local": 1909048,
+     "price_basis": "new",
+     "price_note": "T10X 起价，含ÖTV/KDV",
+     "sales": 27583,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.cnbce.com/otomotiv/togg-kasim-2026-fiyat-listesi-aciklandi-iste-togg-guncel-fiyatlari-ve-kredi-kampanyalari-g40845"
+    }
+   ],
+   "cn": {
+    "share": 7.9,
+    "sales": 85930,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "比亚迪",
+      "share": 3.3
+     },
+     {
+      "name": "奇瑞",
+      "share": 2.1
+     }
+    ],
+    "note": "ODMD：中国品牌8.59万辆，份额7.9%",
+    "source": "https://www.turkiyegazetesi.com.tr/t-otomobil/cinli-arabalarda-rota-degisti-2024un-lideri-gecen-yil-sert-dustu-1762714",
+    "conf": "A"
+   },
+   "news": [
+    {
+     "title": "土耳其2025年汽车销量达136.84万辆，创历史新高",
+     "source": "TGRT Haber",
+     "date": "2026-01-07",
+     "url": "https://www.tgrthaber.com/otomobil/turkiyede-2025te-en-cok-tercih-edilen-otomobiller-onceki-yilin-lideri-fiat-egeayi-gec-3275065",
+     "tag": "市场",
+     "summary": "乘用车108.4万辆，雷诺品牌13.2万辆居首"
+    },
+    {
+     "title": "奇瑞2025年在土耳其销2.86万辆，份额2.64%",
+     "source": "CNMO",
+     "date": "2026-01-12",
+     "url": "https://smartcar.cnmo.com/news/802555.html",
+     "tag": "市场",
+     "summary": "比亚迪4.55万辆领跑中国品牌，奇瑞次之"
+    },
+    {
+     "title": "Togg上调2026年售价：T10X起售218万TL",
+     "source": "TGRT Haber",
+     "date": "2026-01-08",
+     "url": "https://www.tgrthaber.com/ekonomi/toggdan-2026-guncellemesi-iste-t10x-ve-t10fin-yeni-fiyatlari-3275274",
+     "tag": "新车",
+     "summary": "T10X与T10F按续航与配置重新定价"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ODMD",
+     "url": "https://www.odmd.org.tr",
+     "type": "机构"
+    },
+    {
+     "name": "TGRT Haber",
+     "url": "https://www.tgrthaber.com/otomobil",
+     "type": "媒体"
+    },
+    {
+     "name": "yeniarabafiyatlari.com",
+     "url": "https://yeniarabafiyatlari.com",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "IL",
+   "name_zh": "以色列",
+   "name_en": "Israel",
+   "region": "mena",
+   "currency": "ILS",
+   "market_note": "2025年293,591辆创新高，含购置税；中国品牌份额29.7%。",
+   "models": [
+    {
+     "name": "Jaecoo 7",
+     "name_zh": "Jaecoo 7",
+     "segment": "SUV-C",
+     "price_local": 169900,
+     "price_basis": "new",
+     "price_note": "1.6T Executive 起价，PHEV 17.2万起",
+     "sales": 15230,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.leascar.co.il/"
+    },
+    {
+     "name": "Hyundai Kona",
+     "name_zh": "现代Kona",
+     "segment": "SUV-B",
+     "price_local": 169500,
+     "price_basis": "new",
+     "price_note": "Kona Hybrid 起价，含增值税",
+     "sales": 11770,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.shlomo.co.il/new/catalog/Kona-Hybrid/49/"
+    },
+    {
+     "name": "Toyota Corolla Cross",
+     "name_zh": "丰田卡罗拉Cross",
+     "segment": "SUV-C",
+     "price_local": 179990,
+     "price_basis": "new",
+     "price_note": "Active 1.8 汽油版进口商价",
+     "sales": 9002,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.avis.co.il/"
+    },
+    {
+     "name": "Kia Picanto",
+     "name_zh": "起亚Picanto",
+     "segment": "A",
+     "price_local": 99900,
+     "price_basis": "new",
+     "price_note": "LX 1.0 起价，不含牌照费",
+     "sales": 8062,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://kia-israel.co.il/"
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "name_zh": "丰田Yaris Cross",
+     "segment": "SUV-B",
+     "price_local": 160000,
+     "price_basis": "new",
+     "price_note": "HEV Style 起价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.shlomo.co.il/new/catalog/Yaris-cross-Hev/57/"
+    },
+    {
+     "name": "BYD Seal U",
+     "name_zh": "比亚迪海豹U",
+     "segment": "SUV-C",
+     "price_local": 187500,
+     "price_basis": "new",
+     "price_note": "DM-i Boost 起价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://www.shlomo.co.il/new/catalog/Seal-U-dmi/6/"
+    }
+   ],
+   "cn": {
+    "share": 29.7,
+    "sales": 87060,
+    "period": "2025",
+    "yoy": 73.5,
+    "brands": [
+     {
+      "name": "奇瑞",
+      "share": 9.4
+     },
+     {
+      "name": "奇瑞Jaecoo",
+      "share": 5.6
+     },
+     {
+      "name": "比亚迪",
+      "share": 4.5
+     },
+     {
+      "name": "名爵",
+      "share": 2.9
+     },
+     {
+      "name": "小鹏",
+      "share": 2.1
+     }
+    ],
+    "note": "中国品牌份额29.7%，9月峰值49.5%",
+    "source": "https://www.163.com/dy/article/KJ3J6PLH0556DY5O_pdya11y.html",
+    "conf": "A"
+   },
+   "news": [
+    {
+     "title": "捷途7登顶以色列2025年销冠，售1.32万辆PHEV",
+     "source": "新华财经",
+     "date": "2026-01-03",
+     "url": "http://www.china.org.cn/2026-01/03/content_118258305.shtml",
+     "tag": "市场",
+     "summary": "中国车型连续三年拿下以色列年度销冠"
+    },
+    {
+     "title": "以色列2025年新车注册29.36万辆，中国品牌占29.7%",
+     "source": "极速车情",
+     "date": "2026-01-12",
+     "url": "https://www.163.com/dy/article/KJ3J6PLH0556DY5O_pdya11y.html",
+     "tag": "市场",
+     "summary": "奇瑞集团合计份额15%，比亚迪同比降21.7%"
+    },
+    {
+     "title": "以色列2025年新能源占比：纯电19.8%、插混11.5%",
+     "source": "Vesty/Calcalist",
+     "date": "2026-01-03",
+     "url": "https://www.vesty.co.il/main/article/rynqrp8ezl",
+     "tag": "电动化",
+     "summary": "插混份额从2.2%跃升至11.5%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "以色列汽车进口商协会 IVIA",
+     "url": "https://www.ivia.co.il",
+     "type": "机构"
+    },
+    {
+     "name": "Vesty/Calcalist",
+     "url": "https://www.vesty.co.il",
+     "type": "媒体"
+    },
+    {
+     "name": "Shlomo New",
+     "url": "https://www.shlomo.co.il/new/",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "KW",
+   "name_zh": "科威特",
+   "name_en": "Kuwait",
+   "region": "mena",
+   "currency": "KWD",
+   "market_note": "2025年151,489辆创纪录；SUV占57%，中国品牌28%。",
+   "models": [
+    {
+     "name": "Toyota Prado",
+     "name_zh": "丰田普拉多",
+     "segment": "SUV-D",
+     "price_local": 18500,
+     "price_basis": "new",
+     "price_note": "2026款 4.0 GXR 起价",
+     "sales": 7650,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://kuwait.yallamotor.com/new-cars/search/toyota/land-cruiser-prado"
+    },
+    {
+     "name": "Toyota Land Cruiser",
+     "name_zh": "丰田兰德酷路泽",
+     "segment": "SUV-D",
+     "price_local": 23950,
+     "price_basis": "new",
+     "price_note": "2026 GXR 新车报价",
+     "sales": 6379,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://sayaratkuwait.com/en/car/2026-toyota-land-cruiser-al-asimah-4755/"
+    },
+    {
+     "name": "Jetour T2",
+     "name_zh": "捷途T2",
+     "segment": "SUV-C",
+     "price_local": 12170,
+     "price_basis": "new",
+     "price_note": "2.0T 4WD 起价",
+     "sales": 4309,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.drivearabia.com/carprices/kuwait/jetour/jetour-t2/2026/"
+    },
+    {
+     "name": "Nissan Patrol",
+     "name_zh": "日产途乐",
+     "segment": "SUV-D",
+     "price_local": 23499,
+     "price_basis": "new",
+     "price_note": "3.8 SE Titanium 起价",
+     "sales": 4181,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://kuwait.yallamotor.com/new-cars/nissan/patrol/2026/3-8l-se-titanium"
+    },
+    {
+     "name": "Nissan Sunny",
+     "name_zh": "日产阳光",
+     "segment": "C",
+     "price_local": 4999,
+     "price_basis": "new",
+     "price_note": "S 版起价（含延保/道路救援）",
+     "sales": 3880,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://en.nissankuwait.com/vehicles/new/sunny/specifications.html"
+    },
+    {
+     "name": "Ford Territory",
+     "name_zh": "福特领裕",
+     "segment": "SUV-C",
+     "price_local": 9620,
+     "price_basis": "new",
+     "price_note": "1.8T Trend FWD 起价",
+     "sales": 3539,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://www.drivearabia.com/carprices/kuwait/ford/ford-territory/2026/"
+    }
+   ],
+   "cn": {
+    "share": 28,
+    "sales": 42901,
+    "period": "2025",
+    "brands": [
+     {
+      "name": "捷途",
+      "share": 4.1
+     },
+     {
+      "name": "长城"
+     }
+    ],
+    "note": "中国品牌从2017年681辆增至4.29万辆",
+    "source": "https://www.alibahbahani.com/blogs/kuwait-automotive-market-2025",
+    "conf": "A"
+   },
+   "news": [
+    {
+     "title": "科威特2025年新车登记15.15万辆创历史新高",
+     "source": "Ali Bahbahani & Partners",
+     "date": "2026-07-06",
+     "url": "https://www.alibahbahani.com/blogs/kuwait-automotive-market-2025",
+     "tag": "市场",
+     "summary": "同比增16.1%，中国品牌占28%，日本降至40%"
+    },
+    {
+     "title": "捷途T2跻身科威特销量第三，中国车首入前五",
+     "source": "Ali Bahbahani & Partners",
+     "date": "2026-07-06",
+     "url": "https://www.alibahbahani.com/blogs/kuwait-automotive-market-2025",
+     "tag": "市场",
+     "summary": "T2销4,309辆，超日产途乐与三菱帕杰罗"
+    },
+    {
+     "title": "科威特二手车市场规模2031年将达39.4亿美元",
+     "source": "GlobeNewswire/Mordor",
+     "date": "2026-12-02",
+     "url": "https://www.globenewswire.com/fr/news-release/2026/12/02/3414146/28124/en/kuwait-used-car-market-share-trends-statistics-and-growth-forecasts-2026-2031-digital-retail-and-suv-demand-drive-15-62-cagr-toward-usd-3-94-billion.html",
+     "tag": "产业",
+     "summary": "新车涨价推高二手需求，轿车三年保值率超65%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "科威特内政部车辆登记",
+     "url": "https://www.moi.gov.kw/",
+     "type": "官方"
+    },
+    {
+     "name": "Ali Bahbahani & Partners",
+     "url": "https://www.alibahbahani.com",
+     "type": "机构"
+    },
+    {
+     "name": "DriveArabia",
+     "url": "https://www.drivearabia.com",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "QA",
+   "name_zh": "卡塔尔",
+   "name_en": "Qatar",
+   "region": "mena",
+   "currency": "QAR",
+   "market_note": "2025上半年约2.7万辆；丰田系近三分之一，中国车靠捷途/坦克突围。",
+   "models": [
+    {
+     "name": "Toyota Land Cruiser",
+     "name_zh": "丰田兰德酷路泽",
+     "segment": "SUV-D",
+     "price_local": 230000,
+     "price_basis": "new",
+     "price_note": "4.0 V6 起价，2026款",
+     "sales": 4302,
+     "sales_period": "2025 H1",
+     "conf": "A",
+     "source": "https://www.drivearabia.com/carprices/qatar/toyota/toyota-land-cruiser/2026/"
+    },
+    {
+     "name": "Jetour T2",
+     "name_zh": "捷途T2",
+     "segment": "SUV-C",
+     "price_local": 129000,
+     "price_basis": "new",
+     "price_note": "2.0T 4WD 起价",
+     "sales": 3739,
+     "sales_period": "2025 H1",
+     "conf": "A",
+     "source": "https://www.drivearabia.com/carprices/qatar/jetour/jetour-t2/2026/"
+    },
+    {
+     "name": "Nissan Patrol",
+     "name_zh": "日产途乐",
+     "segment": "SUV-D",
+     "price_local": 237000,
+     "price_basis": "new",
+     "price_note": "2026款 XE 起价（含增值税）",
+     "sales": 1653,
+     "sales_period": "2025 H1",
+     "conf": "A",
+     "source": "https://en.nissanqatar.com/vehicles/compare.html"
+    },
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田海拉克斯",
+     "segment": "皮卡",
+     "price_local": 112000,
+     "price_basis": "new",
+     "price_note": "2.7 4x4 双排起价",
+     "sales": 1520,
+     "sales_period": "2025 H1",
+     "conf": "A",
+     "source": "https://www.drivearabia.com/carprices/qatar/toyota/toyota-hilux/2026/"
+    },
+    {
+     "name": "Lexus LX",
+     "name_zh": "雷克萨斯LX",
+     "segment": "SUV-D",
+     "price_local": 490000,
+     "price_basis": "new",
+     "price_note": "3.5T Prestige 4WD 起价",
+     "sales": 1470,
+     "sales_period": "2025 H1",
+     "conf": "A",
+     "source": "https://www.drivearabia.com/carprices/qatar/lexus/lexus-lx/2026/"
+    },
+    {
+     "name": "GWM Tank 500",
+     "name_zh": "长城坦克500",
+     "segment": "SUV-D",
+     "price_local": 160000,
+     "price_basis": "new",
+     "price_note": "3.0T V6 4WD 起价",
+     "sales": 1015,
+     "sales_period": "2025 H1",
+     "conf": "A",
+     "source": "https://www.drivearabia.com/carprices/qatar/tank/tank-500/2026/"
+    }
+   ],
+   "cn": {
+    "share": 20.1,
+    "sales": 5449,
+    "period": "2025 H1",
+    "brands": [
+     {
+      "name": "捷途",
+      "share": 13.8
+     },
+     {
+      "name": "长城",
+      "share": 3.7
+     }
+    ],
+    "note": "捷途H1份额13.8%，坦克500约3.7%",
+    "source": "https://bestsellingcarsblog.com/2025/08/qatar-h1-2025-market-up-27-jetour-at-13-8-share-tank-500-at-6/",
+    "conf": "B"
+   },
+   "news": [
+    {
+     "title": "卡塔尔车市变局：新玩家挑战丰田主导地位",
+     "source": "QMotor",
+     "date": "2026-04-21",
+     "url": "https://qmotor.com/news-reviews/qatar-s-car-market-shifts-as-new-players-challenge-the-leaders-1366",
+     "tag": "市场",
+     "summary": "兰德酷路泽LC300连续多年单一车型销冠"
+    },
+    {
+     "title": "奇瑞旗下Lepas携L8插混进入中东市场",
+     "source": "GlobalData",
+     "date": "2026-11-19",
+     "url": "https://www.globaldata.com/newsletter/details/chery-auto-s-lepas-enters-middle-east-with-l8-phev-rollout_200053/",
+     "tag": "新车",
+     "summary": "依托奇瑞现有中东渠道铺开新品牌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DriveArabia",
+     "url": "https://www.drivearabia.com",
+     "type": "媒体"
+    },
+    {
+     "name": "Best Selling Cars Blog",
+     "url": "https://bestsellingcarsblog.com",
+     "type": "媒体"
+    },
+    {
+     "name": "QMotor",
+     "url": "https://qmotor.com",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "JO",
+   "name_zh": "约旦",
+   "name_en": "Jordan",
+   "region": "mena",
+   "currency": "JOD",
+   "market_note": "2025年销量69,143辆；皮卡称王，中国电动车主导EV细分。",
+   "models": [
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田海拉克斯",
+     "segment": "皮卡",
+     "price_local": 25600,
+     "price_basis": "new",
+     "price_note": "官方起价，含税",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "http://toyota.com.jo/"
+    },
+    {
+     "name": "Toyota Land Cruiser Pickup",
+     "name_zh": "丰田兰德酷路泽皮卡",
+     "segment": "皮卡",
+     "price_local": 55212,
+     "price_basis": "new",
+     "price_note": "GXR 2026 海湾规格车行报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://ordonauto.com/ar/new-cars/toyota"
+    },
+    {
+     "name": "Kia Picanto",
+     "name_zh": "起亚Picanto",
+     "segment": "A",
+     "price_local": 26900,
+     "price_basis": "new",
+     "price_note": "2026款车行报价（促销23,900）",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://ordonauto.com/ar/new-cars/from-dealers"
+    },
+    {
+     "name": "Hyundai Elantra",
+     "name_zh": "现代伊兰特",
+     "segment": "C",
+     "price_local": 26775,
+     "price_basis": "new",
+     "price_note": "2026款 1.6 起价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://dooz.com/en/cars-for-sale/Hyundai/Elantra/2026/847458"
+    },
+    {
+     "name": "Changan Eado EV",
+     "name_zh": "长安逸动EV",
+     "segment": "C",
+     "price_local": 16500,
+     "price_basis": "new",
+     "price_note": "2026款 0km 车行报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://jo.opensooq.com/en/cars/cars-for-sale/changan/2026"
+    },
+    {
+     "name": "Kia Sportage",
+     "name_zh": "起亚狮跑",
+     "segment": "SUV-C",
+     "price_local": 27900,
+     "price_basis": "new",
+     "price_note": "2025 LX 混动，零公里报价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://ordonauto.com/new-cars/kia/sportage/2025/d1595d1e-986c-43dc-a67d-945dedc98006"
+    }
+   ],
+   "cn": {
+    "share": null,
+    "period": "2026 Q1",
+    "brands": [
+     {
+      "name": "长安"
+     },
+     {
+      "name": "奇瑞"
+     }
+    ],
+    "note": "中国电动车占EV主流，长安Q1品牌第三",
+    "source": "https://en.royanews.com/",
+    "conf": "C"
+   },
+   "news": [
+    {
+     "title": "约旦2025年汽车销量69,143辆",
+     "source": "Jordan Reports",
+     "date": "2026-01-06",
+     "url": "https://www.jordanreports.net/post/",
+     "tag": "市场",
+     "summary": "反映本地真实需求，混动进口明显上升"
+    },
+    {
+     "title": "约旦自美进口车税费大降：统一16%销售税",
+     "source": "Roya News",
+     "date": "2026-07-22",
+     "url": "https://en.royanews.com/",
+     "tag": "政策",
+     "summary": "取消电动车27%、燃油车55%特别税"
+    }
+   ],
+   "sources": [
+    {
+     "name": "约旦自由区/海关",
+     "url": "https://www.customs.gov.jo",
+     "type": "官方"
+    },
+    {
+     "name": "Jordan Reports",
+     "url": "https://www.jordanreports.net",
+     "type": "机构"
+    },
+    {
+     "name": "OrdonAuto",
+     "url": "https://ordonauto.com",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "GH",
+   "name_zh": "加纳",
+   "name_en": "Ghana",
+   "region": "mena",
+   "currency": "GHS",
+   "market_note": "年进口约10万辆，九成为二手车；中国占汽车进口 22%。",
+   "models": [
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "C",
+     "price_local": 152000,
+     "price_basis": "used",
+     "price_note": "2016年，75条挂牌中位价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://accra.cool/car/prices"
+    },
+    {
+     "name": "Toyota Camry",
+     "name_zh": "丰田凯美瑞",
+     "segment": "D",
+     "price_local": 125000,
+     "price_basis": "used",
+     "price_note": "2014年，36条挂牌中位价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://accra.cool/car/prices"
+    },
+    {
+     "name": "Hyundai Elantra",
+     "name_zh": "现代伊兰特",
+     "segment": "C",
+     "price_local": 148000,
+     "price_basis": "used",
+     "price_note": "2018年，40条挂牌中位价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://accra.cool/car/prices"
+    },
+    {
+     "name": "Honda Civic",
+     "name_zh": "本田思域",
+     "segment": "C",
+     "price_local": 180000,
+     "price_basis": "used",
+     "price_note": "2018年，39条挂牌中位价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://accra.cool/car/prices"
+    },
+    {
+     "name": "Hyundai Tucson",
+     "name_zh": "现代途胜",
+     "segment": "SUV-C",
+     "price_local": 215000,
+     "price_basis": "used",
+     "price_note": "2018年，13条挂牌中位价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://accra.cool/car/prices"
+    },
+    {
+     "name": "Kia Sportage",
+     "name_zh": "起亚狮跑",
+     "segment": "SUV-C",
+     "price_local": 178000,
+     "price_basis": "used",
+     "price_note": "2016年，12条挂牌中位价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://accra.cool/car/prices"
+    }
+   ],
+   "news": [
+    {
+     "title": "加纳车市年销约10万辆，九成为二手车",
+     "source": "CARISCA（KNUST）",
+     "date": "2025-10-01",
+     "url": "https://carisca.knust.edu.gh/wp-content/uploads/2025/10/REPORT_ON_AUTOMOBILE_SECTOR_OF_GHANA.pdf",
+     "tag": "产业",
+     "summary": "主要来自美日德，本地组装刚刚起步"
+    },
+    {
+     "title": "加纳暂缓二手车装运前合规检验",
+     "source": "GTAI",
+     "date": "2026-11-02",
+     "url": "https://www.gtai.de/de/trade/ghana/zoll/ghana-konformitaet-fahrzeuge-2028314",
+     "tag": "政策",
+     "summary": "原定10月1日实施的GSA合格评定无限期推迟"
+    }
+   ],
+   "sources": [
+    {
+     "name": "加纳统计局 GSS",
+     "url": "https://www.statsghana.gov.gh",
+     "type": "官方"
+    },
+    {
+     "name": "accra.cool（Jiji挂牌中位价）",
+     "url": "https://accra.cool/car/prices",
+     "type": "媒体"
+    },
+    {
+     "name": "B&FT Online",
+     "url": "https://thebftonline.com",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "TZ",
+   "name_zh": "坦桑尼亚",
+   "name_en": "Tanzania",
+   "region": "mena",
+   "currency": "TZS",
+   "market_note": "新车年销不足3,000辆，二手进口主导；日本车源占绝对多数。",
+   "models": [
+    {
+     "name": "Toyota RAV4",
+     "name_zh": "丰田RAV4",
+     "segment": "SUV-C",
+     "price_local": 84000000,
+     "price_basis": "used",
+     "price_note": "2020年，达累斯萨拉姆挂牌价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://cars.tz.cari.africa/cars/amp/toyota-rav4"
+    },
+    {
+     "name": "Toyota Land Cruiser Prado",
+     "name_zh": "丰田普拉多",
+     "segment": "SUV-D",
+     "price_local": 78000000,
+     "price_basis": "used",
+     "price_note": "2018年，挂牌价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://cars.tz.cari.africa/cars/amp/toyota-land-cruiser-reverse-camera-4wd"
+    },
+    {
+     "name": "Toyota Harrier",
+     "name_zh": "丰田Harrier",
+     "segment": "SUV-C",
+     "price_local": 44500000,
+     "price_basis": "used",
+     "price_note": "2014年，挂牌价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://cars.tz.cari.africa/cars/amp/toyota-harrier-new"
+    },
+    {
+     "name": "Toyota Premio",
+     "name_zh": "丰田Premio",
+     "segment": "C",
+     "price_local": 23500000,
+     "price_basis": "used",
+     "price_note": "2008年，挂牌价",
+     "sales": null,
+     "sales_period": null,
+     "conf": "B",
+     "source": "https://cars.tz.cari.africa/cars/amp/toyota-2008-low-mileage-reverse-camera"
+    },
+    {
+     "name": "Toyota Passo",
+     "name_zh": "丰田Passo",
+     "segment": "A",
+     "price_local": 12700000,
+     "price_basis": "used",
+     "price_note": "2011-2013年，约1,270万TZS",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://www.next-drive.co.jp/blog/japanese-used-car-prices-in-tanzania"
+    },
+    {
+     "name": "Toyota IST",
+     "name_zh": "丰田IST",
+     "segment": "A",
+     "price_local": 13000000,
+     "price_basis": "used",
+     "price_note": "2003-2006年，主流要价1,050-1,580万",
+     "sales": null,
+     "sales_period": null,
+     "conf": "A",
+     "source": "https://www.next-drive.co.jp/blog/japanese-used-car-prices-in-tanzania"
+    }
+   ],
+   "news": [
+    {
+     "title": "中国驻坦桑尼亚大使出席HOWO组装厂二期投产",
+     "source": "中国外交部",
+     "date": "2026-05-26",
+     "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zwbd/202605/t20260529_11920467.html",
+     "tag": "产业",
+     "summary": "中资商用车本地组装扩产，带动配套"
+    },
+    {
+     "title": "坦桑尼亚2026财年税法：8年以上二手车加征18%-40%从价税",
+     "source": "Next Drive（引EY/Clyde&Co）",
+     "date": "2026-11-26",
+     "url": "https://www.next-drive.co.jp/blog/japanese-used-car-prices-in-tanzania",
+     "tag": "政策",
+     "summary": "7月1日起车龄税上调，落地成本显著上升"
+    }
+   ],
+   "sources": [
+    {
+     "name": "坦桑尼亚税务局 TRA",
+     "url": "https://www.tra.go.tz",
+     "type": "官方"
+    },
+    {
+     "name": "Next Drive Japan",
+     "url": "https://www.next-drive.co.jp",
+     "type": "媒体"
+    },
+    {
+     "name": "Cari Cars Tanzania",
+     "url": "https://cars.tz.cari.africa",
+     "type": "媒体"
+    }
+   ]
+  },
+  {
+   "code": "CN",
+   "name_zh": "中国",
+   "name_en": "China",
+   "region": "apac",
+   "currency": "CNY",
+   "market_note": "2025年零售2,374.4万辆；新能源渗透率54%，自主份额超七成——作为跨国价差基准市场。",
+   "models": [
+    {
+     "name": "Geely Xingyuan",
+     "name_zh": "吉利星愿",
+     "segment": "A0",
+     "price_local": 71800,
+     "price_basis": "new",
+     "price_note": "2026款 310km 乘风版 指导价7.18万",
+     "sales": 465775,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://car.yiche.com/xingyuan/"
+    },
+    {
+     "name": "Wuling Hongguang MINIEV",
+     "name_zh": "五菱宏光MINIEV",
+     "segment": "A00",
+     "price_local": 44800,
+     "price_basis": "new",
+     "price_note": "第五代四门 205km进阶款 4.48万",
+     "sales": 435599,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://dealernew.autohome.com.cn/2107789/news_1593430904.html"
+    },
+    {
+     "name": "Tesla Model Y",
+     "name_zh": "特斯拉Model Y",
+     "segment": "SUV-C",
+     "price_local": 263500,
+     "price_basis": "new",
+     "price_note": "后轮驱动版 26.35万元",
+     "sales": 425337,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://auto.ithome.com/archiver/0/910/728.htm"
+    },
+    {
+     "name": "BYD Qin PLUS",
+     "name_zh": "比亚迪秦PLUS",
+     "segment": "C",
+     "price_local": 79800,
+     "price_basis": "new",
+     "price_note": "2026款 DM-i 128km 进取型 7.98万",
+     "sales": 381315,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://price.yiche.com/qinplusdm/baojia/c518"
+    },
+    {
+     "name": "Nissan Sylphy",
+     "name_zh": "日产轩逸",
+     "segment": "C",
+     "price_local": 94900,
+     "price_basis": "new",
+     "price_note": "2026款 1.6L CVT 舒享版 9.49万",
+     "sales": 320000,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://dealernew.autohome.com.cn/dealer/1593224775.html"
+    },
+    {
+     "name": "BYD Seagull",
+     "name_zh": "比亚迪海鸥",
+     "segment": "A0",
+     "price_local": 69900,
+     "price_basis": "new",
+     "price_note": "2026款 活力版 6.99万元起",
+     "sales": 310956,
+     "sales_period": "2025",
+     "conf": "A",
+     "source": "https://prod2.byd.com/cn/order-optional?goods_id=10050"
+    }
+   ],
+   "cn": {
+    "share": 73.8,
+    "sales": 1210000,
+    "period": "2026年10月",
+    "yoy": 4.8,
+    "brands": [
+     {
+      "name": "比亚迪",
+      "share": 15.2
+     },
+     {
+      "name": "吉利",
+      "share": 11.9
+     },
+     {
+      "name": "零跑",
+      "share": 5.1
+     },
+     {
+      "name": "五菱",
+      "share": 4.4
+     }
+    ],
+    "note": "10月自主零售121万辆，份额73.8%（基准市场）",
+    "source": "https://www.cqrb.cn/xiaofeichengshi/2026-11-09/2816711_pc.html",
+    "conf": "A"
+   },
+   "news": [
+    {
+     "title": "2025年新能源乘用车零售1,280.9万辆，渗透率54%",
+     "source": "乘联分会",
+     "date": "2026-01-14",
+     "url": "http://www.163.com/dy/article/KJ8MKNUJ05563I3C_pdya11y.html",
+     "tag": "电动化",
+     "summary": "全年零售2,374.4万辆，同比增3.8%"
+    },
+    {
+     "title": "10月乘用车零售164.3万辆，自主份额73.8%",
+     "source": "乘联分会/重庆日报",
+     "date": "2026-11-09",
+     "url": "https://www.cqrb.cn/xiaofeichengshi/2026-11-09/2816711_pc.html",
+     "tag": "市场",
+     "summary": "新能源渗透率67.5%，燃油车零售降45%"
+    },
+    {
+     "title": "比亚迪11月销量50.0万辆，方程豹成新看点",
+     "source": "My车轱辘",
+     "date": "2026-12-03",
+     "url": "https://www.163.com/dy/article/LD853G0G05278LT0.html",
+     "tag": "产业",
+     "summary": "头部集中度继续提升，价格战延续"
+    },
+    {
+     "title": "乘联会：11 月零售周度同比降 22–29%",
+     "source": "乘联会 / 搜狐汽车",
+     "date": "2026-12-04",
+     "url": "https://www.sohu.com/a/1110490300_122014422",
+     "tag": "市场",
+     "summary": "第二周日均 4.5 万辆，第四周回升至 8.9 万辆"
+    },
+    {
+     "title": "乘联会：11 月乘用车零售 171.7 万辆，同比降 22.9%",
+     "source": "乘联会 / 杭州网",
+     "date": "2026-12-09",
+     "url": "https://auto.hangzhou.com.cn/news/content/2026-12/09/content_9383167.html",
+     "tag": "市场",
+     "summary": "新能源 124.6 万辆，渗透率 72.6%"
+    },
+    {
+     "title": "极氪第 100 万辆整车在宁波下线",
+     "source": "新华网",
+     "date": "2026-12-09",
+     "url": "http://spanish.xinhuanet.com/20261209/30fb54e10a38447ca1b26cebd2cc9249/c.html",
+     "tag": "产业",
+     "summary": "宁波智慧工厂达成百万辆里程碑"
+    }
+   ],
+   "sources": [
+    {
+     "name": "乘用车市场信息联席分会",
+     "url": "http://www.cpcaauto.com",
+     "type": "机构"
+    },
+    {
+     "name": "易车",
+     "url": "https://car.yiche.com",
+     "type": "媒体"
+    },
+    {
+     "name": "比亚迪官网",
+     "url": "https://www.byd.com/cn",
+     "type": "官方"
+    }
+   ]
+  }
+ ]
+}

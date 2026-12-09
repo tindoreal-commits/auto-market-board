@@ -1,0 +1,625 @@
+{
+ "countries": [
+  {
+   "code": "MX",
+   "name_zh": "墨西哥",
+   "currency": "MXN",
+   "market_note": "10月销量创同期新高，日产领跑；50%进口关税与对美出口关税双重挤压，中国品牌转本地组装。",
+   "models": [
+    {
+     "name": "Nissan Versa",
+     "name_zh": "日产Versa",
+     "segment": "小型轿车",
+     "price_local": 289990,
+     "price_basis": "new",
+     "price_note": "2026款起售价",
+     "sales": 59621,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.autosactual.mx/2026/10/08/los-10-autos-mas-vendidos-en-mexico-septiembre-2026/"
+    },
+    {
+     "name": "Chevrolet Aveo",
+     "name_zh": "雪佛兰Aveo",
+     "segment": "小型轿车",
+     "price_local": 232900,
+     "price_basis": "new",
+     "price_note": "掀背版起价",
+     "sales": 51698,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.autosactual.mx/2026/10/08/los-10-autos-mas-vendidos-en-mexico-septiembre-2026/"
+    },
+    {
+     "name": "Kia K3",
+     "name_zh": "起亚K3",
+     "segment": "紧凑型轿车",
+     "price_local": 302000,
+     "price_basis": "new",
+     "price_note": "L手动版起价",
+     "sales": 43696,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.autosactual.mx/2026/10/08/los-10-autos-mas-vendidos-en-mexico-septiembre-2026/"
+    },
+    {
+     "name": "Nissan NP300",
+     "name_zh": "日产NP300",
+     "segment": "中型皮卡",
+     "price_local": 441990,
+     "price_basis": "new",
+     "price_note": "皮卡版起价",
+     "sales": 39657,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.autosactual.mx/2026/10/08/los-10-autos-mas-vendidos-en-mexico-septiembre-2026/"
+    },
+    {
+     "name": "Mazda CX-30",
+     "name_zh": "马自达CX-30",
+     "segment": "紧凑型SUV",
+     "price_local": 451900,
+     "price_basis": "new",
+     "price_note": "2026款起售价",
+     "sales": 21875,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.autosactual.mx/2026/10/08/los-10-autos-mas-vendidos-en-mexico-septiembre-2026/"
+    },
+    {
+     "name": "RAM 1200",
+     "name_zh": "公羊1200",
+     "segment": "中型皮卡",
+     "price_local": 408400,
+     "price_basis": "new",
+     "price_note": "Tradesman底盘版",
+     "sales": 21477,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.autosactual.mx/2026/10/08/los-10-autos-mas-vendidos-en-mexico-septiembre-2026/"
+    }
+   ],
+   "news": [
+    {
+     "title": "墨西哥对亚洲车加征最高50%关税，中国品牌承压",
+     "source": "East Asia Brief",
+     "date": "2026-11-14",
+     "url": "https://eastasiabrief.com/trade-policy/mexico-rejects-china-trade-pact-under-trump-tariff-threat-1446",
+     "tag": "政策",
+     "summary": "1463项商品加税，整车关税翻倍至50%，中国品牌承压"
+    },
+    {
+     "title": "美国25%关税压制，墨西哥10月产量同比降17.7%",
+     "source": "Imagen Radio",
+     "date": "2026-11-09",
+     "url": "https://www.imagenradio.com.mx/finanzas/eeuu-castiga-con-aranceles-exportacion-vehiculos-mexico-amda",
+     "tag": "产业",
+     "summary": "AMDA称对美关税高于日韩欧，产量与利润率双降"
+    },
+    {
+     "title": "墨西哥10月轻型车销量14.49万辆，创同期新高",
+     "source": "Gasgoo",
+     "date": "2026-11-25",
+     "url": "https://autonews.gasgoo.com/articles/news/mexicos-light-vehicle-market-in-october-2026-tariffs-double-as-chinese-brands-come-under-pressure-2125515170759450624",
+     "tag": "市场",
+     "summary": "同比增2.8%，电动化渗透13.1%，日产份额居首"
+    },
+    {
+     "title": "丰田墨西哥混动占其销量45%，全年冲纪录",
+     "source": "El Financiero",
+     "date": "2026-12-02",
+     "url": "https://www.elfinanciero.com.mx/transporte-y-movilidad/2026/12/02/toyota-apunta-a-record-de-ventas-en-mexico-y-amplia-su-red-a-107-puntos/",
+     "tag": "电动化",
+     "summary": "11月HEV累计5.25万辆占45%，网点扩至107家"
+    },
+    {
+     "title": "墨西哥总统对美墨贸易协议乐观，寻求下调汽车关税",
+     "source": "财联社",
+     "date": "2026-12-03",
+     "url": "https://www.163.com/dy/article/LD8PUQNF05198CJN.html",
+     "tag": "政策",
+     "summary": "经济部长会谈后称乐观，目标降汽车/铝/钢关税"
+    }
+   ],
+   "sources": [
+    "https://www.autosactual.mx/2026/10/08/los-10-autos-mas-vendidos-en-mexico-septiembre-2026/",
+    "https://www.nissan.com.mx/vehiculos/todos/versa.html",
+    "https://www.mercadolibre.com.mx/",
+    "https://autonews.gasgoo.com/",
+    "https://www.amda.mx/"
+   ]
+  },
+  {
+   "code": "BR",
+   "name_zh": "巴西",
+   "currency": "BRL",
+   "market_note": "2026年上牌量创历史第二高，电动化渗透近1/4；进口税升至35%，中国品牌本地化与关税博弈加剧。",
+   "models": [
+    {
+     "name": "Fiat Strada",
+     "name_zh": "菲亚特Strada",
+     "segment": "紧凑型皮卡",
+     "price_local": 111990,
+     "price_basis": "new",
+     "price_note": "Endurance单排起价",
+     "sales": 142291,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.webmotors.com.br/wm1/mercado-automotivo/carros-mais-vendidos-em-2026"
+    },
+    {
+     "name": "Volkswagen Polo",
+     "name_zh": "大众Polo",
+     "segment": "小型两厢",
+     "price_local": 95632,
+     "price_basis": "new",
+     "price_note": "FIPE 0km参考价",
+     "sales": 94123,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.webmotors.com.br/wm1/mercado-automotivo/carros-mais-vendidos-em-2026"
+    },
+    {
+     "name": "Fiat Argo",
+     "name_zh": "菲亚特Argo",
+     "segment": "小型两厢",
+     "price_local": 90562,
+     "price_basis": "new",
+     "price_note": "FIPE 0km参考价",
+     "sales": 80401,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.webmotors.com.br/wm1/mercado-automotivo/carros-mais-vendidos-em-2026"
+    },
+    {
+     "name": "Volkswagen T-Cross",
+     "name_zh": "大众T-Cross",
+     "segment": "小型SUV",
+     "price_local": 149790,
+     "price_basis": "new",
+     "price_note": "200TSI FIPE价",
+     "sales": 78835,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.webmotors.com.br/wm1/mercado-automotivo/carros-mais-vendidos-em-2026"
+    },
+    {
+     "name": "Volkswagen Tera",
+     "name_zh": "大众Tera",
+     "segment": "小型SUV",
+     "price_local": 104047,
+     "price_basis": "new",
+     "price_note": "1.0MPI FIPE价",
+     "sales": 78134,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.webmotors.com.br/wm1/mercado-automotivo/carros-mais-vendidos-em-2026"
+    },
+    {
+     "name": "Chevrolet Onix",
+     "name_zh": "雪佛兰Onix",
+     "segment": "小型两厢",
+     "price_local": 103346,
+     "price_basis": "new",
+     "price_note": "Onix Plus起价",
+     "sales": 76204,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.webmotors.com.br/wm1/mercado-automotivo/carros-mais-vendidos-em-2026"
+    }
+   ],
+   "news": [
+    {
+     "title": "巴西进口车税升至35%正式生效",
+     "source": "UOL Carros",
+     "date": "2026-11-13",
+     "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/11/13/carros-pneus-e-autopecas-industria-pede-socorro-contra-importados.htm",
+     "tag": "政策",
+     "summary": "11月10日起电动车进口税升至35%，有效期一年"
+    },
+    {
+     "title": "Anfavea再推进口壁垒，车价最高或加至65%",
+     "source": "UOL Carros",
+     "date": "2026-11-10",
+     "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/11/10/montadoras-pedem-novo-imposto-sobre-carros-importados-ao-governo.htm",
+     "tag": "产业",
+     "summary": "提议保障措施与Cide税，针对无本地产能进口商"
+    },
+    {
+     "title": "巴西10月销量25.4万辆，电动化占24.4%",
+     "source": "Webmotors",
+     "date": "2026-11-03",
+     "url": "https://www.webmotors.com.br/wm1/carros/eletricos-e-hibridos/eletrificados-outubro",
+     "tag": "电动化",
+     "summary": "渗透率近1/4，比亚迪份额升至9.5%居第四"
+    },
+    {
+     "title": "中国品牌累计份额19%，创历史第二高年销量",
+     "source": "CNN Brasil",
+     "date": "2026-11-04",
+     "url": "https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/emplacamentos-tem-2o-melhor-acumulado-da-historia-e-chineses-ja-sao-19/",
+     "tag": "市场",
+     "summary": "1-10月上牌472万辆，中国品牌46万辆占19.1%"
+    },
+    {
+     "title": "巴西 11 月上牌 48.6 万辆，同比增 10.8%",
+     "source": "Fenabrave / Portal da Autopeca",
+     "date": "2026-12-03",
+     "url": "https://portaldaautopeca.com.br/noticias/local/emplacamentos-de-veiculos-superam-52-milhoes-de-unidades-ate-novembro-e-resultado-e-o-2o-melhor-desde-2011/",
+     "tag": "市场",
+     "summary": "年内累计 520 万辆，为 2011 年以来第二好"
+    }
+   ],
+   "sources": [
+    "https://www.webmotors.com.br/wm1/mercado-automotivo/carros-mais-vendidos-em-2026",
+    "https://fipebrasil.com/",
+    "https://www.mercadolivre.com.br/",
+    "https://quatrorodas.abril.com.br/",
+    "https://www.cnnbrasil.com.br/"
+   ]
+  },
+  {
+   "code": "AR",
+   "name_zh": "阿根廷",
+   "currency": "ARS",
+   "market_note": "全年登记同比降约13%，皮卡与SUV主导；进口开放与欧盟配额压价，电动车仍处起步期。",
+   "models": [
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田Hilux",
+     "segment": "中型皮卡",
+     "price_local": 44034000,
+     "price_basis": "new",
+     "price_note": "4x2 DX单排起价",
+     "sales": 24171,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.cba24n.com.ar/cordoba-motor/los-10-autos-mas-vendidos-de-2026--una-pick-up-lidera-y-hay-un-modelo-cordobes-entre-los-destacados_a6ac64daf27b739c91280c0c2"
+    },
+    {
+     "name": "Fiat Cronos",
+     "name_zh": "菲亚特Cronos",
+     "segment": "紧凑型轿车",
+     "price_local": 36650000,
+     "price_basis": "new",
+     "price_note": "Like 1.3起价",
+     "sales": 17774,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.cba24n.com.ar/cordoba-motor/los-10-autos-mas-vendidos-de-2026--una-pick-up-lidera-y-hay-un-modelo-cordobes-entre-los-destacados_a6ac64daf27b739c91280c0c2"
+    },
+    {
+     "name": "Ford Ranger",
+     "name_zh": "福特Ranger",
+     "segment": "中型皮卡",
+     "price_local": 46158100,
+     "price_basis": "new",
+     "price_note": "XL 4x2单排",
+     "sales": 16288,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.cba24n.com.ar/cordoba-motor/los-10-autos-mas-vendidos-de-2026--una-pick-up-lidera-y-hay-un-modelo-cordobes-entre-los-destacados_a6ac64daf27b739c91280c0c2"
+    },
+    {
+     "name": "Ford Territory",
+     "name_zh": "福特Territory",
+     "segment": "中型SUV",
+     "price_local": 48861930,
+     "price_basis": "new",
+     "price_note": "SEL起价",
+     "sales": 15832,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.cba24n.com.ar/cordoba-motor/los-10-autos-mas-vendidos-de-2026--una-pick-up-lidera-y-hay-un-modelo-cordobes-entre-los-destacados_a6ac64daf27b739c91280c0c2"
+    },
+    {
+     "name": "Peugeot 208",
+     "name_zh": "标致208",
+     "segment": "小型两厢",
+     "price_local": 37490000,
+     "price_basis": "new",
+     "price_note": "Active MT",
+     "sales": 15207,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.cba24n.com.ar/cordoba-motor/los-10-autos-mas-vendidos-de-2026--una-pick-up-lidera-y-hay-un-modelo-cordobes-entre-los-destacados_a6ac64daf27b739c91280c0c2"
+    },
+    {
+     "name": "Volkswagen Amarok",
+     "name_zh": "大众Amarok",
+     "segment": "中型皮卡",
+     "price_local": 53133050,
+     "price_basis": "new",
+     "price_note": "Trendline 4x2 MT",
+     "sales": 12709,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.cba24n.com.ar/cordoba-motor/los-10-autos-mas-vendidos-de-2026--una-pick-up-lidera-y-hay-un-modelo-cordobes-entre-los-destacados_a6ac64daf27b739c91280c0c2"
+    }
+   ],
+   "news": [
+    {
+     "title": "政府上调电动车免税进口上限至3.5万美元",
+     "source": "Noticias Argentinas",
+     "date": "2026-09-30",
+     "url": "https://noticiasargentinas.com/economia/el-gobierno-aumento-el-valor-tope-para-importar-autos-electricos-e-hibridos-sin-arancel_a6abcf3e2129df45908d2b32c",
+     "tag": "政策",
+     "summary": "纯电与混动免关税额度提高至FOB 3.5万美元"
+    },
+    {
+     "title": "特斯拉11月20日进入阿根廷，首店落地",
+     "source": "Somos Jujuy",
+     "date": "2026-11-06",
+     "url": "https://www.somosjujuy.com.ar/tecnologia/tesla-confirmo-llegara-argentina-20-noviembre-donde-estara-su-primer-espacio-n126775",
+     "tag": "新车",
+     "summary": "Model 3与Model Y先行，首批门店开业"
+    },
+    {
+     "title": "10月0km登记再降，皮卡占据前三",
+     "source": "La Nación",
+     "date": "2026-10-30",
+     "url": "https://www.lanacion.com.ar/autos/volvieron-a-caer-los-patentamientos-de-autos-0km-en-la-argentina-pese-a-una-mayor-oferta-de-modelos-nid30102026/",
+     "tag": "市场",
+     "summary": "累计前十Hilux 2.7万辆领跑，Cronos次之"
+    },
+    {
+     "title": "Territory累增51.4%，成最畅销SUV",
+     "source": "Autotest",
+     "date": "2026-10-06",
+     "url": "https://autotest.com.ar/noticias/ford-actualizo-los-precios-de-la-territory-cuanto-cuesta-y-que-ofrece-en-octubre-2026/",
+     "tag": "市场",
+     "summary": "1-9月15,832辆，9月1,975辆列总榜第三"
+    }
+   ],
+   "sources": [
+    "https://www.cba24n.com.ar/",
+    "https://www.lanacion.com.ar/autos/",
+    "https://autotest.com.ar/",
+    "https://www.mercadolibre.com.ar/",
+    "https://www.ambito.com/autos/"
+   ]
+  },
+  {
+   "code": "CL",
+   "name_zh": "智利",
+   "currency": "CLP",
+   "market_note": "皮卡与SUV占约七成，10月回暖17.7%；中国品牌份额高，充电网络与能效新规是主要变量。",
+   "models": [
+    {
+     "name": "Toyota Hilux",
+     "name_zh": "丰田Hilux",
+     "segment": "中型皮卡",
+     "price_local": 39890000,
+     "price_basis": "new",
+     "price_note": "2.4 SR 4x2柴油",
+     "sales": 7428,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://autosafe.cl/blog/mercado/autos-mas-vendidos-chile-2026"
+    },
+    {
+     "name": "Mitsubishi L200",
+     "name_zh": "三菱L200",
+     "segment": "中型皮卡",
+     "price_local": 26990000,
+     "price_basis": "new",
+     "price_note": "Katana XM",
+     "sales": 6761,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://autosafe.cl/blog/mercado/autos-mas-vendidos-chile-2026"
+    },
+    {
+     "name": "GWM Poer",
+     "name_zh": "长城炮",
+     "segment": "中型皮卡",
+     "price_local": 22590000,
+     "price_basis": "new",
+     "price_note": "起价另加IVA",
+     "sales": 5856,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://autosafe.cl/blog/mercado/autos-mas-vendidos-chile-2026"
+    },
+    {
+     "name": "Suzuki Fronx",
+     "name_zh": "铃木Fronx",
+     "segment": "小型SUV",
+     "price_local": 14790000,
+     "price_basis": "new",
+     "price_note": "GL起价",
+     "sales": 5591,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://autosafe.cl/blog/mercado/autos-mas-vendidos-chile-2026"
+    },
+    {
+     "name": "MG ZX",
+     "name_zh": "名爵ZX",
+     "segment": "小型SUV",
+     "price_local": 14990000,
+     "price_basis": "new",
+     "price_note": "1.5 CVT COM",
+     "sales": 4909,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://autosafe.cl/blog/mercado/autos-mas-vendidos-chile-2026"
+    },
+    {
+     "name": "Ford Ranger",
+     "name_zh": "福特Ranger",
+     "segment": "中型皮卡",
+     "price_local": 33665100,
+     "price_basis": "new",
+     "price_note": "XL 4x2柴油",
+     "sales": 4856,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://autosafe.cl/blog/mercado/autos-mas-vendidos-chile-2026"
+    }
+   ],
+   "news": [
+    {
+     "title": "智利10月新车销量增17.7%，SUV拉动",
+     "source": "The Clinic",
+     "date": "2026-11-06",
+     "url": "https://www.theclinic.cl/2026/11/06/mercado-automotor-chile-ventas-octubre-2026-resultados-anac/",
+     "tag": "市场",
+     "summary": "当月27,687辆，累计增3.7%，SUV需求强劲"
+    },
+    {
+     "title": "燃油涨价推动智利电动车销量创纪录",
+     "source": "Cooperativa",
+     "date": "2026-11-21",
+     "url": "https://www.cooperativa.cl/noticias/pais/transportes/automovilistas/alza-de-los-combustibles-impulsa-record-de-ventas-de-vehiculos/2026-11-21/100719.html",
+     "tag": "电动化",
+     "summary": "单月电动车首破千辆，ANAC称已进入常态"
+    },
+    {
+     "title": "智利拟收紧能效标准，2027年油耗限值升21%",
+     "source": "Mobility Portal",
+     "date": "2026-11-06",
+     "url": "https://www.mobilityportal.eu/es/notes/chile-revisa-reglas-que-impulsan-electromovilidad-ante-advertencia-de-perder-mas-de-800-modelos-de-vehiculos",
+     "tag": "政策",
+     "summary": "拟提至22.8km/lge，业界警告逾800车型退出"
+    },
+    {
+     "title": "智利市场进入稳定期，经销商寻新增长点",
+     "source": "AutoData",
+     "date": "2026-11-19",
+     "url": "https://www.autodata.com.br/noticias/2026/11/19/mercado-chileno-entra-em-fase-de-estabilidade-e-concessionarias-buscam-alternativas/140639/",
+     "tag": "产业",
+     "summary": "增速放缓，充电网络不足制约电动化普及"
+    }
+   ],
+   "sources": [
+    "https://autosafe.cl/blog/mercado/autos-mas-vendidos-chile-2026",
+    "https://www.toyota.cl/",
+    "https://www.chileautos.cl/",
+    "https://www.mercadolibre.cl/",
+    "https://www.rutamotor.com/"
+   ]
+  },
+  {
+   "code": "CO",
+   "name_zh": "哥伦比亚",
+   "currency": "COP",
+   "market_note": "全年破30万辆，Model Y居首；税改拟取消电动车优惠，2027年电动化或明显降速。",
+   "models": [
+    {
+     "name": "Tesla Model Y",
+     "name_zh": "特斯拉Model Y",
+     "segment": "中型SUV",
+     "price_local": 119990000,
+     "price_basis": "new",
+     "price_note": "后驱版起价",
+     "sales": 15265,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.semana.com/vehiculos/articulo/aunque-no-lidero-en-octubre-el-tesla-model-y-supera-en-ventas-del-ano-a-modelos-de-renault-kia-y-mazda-en-colombia/202604/"
+    },
+    {
+     "name": "Renault Duster",
+     "name_zh": "雷诺Duster",
+     "segment": "小型SUV",
+     "price_local": 85990000,
+     "price_basis": "new",
+     "price_note": "Zen起价",
+     "sales": 10242,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.semana.com/vehiculos/articulo/aunque-no-lidero-en-octubre-el-tesla-model-y-supera-en-ventas-del-ano-a-modelos-de-renault-kia-y-mazda-en-colombia/202604/"
+    },
+    {
+     "name": "Kia K3",
+     "name_zh": "起亚K3",
+     "segment": "紧凑型轿车",
+     "price_local": 72990000,
+     "price_basis": "new",
+     "price_note": "Desire MT起价",
+     "sales": 9063,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.semana.com/vehiculos/articulo/aunque-no-lidero-en-octubre-el-tesla-model-y-supera-en-ventas-del-ano-a-modelos-de-renault-kia-y-mazda-en-colombia/202604/"
+    },
+    {
+     "name": "Mazda CX-30",
+     "name_zh": "马自达CX-30",
+     "segment": "紧凑型SUV",
+     "price_local": 100000000,
+     "price_basis": "new",
+     "price_note": "S版上市价",
+     "sales": 7663,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.semana.com/vehiculos/articulo/aunque-no-lidero-en-octubre-el-tesla-model-y-supera-en-ventas-del-ano-a-modelos-de-renault-kia-y-mazda-en-colombia/202604/"
+    },
+    {
+     "name": "Kia Picanto",
+     "name_zh": "起亚Picanto",
+     "segment": "微型两厢",
+     "price_local": 57990000,
+     "price_basis": "new",
+     "price_note": "1.0起价",
+     "sales": 7599,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.semana.com/vehiculos/articulo/aunque-no-lidero-en-octubre-el-tesla-model-y-supera-en-ventas-del-ano-a-modelos-de-renault-kia-y-mazda-en-colombia/202604/"
+    },
+    {
+     "name": "Toyota Corolla Cross",
+     "name_zh": "丰田卡罗拉Cross",
+     "segment": "紧凑型SUV",
+     "price_local": 139900000,
+     "price_basis": "new",
+     "price_note": "汽油版起价",
+     "sales": 7169,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.semana.com/vehiculos/articulo/aunque-no-lidero-en-octubre-el-tesla-model-y-supera-en-ventas-del-ano-a-modelos-de-renault-kia-y-mazda-en-colombia/202604/"
+    }
+   ],
+   "news": [
+    {
+     "title": "《经济救援法》拟取消电动车关税与增值税优惠",
+     "source": "La República",
+     "date": "2026-11-14",
+     "url": "https://www.larepublica.co/economia/de-aprobarse-la-ley-de-rescate-comprar-un-carro-electrico-le-saldria-14-mas-caro-4514765",
+     "tag": "政策",
+     "summary": "电动车0%关税与5%增值税优惠或转19%标准税率"
+    },
+    {
+     "title": "Acomoves警告明年纯电注册或降三至四成",
+     "source": "中国商务部贸企通",
+     "date": "2026-11-13",
+     "url": "http://co.mofcom.gov.cn/jmxw/art/2026/art_98f493aa82ba4200ac778d0f7f07d626.html",
+     "tag": "电动化",
+     "summary": "税改若落地，纯电注册量预计下滑30%-40%"
+    },
+    {
+     "title": "哥伦比亚车市突破30万辆，电动车首次居首",
+     "source": "Bloomberg Línea",
+     "date": "2026-11",
+     "url": "https://www.bloomberglinea.com/latinoamerica/colombia/carros-mas-vendidos-en-colombia-en-2026-el-mercado-pasa-las-300000-unidades-y-un-electrico-va-primero/",
+     "tag": "市场",
+     "summary": "Model Y领跑全年，市场首破30万辆"
+    },
+    {
+     "title": "Model Y前十个月挂牌15,265辆居首",
+     "source": "Semana",
+     "date": "2026-11-03",
+     "url": "https://www.semana.com/vehiculos/articulo/aunque-no-lidero-en-octubre-el-tesla-model-y-supera-en-ventas-del-ano-a-modelos-de-renault-kia-y-mazda-en-colombia/202604/",
+     "tag": "市场",
+     "summary": "份额5.5%，领先Duster 5,023辆；10月K3反超"
+    }
+   ],
+   "sources": [
+    "https://www.semana.com/vehiculos/",
+    "https://www.renault.com.co/",
+    "https://kia.com.co/",
+    "https://www.mercadolibre.com.co/",
+    "https://www.larepublica.co/"
+   ]
+  }
+ ]
+}

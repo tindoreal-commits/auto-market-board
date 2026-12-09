@@ -1,0 +1,379 @@
+{
+ "countries": [
+  {
+   "code": "US",
+   "name_zh": "美国",
+   "name_en": "United States",
+   "region": "na",
+   "currency": "USD",
+   "market_note": "10月轻型车同比增4%至132万辆，F-150与CR-V年累计仅差约3千辆；均价破5.1万美元，电动车补贴退坡后首现同比增长。",
+   "models": [
+    {
+     "name": "Ford F-Series",
+     "name_zh": "福特F系列（F-150为主）",
+     "segment": "全尺寸皮卡",
+     "price_local": 37290,
+     "price_basis": "new",
+     "price_note": "F-150 XL两驱两门起价",
+     "sales": 561508,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://s205.q4cdn.com/882619693/files/doc_news/2026/Oct/02/Ford-U-S-Q3-2026-Sales-Release.pdf"
+    },
+    {
+     "name": "Chevrolet Silverado",
+     "name_zh": "雪佛兰索罗德",
+     "segment": "全尺寸皮卡",
+     "price_local": 36900,
+     "price_basis": "new",
+     "price_note": "1500 WT两驱起价",
+     "sales": 422713,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.carwhere.com/price/chevrolet/silverado/2026"
+    },
+    {
+     "name": "Honda CR-V",
+     "name_zh": "本田CR-V",
+     "segment": "紧凑型SUV",
+     "price_local": 30920,
+     "price_basis": "new",
+     "price_note": "LX前驱版起价，不含运费",
+     "sales": 336844,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://hondanews.com/en-US/honda-automobiles/releases/release-cf005034e20eb27505fd8e6bbb056d5c-2026-honda-cr-v-pricing-and-epa-ratings-3"
+    },
+    {
+     "name": "Ram 1500",
+     "name_zh": "公羊1500",
+     "segment": "全尺寸皮卡",
+     "price_local": 40275,
+     "price_basis": "new",
+     "price_note": "Tradesman基础版起价",
+     "sales": 325348,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.billionauto.com/ram-1500"
+    },
+    {
+     "name": "Tesla Model Y",
+     "name_zh": "特斯拉Model Y",
+     "segment": "中型纯电SUV",
+     "price_local": 39990,
+     "price_basis": "new",
+     "price_note": "标准后驱版MSRP",
+     "sales": 262491,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://www.ceicdata.com/en/united-states/electric-vehicle-sales-by-brand-and-model-ytd"
+    },
+    {
+     "name": "Toyota Camry",
+     "name_zh": "丰田凯美瑞",
+     "segment": "中型轿车",
+     "price_local": 29000,
+     "price_basis": "new",
+     "price_note": "LE版起价，全系混动",
+     "sales": 260684,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://carbuzz.com/2026-toyota-camry-price/"
+    },
+    {
+     "name": "GMC Sierra",
+     "name_zh": "GMC塞拉",
+     "segment": "全尺寸皮卡",
+     "price_local": 40895,
+     "price_basis": "new",
+     "price_note": "1500 Pro两驱起价",
+     "sales": 257344,
+     "sales_period": "2026 YTD",
+     "conf": "B",
+     "source": "https://carbuying.consumerreports.org/overview/gmc/sierra-1500/"
+    },
+    {
+     "name": "Toyota RAV4",
+     "name_zh": "丰田RAV4",
+     "segment": "紧凑型SUV",
+     "price_local": 31900,
+     "price_basis": "new",
+     "price_note": "LE混动版起价",
+     "sales": 253664,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.toyota.com/phoenix/deals-incentives/rav4_apr_93e10de2-5ac5-449c-91a1-cba661753e88"
+    }
+   ],
+   "news": [
+    {
+     "title": "福特Q3：F系列前三季56.15万辆，同比降9.5%",
+     "source": "Ford Media",
+     "date": "2026-10-02",
+     "url": "https://s205.q4cdn.com/882619693/files/doc_news/2026/Oct/02/Ford-U-S-Q3-2026-Sales-Release.pdf",
+     "tag": "销量",
+     "summary": "F系列56.15万辆仍居首，CR-V以33.7万辆反超RAV4成最畅销SUV"
+    },
+    {
+     "title": "10月美国轻型车同比增4%，F-150重夺榜首",
+     "source": "GlobalData",
+     "date": "2026-11-06",
+     "url": "https://www.globaldata.com/newsletter/details/mixed-results-for-us-light-vehicle-market-in-october-in-uncertain-times_199547/",
+     "tag": "销量",
+     "summary": "F-150销4.45万居首，RAV4 3.99万第二；全年预测下调至1610万辆"
+    },
+    {
+     "title": "10月新车平均成交价5.11万美元创历史新高",
+     "source": "Kelley Blue Book",
+     "date": "2026-11-11",
+     "url": "https://tricorauto.com/auto-transaction-prices-hit-new-height/",
+     "tag": "价格",
+     "summary": "激励支出仅占成交价6.8%，低于长期平均水平"
+    },
+    {
+     "title": "F-150 Lightning停产谢幕，2027年以Fathom回归",
+     "source": "EV.com",
+     "date": "2026-09-11",
+     "url": "https://ev.com/news/ford-says-goodbye-to-the-f-150-lightning-as-an-electric-comeback-takes-shape",
+     "tag": "电动化",
+     "summary": "福特停产大型纯电皮卡，改用增程电动方案重启该细分市场"
+    },
+    {
+     "title": "11月新车广告均价5.21万美元，关税推高成本",
+     "source": "USA TODAY",
+     "date": "2026-12-02",
+     "url": "https://www.tcpalm.com/story/cars/shopping/2026/12/02/new-car-prices-2026-cheapest-brands-affordability/93051263007/",
+     "tag": "政策",
+     "summary": "均价环比微降但远高于去年同期，关税与配置升级是主因"
+    },
+    {
+     "title": "美媒：25% 进口车关税推高车价、未增就业",
+     "source": "香港文汇报",
+     "date": "2026-12-05",
+     "url": "https://www.wenweipo.com/a/202612/05/AP6b131e36e4b028ec0196cdaa.html",
+     "tag": "产业",
+     "summary": "车企亏损扩大，取消 EV 补贴与放宽油耗标准并行"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Cox Automotive",
+     "url": "https://www.coxautoinc.com/insights/",
+     "type": "行业"
+    },
+    {
+     "name": "Kelley Blue Book",
+     "url": "https://www.kbb.com/",
+     "type": "估值"
+    },
+    {
+     "name": "Cars.com",
+     "url": "https://www.cars.com/",
+     "type": "交易"
+    },
+    {
+     "name": "GlobalData",
+     "url": "https://www.globaldata.com/",
+     "type": "行业"
+    },
+    {
+     "name": "Car and Driver",
+     "url": "https://www.caranddriver.com/",
+     "type": "资讯"
+    }
+   ]
+  },
+  {
+   "code": "CA",
+   "name_zh": "加拿大",
+   "name_en": "Canada",
+   "region": "na",
+   "currency": "CAD",
+   "market_note": "10月销16.2万辆连续五月增长，RAV4与CR-V年累计仅差498辆；中国产电动车配额与对美关税谈判主导政策面。",
+   "models": [
+    {
+     "name": "Ford F-150",
+     "name_zh": "福特F-150",
+     "segment": "全尺寸皮卡",
+     "price_local": 49145,
+     "price_basis": "new",
+     "price_note": "XL四驱起价，不含运费",
+     "sales": 138470,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.ford.ca/trucks/f150/"
+    },
+    {
+     "name": "GMC Sierra",
+     "name_zh": "GMC塞拉",
+     "segment": "全尺寸皮卡",
+     "price_local": 49499,
+     "price_basis": "new",
+     "price_note": "1500 Pro两驱起价",
+     "sales": 59962,
+     "sales_period": "2025",
+     "conf": "B",
+     "source": "https://www.autotrader.ca/research/gmc/sierra-1500/"
+    },
+    {
+     "name": "Toyota RAV4",
+     "name_zh": "丰田RAV4",
+     "segment": "紧凑型SUV",
+     "price_local": 37500,
+     "price_basis": "new",
+     "price_note": "LE四驱混动起价",
+     "sales": 46444,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://media.toyota.ca/en/releases/2026/the-canadian-built-rav4-is-all-new-for-2026--and-offered-at-sugg.html"
+    },
+    {
+     "name": "Honda CR-V",
+     "name_zh": "本田CR-V",
+     "segment": "紧凑型SUV",
+     "price_local": 37075,
+     "price_basis": "new",
+     "price_note": "LX 1.5T四驱起价",
+     "sales": 45946,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.autotrader.ca/research/honda/cr-v/2026/"
+    },
+    {
+     "name": "Nissan Rogue",
+     "name_zh": "日产Rogue",
+     "segment": "紧凑型SUV",
+     "price_local": 34848,
+     "price_basis": "new",
+     "price_note": "前驱基础版起价",
+     "sales": 29490,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.nissan.ca/shopping-tools/request-internet-quote.html?modelLineCode=TTN"
+    },
+    {
+     "name": "Honda Civic",
+     "name_zh": "本田思域",
+     "segment": "紧凑型轿车",
+     "price_local": 28440,
+     "price_basis": "new",
+     "price_note": "LX轿车版起价",
+     "sales": 26218,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.autotrader.ca/research/honda/civic-sedan/2026/"
+    },
+    {
+     "name": "Toyota Corolla",
+     "name_zh": "丰田卡罗拉",
+     "segment": "紧凑型轿车",
+     "price_local": 24520,
+     "price_basis": "new",
+     "price_note": "L版起价",
+     "sales": 23144,
+     "sales_period": "2026 YTD",
+     "conf": "A",
+     "source": "https://www.toyota.ca/en/discover/news/2025/what-s-new--the-2026-toyota-corolla/"
+    },
+    {
+     "name": "Tesla Model Y",
+     "name_zh": "特斯拉Model Y",
+     "segment": "中型纯电SUV",
+     "price_local": 49990,
+     "price_basis": "new",
+     "price_note": "标准后驱版，卡在补贴5万上限内",
+     "sales": null,
+     "sales_period": null,
+     "attention": null,
+     "conf": "B",
+     "source": "https://www.autotrader.ca/editorial/car-buying-tips/best-tesla-model-in-canada-for-2026-range-price-and-practicality-compared/"
+    }
+   ],
+   "news": [
+    {
+     "title": "10月加拿大新车销量16.2万辆，连续第五个月增长",
+     "source": "DesRosiers / La Presse",
+     "date": "2026-11-04",
+     "url": "https://www.lesaffaires.com/secteurs/manufacturier/les-ventes-dautomobiles-enregistrent-une-cinquieme-hausse-selon-desrosiers/",
+     "tag": "销量",
+     "summary": "同比增1.8%，市场在关税压力下仍显韧性"
+    },
+    {
+     "title": "9月销量16.8万辆，连续第四个月同比增长",
+     "source": "DesRosiers / Canadian Auto Dealer",
+     "date": "2026-10-02",
+     "url": "https://canadianautodealer.ca/2026/10/canadian-auto-sales-gain-ground-for-fourth-straight-month/",
+     "tag": "销量",
+     "summary": "同比增3.4%，但全年累计仍比2025年低0.7%"
+    },
+    {
+     "title": "中国产电动车配额九成流向特斯拉",
+     "source": "观察者网 / CTV",
+     "date": "2026-11-30",
+     "url": "https://field.10jqka.com.cn/20261130/c682371762.shtml",
+     "tag": "政策",
+     "summary": "3月以来进口1.62万辆，关税由100%降至6.1%，配额4.9万辆"
+    },
+    {
+     "title": "电动车豪车税豁免至15万加元引发争议",
+     "source": "iPolitics",
+     "date": "2026-11-13",
+     "url": "https://www.ipolitics.ca/2026/11/13/conservatives-say-government-subsidizing-foreign-automakers-by-exempting-evs-priced-up-to-150k-from-luxury-tax/",
+     "tag": "政策",
+     "summary": "保守党批补贴外国车企；上半年电动车占销量11.8%"
+    },
+    {
+     "title": "二手车批发价连续走低，拍卖量回落",
+     "source": "Canadian Black Book",
+     "date": "2026-11-10",
+     "url": "https://www.canadianblackbook.com/market-insights/market-insights-11-10-26/",
+     "tag": "价格",
+     "summary": "周环比降0.36%，拍卖量由9339辆回落至9023辆"
+    },
+    {
+     "title": "美国拟 2027 年起对加拿大汽车加征至 50% 关税",
+     "source": "OFweek",
+     "date": "2026-12-02",
+     "url": "https://nev.ofweek.com/2026-12/ART-71008-8420-30714663.html",
+     "tag": "政策",
+     "summary": "尚未落地，美加贸易僵局持续"
+    },
+    {
+     "title": "卡尼称与美方关税谈判存在「着陆区」",
+     "source": "CBC",
+     "date": "2026-12-03",
+     "url": "https://www.cbc.ca/lite/story/9.7447297",
+     "tag": "政策",
+     "summary": "寻求下调 232 关税，汽车与钢铝业承压"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Toyota Canada Media",
+     "url": "https://media.toyota.ca/",
+     "type": "厂商"
+    },
+    {
+     "name": "Honda Canada News",
+     "url": "https://hondanews.ca/",
+     "type": "厂商"
+    },
+    {
+     "name": "AutoTrader.ca",
+     "url": "https://www.autotrader.ca/research/",
+     "type": "交易"
+    },
+    {
+     "name": "DesRosiers Automotive Consultants",
+     "url": "https://www.desrosiers.ca/",
+     "type": "协会"
+    },
+    {
+     "name": "Canadian Black Book",
+     "url": "https://www.canadianblackbook.com/market-insights/",
+     "type": "估值"
+    }
+   ]
+  }
+ ]
+}

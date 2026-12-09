@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全球车市与出口情报看板 · GLOBAL AUTO MARKET BOARD</title>
+<meta name="description" content="51 个市场的主流车型价格、销量、中国品牌份额、关税准入与海外工厂，以及本地汽车资讯聚合。">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="mark"><span>AMB</span></div>
+      <div>
+        <h1>全球车市 · 出口情报</h1>
+        <span class="sub">Auto Market &amp; Export Intelligence</span>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <div class="snap">
+      <span class="live"></span>
+      <span>快照 <b id="snapDate">—</b></span>
+      <span>·</span>
+      <span><b id="snapCount">0</b> 市场</span>
+    </div>
+    <button class="btn-ghost" id="btnMethod">口径与信源</button>
+  </div>
+  <div class="wrap" style="padding-bottom:0">
+    <nav class="tabs" role="tablist" aria-label="看板视图">
+      <button class="tab" role="tab" data-view="overview" aria-selected="true">市场总览 <span class="k" id="tabC1">—</span></button>
+      <button class="tab" role="tab" data-view="models" aria-selected="false">车型价格 <span class="k" id="tabC2">—</span></button>
+      <button class="tab" role="tab" data-view="lookup" aria-selected="false">车型查价 <span class="k" id="tabC6">—</span></button>
+      <button class="tab" role="tab" data-view="cn" aria-selected="false">中国品牌 <span class="k" id="tabC3">—</span></button>
+      <button class="tab" role="tab" data-view="intel" aria-selected="false">出口情报 <span class="k" id="tabC4">—</span></button>
+      <button class="tab" role="tab" data-view="news" aria-selected="false">资讯流 <span class="k" id="tabC5">—</span></button>
+      <button class="tab" role="tab" data-view="method" aria-selected="false">口径与信源</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= OVERVIEW ================= -->
+  <section class="view" id="view-overview" role="tabpanel">
+    <div class="hero">
+      <div>
+        <div class="eyebrow" id="heroEyebrow">51 markets · 8 regions · price + demand + china + tariff</div>
+        <h2>同一个世界，<em>不同的车价</em></h2>
+        <p class="lede" id="lede">—</p>
+      </div>
+      <div class="hero-side" id="heroSide"></div>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="panel" style="margin-top:22px">
+      <div class="panel-head">
+        <h2>价格梯度</h2>
+        <span class="hint">各国主流车型中位价 · USD · 对数刻度</span>
+        <span class="spacer"></span>
+        <span class="hint" id="ladderScale">—</span>
+      </div>
+      <div class="ladder ladder2" id="ladder"></div>
+    </div>
+
+    <div class="ov3">
+      <div class="panel">
+        <div class="panel-head"><h2>车型结构</h2><span class="hint">按细分市场</span></div>
+        <div class="donut-wrap">
+          <div id="donut"></div>
+          <div class="legend" id="donutLegend"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>读数</h2><span class="hint">自动洞察</span></div>
+        <div class="insight" id="insights"></div>
+      </div>
+      <div class="panel" id="cnMini"></div>
+    </div>
+
+    <div class="panel" id="spreadPanel" style="margin-top:18px"></div>
+
+    <div class="region-band" id="regionBand"></div>
+
+    <div class="sec-head">
+      <h3>市场卡片</h3>
+      <span class="cnt" id="ccCount">—</span>
+      <span class="spacer"></span>
+      <span class="note">点击进入该国车型明细</span>
+    </div>
+    <div class="fbar" id="ovFilters"></div>
+    <div class="cgrid" id="countryGrid"></div>
+
+    <div class="foot">
+      <div>
+        <h5>关于本看板</h5>
+        <p>价格取各国主流交易平台的可比挂价（新车起售价优先，二手市场用 3–5 年车龄典型挂价）；销量取当地汽车协会/官方机构最新完整年度或年初至今数据；无销量口径的市场用平台在售车源量作为关注度代理。中国品牌份额、关税准入与海外工厂构成出口情报层。所有折算按 2026-12-03 公开汇率。</p>
+      </div>
+      <div>
+        <h5>置信度</h5>
+        <p><span class="cdot on-a"></span> A 官方/协会 &nbsp; <span class="cdot on-b"></span> B 媒体报道 &nbsp; <span class="cdot on-c"></span> C 平台挂价估算</p>
+      </div>
+      <div>
+        <h5>汇率快照 · 1 USD =</h5>
+        <div class="fx" id="fxList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MODELS ================= -->
+  <section class="view" id="view-models" role="tabpanel" hidden>
+    <div class="sec-head" style="margin-top:6px">
+      <h3>车型价格与销量</h3>
+      <span class="cnt" id="mCount">—</span>
+      <span class="spacer"></span>
+      <span class="note">价格 = 当地挂价 · 销量 = 最新年度/年初至今</span>
+    </div>
+    <div class="fbar" id="mFilters"></div>
+    <div class="mlayout">
+      <aside class="idx" id="countryIndex" aria-label="市场索引"></aside>
+      <div id="modelDetail"></div>
+    </div>
+  </section>
+
+  <!-- ================= LOOKUP ================= -->
+  <section class="view" id="view-lookup" role="tabpanel" hidden>
+    <div class="sec-head" style="margin-top:6px">
+      <h3>车型查价</h3>
+      <span class="cnt" id="lkCount">—</span>
+      <span class="spacer"></span>
+      <span class="note">选车型 + 年限 → 各国比价 → 单国车源</span>
+    </div>
+
+    <div class="panel lk-search">
+      <div class="lk-row">
+        <div class="lk-field">
+          <label>车型</label>
+          <div class="lk-input">
+            <input id="lkModel" placeholder="输入车型，如 Corolla / Hilux / Model 3" autocomplete="off" spellcheck="false">
+            <div class="lk-sug" id="lkSug"></div>
+          </div>
+        </div>
+        <div class="lk-field">
+          <label>年限</label>
+          <div class="lk-years" id="lkYears"></div>
+        </div>
+      </div>
+      <div class="lk-row" style="margin-top:12px">
+        <div class="lk-field" style="grid-column:1/-1">
+          <label>国家</label>
+          <div class="lk-countries" id="lkCountries"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel lk-lib">
+      <div class="panel-head">
+        <h2>车型库</h2>
+        <span class="hint" id="lkLibHint">—</span>
+        <span class="spacer"></span>
+        <span class="hint">点击切换 · 其余车型可在「车型价格」查参考价</span>
+      </div>
+      <div class="lk-models" id="lkModels"></div>
+    </div>
+
+    <div id="lkResult"></div>
+  </section>
+
+  <!-- ================= CHINA BRANDS ================= -->
+  <section class="view" id="view-cn" role="tabpanel" hidden>
+    <div class="sec-head" style="margin-top:6px">
+      <h3>中国品牌海外表现</h3>
+      <span class="cnt" id="cnCount">—</span>
+      <span class="spacer"></span>
+      <span class="note">份额 = 中国品牌合计乘用车市场份额</span>
+    </div>
+    <div class="kpis" id="cnKpis"></div>
+    <div class="ov-grid cn-grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>分市场表现</h2>
+          <span class="hint" id="cnSortHint">按份额排序</span>
+          <span class="spacer"></span>
+          <button class="chip" data-cnsort="share" aria-pressed="true">份额</button>
+          <button class="chip" data-cnsort="sales" aria-pressed="false">销量</button>
+          <button class="chip" data-cnsort="yoy" aria-pressed="false">同比</button>
+          <span class="hint" id="cnTableHint">—</span>
+        </div>
+        <div class="tscroll">
+          <table class="mtable ctable" id="cnTable">
+            <thead><tr>
+              <th>市场</th><th style="text-align:right">份额</th><th style="text-align:right">销量</th>
+              <th style="text-align:right">同比</th><th>头部品牌</th><th>代表车型 · 当地价</th><th style="text-align:center">置信</th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>品牌榜</h2><span class="hint">按覆盖市场数</span></div>
+        <div id="cnBrands"></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:18px">
+      <div class="panel-head"><h2>份额分布</h2><span class="hint">中国品牌在各市场的份额 · 按区域着色</span><span class="spacer"></span><span class="hint" id="cnBarHint">—</span></div>
+      <div class="cnbars" id="cnBars"></div>
+    </div>
+    <div class="panel" style="margin-top:18px">
+      <div class="panel-head"><h2>关税 × 份额</h2><span class="hint">横轴 = 中国产整车关税，纵轴 = 中国品牌份额；点大小 = 市场体量</span></div>
+      <div id="cnScatter" style="padding:10px 16px 16px"></div>
+    </div>
+  </section>
+
+  <!-- ================= EXPORT INTEL ================= -->
+  <section class="view" id="view-intel" role="tabpanel" hidden>
+    <div class="sec-head" style="margin-top:6px">
+      <h3>出口情报</h3>
+      <span class="cnt" id="intelCount">—</span>
+      <span class="spacer"></span>
+      <span class="note">关税 / 准入 / 进口结构 / 海外工厂</span>
+    </div>
+    <div class="kpis" id="intelKpis"></div>
+    <div class="fbar" id="intelFilters"></div>
+    <div class="panel">
+      <div class="panel-head"><h2>关税与准入</h2><span class="hint">中国产乘用车 · 整车进口</span><span class="spacer"></span><span class="hint" id="tariffHint">—</span></div>
+      <div class="tscroll">
+        <table class="mtable ttable" id="tariffTable">
+          <thead><tr>
+            <th>市场</th><th>燃油车关税</th><th>电动车附加</th><th>非关税壁垒</th>
+            <th style="text-align:right">进口新车</th><th style="text-align:right">进口二手</th>
+            <th style="text-align:right">中国份额</th><th>本地工厂</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="ov-grid intel-grid">
+      <div class="panel">
+        <div class="panel-head"><h2>海外工厂</h2><span class="hint">中国车企整车 / KD · 产能与进度</span><span class="spacer"></span><span class="hint" id="factoryHint">—</span></div>
+        <div class="tscroll">
+          <table class="mtable ftable" id="factoryTable">
+            <thead><tr><th>车企</th><th>地点</th><th>类型</th><th>状态</th><th style="text-align:right">年产能</th><th>SOP</th><th>产品</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>政策预警</h2><span class="hint">高影响优先</span></div>
+        <div class="insight" id="intelAlerts"></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:18px">
+      <div style="padding:14px 18px;font-size:11.5px;color:var(--ink-3);line-height:1.7" id="intelNote"></div>
+    </div>
+  </section>
+
+  <!-- ================= NEWS ================= -->
+  <section class="view" id="view-news" role="tabpanel" hidden>
+    <div class="sec-head" style="margin-top:6px">
+      <h3>汽车资讯流</h3>
+      <span class="cnt" id="nCount">—</span>
+      <span class="spacer"></span>
+      <span class="note">来自各国本地汽车媒体 · 按时间倒序</span>
+    </div>
+    <div class="fbar" id="nFilters"></div>
+    <div class="news-hero" id="newsHero"></div>
+    <div class="ngrid" id="newsGrid"></div>
+  </section>
+
+  <!-- ================= METHOD ================= -->
+  <section class="view" id="view-method" role="tabpanel" hidden>
+    <div class="sec-head" style="margin-top:6px"><h3>口径、信源与局限</h3></div>
+    <div class="ov-grid method-grid">
+      <div class="panel">
+        <div class="panel-head"><h2>数据口径</h2></div>
+        <div style="padding:16px 18px;font-size:12.5px;color:var(--ink-2);line-height:1.8">
+          <p style="margin:0 0 12px"><b style="color:var(--ink)">价格</b>：以各国主流交易平台（Auto Trader、Otomoto、Mercado Libre、Dubizzle、Drom、mobile.de 等）的在售挂价为口径。新车市场取厂商建议零售起价/最低配；二手主导市场（伊朗、肯尼亚、尼日利亚、格鲁吉亚、亚美尼亚、中亚、西非）取 3–5 年车龄、主流里程的典型挂价。挂价含当地税费，不含保险与上牌杂费；跨境对比仅作量级参考。</p>
+          <p style="margin:0 0 12px"><b style="color:var(--ink)">销量</b>：优先采用各国汽车工业协会/官方登记数据（SMMT、KBA、Fenabrave、Naamsa、VFACTS、Autostat、PAMA、JADA、TAIA 等）的 2025 全年或 2026 年初至今数字。协会只发布品牌/集团口径时，车型数字取媒体引用值。</p>
+          <p style="margin:0 0 12px"><b style="color:var(--ink)">中国品牌份额</b>：指中国品牌（含 MG、Jaecoo/Omoda、Belgee 等中资控股品牌）合计乘用车市场份额；俄罗斯的 Tenet、Moskvich 等「中国平台品牌」按当地统计口径处理并在备注说明。</p>
+          <p style="margin:0 0 12px"><b style="color:var(--ink)">关注度</b>：无公开车型销量的小市场，用交易平台在售车源数（listing count）作代理指标，单位为「条」，不与销量混用。</p>
+          <p style="margin:0"><b style="color:var(--ink)">汇率</b>：2026-12-03 公开中间价（exchangerate-api）。伊朗里亚尔、土库曼马纳特存在官方与市场双轨，折算值波动大，仅作量级参考，跨国价差榜已剔除这两个市场。</p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>已知局限</h2></div>
+        <div style="padding:16px 18px;font-size:12.5px;color:var(--ink-2);line-height:1.8">
+          <p style="margin:0 0 12px">① 各国销量统计口径不同（乘用车 / 含轻型商用车 / 上牌量 vs 批发量），跨国排名不可直接相加。</p>
+          <p style="margin:0 0 12px">② 同一车型配置差异极大（海湾高配、南亚低配），价格对比需回到具体配置；跨国价差只比较新车口径，并按车型或「品牌×级别」聚合。</p>
+          <p style="margin:0 0 12px">③ 关税为最惠国/协定税率，实际清关还叠加增值税、消费税、反倾销与本地认证成本；本表不含到岸价测算。</p>
+          <p style="margin:0 0 12px">④ 海外工厂以公开报道为准，产能为设计值，投产时间可能推迟；部分 KD 项目未披露产能。</p>
+          <p style="margin:0 0 12px">⑤ 部分市场（土库曼斯坦、吉尔吉斯斯坦、西非）公开数据稀缺，样本小、置信度标为 C。</p>
+          <p style="margin:0">⑥ 快照时间 <span id="snapNote">—</span>。促销、汇率与库存变动会使实际成交价偏离本表，跨境操作前请复核。</p>
+        </div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:18px">
+      <div class="panel-head"><h2>信源清单</h2><span class="hint">交易平台 / 行业机构 / 本地媒体 / 出口情报台</span></div>
+      <div id="sourceList" style="padding:6px 0"></div>
+    </div>
+  </section>
+
+</main>
+
+<div id="tip" role="tooltip"></div>
+<script>window.__DATA__ = /*__DATA__*/ null;</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

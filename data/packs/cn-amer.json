@@ -1,0 +1,19 @@
+{"countries":[
+{"code":"US","cn":{"share":0.0,"period":"2026 YTD","brands":[{"name":"BYD","share":0.0},{"name":"Geely","share":0.0},{"name":"Chery","share":0.0}],"models":[],"note":"100%关税+联网车禁令，零售近乎为零","source":"https://www.thetruthaboutcars.com/cars/news-blog/u-s-plots-legislation-banning-sale-of-chinese-vehicles-45137299","conf":"A"}},
+{"code":"CA","cn":{"share":0.0,"period":"2026 YTD","brands":[{"name":"BYD","share":0.0},{"name":"Chery","share":0.0},{"name":"Geely","share":0.0}],"models":[],"note":"4.9万配额仅用1/3，10月零进口","source":"https://www.scmp.com/economy/china-economy/article/3376425/why-chinese-ev-makers-drive-cash-canadas-low-tariffs-has-hit-car-sales-snags","conf":"B"}},
+{"code":"MX","cn":{"share":17.0,"sales":137000,"period":"2026 YTD","yoy":30,"brands":[{"name":"BYD","sales":45296,"share":3.5,"yoy":-2},{"name":"Geely","sales":40310,"share":3.1,"yoy":164},{"name":"MG","sales":36019,"share":2.8}],
+"models":[{"brand":"BYD","model":"Dolphin Mini","price_local":399800,"price_basis":"new"},{"brand":"MG","model":"MG4 Electric","price_local":469900,"price_basis":"new"},{"brand":"Geely","model":"Coolray Plus","price_local":399990,"price_basis":"new"}],
+"note":"上半年17%；10月关税升至50%","source":"https://k.sina.com.cn/article_3057540037_b63e5bc502001uul0.html","conf":"B"}},
+{"code":"BR","cn":{"share":19.1,"sales":460902,"period":"2026 YTD","yoy":110,"brands":[{"name":"BYD","sales":193227,"share":7.7,"yoy":119},{"name":"GWM","sales":74183,"share":2.9,"yoy":70},{"name":"Chery","sales":63795,"share":2.5,"yoy":40},{"name":"Omoda/Jaecoo","sales":40000,"share":1.6}],
+"models":[{"brand":"BYD","model":"Dolphin Mini","price_local":118990,"price_basis":"new"},{"brand":"GWM","model":"Haval H6","price_local":223000,"price_basis":"new"},{"brand":"Chery","model":"Tiggo 7 Pro","price_local":164990,"price_basis":"new"}],
+"note":"1-10月，份额19.1%","source":"https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/emplacamentos-tem-2o-melhor-acumulado-da-historia-e-chineses-ja-sao-19/","conf":"B"}},
+{"code":"AR","cn":{"share":10.0,"sales":40000,"period":"2026 YTD","yoy":300,"brands":[{"name":"BYD","sales":12250,"share":2.8},{"name":"BAIC","sales":7582,"share":1.8},{"name":"Chery","sales":4954,"share":1.1,"yoy":863}],
+"models":[{"brand":"BYD","model":"Dolphin Mini","price_local":35990000,"price_basis":"new"},{"brand":"Chery","model":"Tiggo 4","price_local":41800000,"price_basis":"new"}],
+"note":"1-9月4万台；11月BYD占3.4%","source":"https://www.clarin.com/autos/autos-chinos-0-km-alcanzan-fabrica-argentina_0_74iD3yIvep.html","conf":"B"}},
+{"code":"CL","cn":{"share":34.2,"sales":91618,"period":"2026 YTD","yoy":15,"brands":[{"name":"GWM","sales":12749,"share":4.8,"yoy":-15},{"name":"Changan","sales":11739,"share":4.4,"yoy":4},{"name":"MG","sales":9691,"share":3.6},{"name":"Chery","sales":7708,"share":2.9,"yoy":7},{"name":"Jetour","sales":6557,"share":2.4}],
+"models":[{"brand":"BYD","model":"Dolphin Mini","price_local":14990000,"price_basis":"new"},{"brand":"Chery","model":"Tiggo 7","price_local":15990000,"price_basis":"new"}],
+"note":"1-10月，34个中国品牌","source":"https://efectochina.cl/economia/autos-chinos-chile-ventas-octubre-2026/","conf":"A"}},
+{"code":"CO","cn":{"share":11.9,"sales":33184,"period":"2026 YTD","brands":[{"name":"BYD","sales":10371,"share":3.7,"yoy":28},{"name":"Chery","sales":4934,"share":1.8,"yoy":280},{"name":"MG"}],
+"models":[{"brand":"BYD","model":"Dolphin Mini","price_local":79900000,"price_basis":"new"},{"brand":"BYD","model":"Yuan Up","price_local":99990000,"price_basis":"new"},{"brand":"Chery","model":"Tiggo 4 CSH","price_local":104990000,"price_basis":"new"}],
+"note":"1-10月7家合计；10月16.3%","source":"https://www.sohu.com/a/1108613803_236796","conf":"B"}}
+]}

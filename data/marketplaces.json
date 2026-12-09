@@ -1,0 +1,22 @@
+{"marketplaces":[
+{"code":"AE","name":"DubiCars","url":"https://www.dubicars.com","search":"https://www.dubicars.com/search?q={q}"},
+{"code":"AR","name":"Mercado Libre","url":"https://autos.mercadolibre.com.ar","search":"https://autos.mercadolibre.com.ar/{q}_NoIndex_True"},
+{"code":"BR","name":"OLX","url":"https://www.olx.com.br","search":"https://www.olx.com.br/autos-e-pecas/carros-vans-e-utilitarios?q={q}"},
+{"code":"CA","name":"AutoTrader.ca","url":"https://www.autotrader.ca","search":"https://www.autotrader.ca/cars/?kw={q}"},
+{"code":"CL","name":"Mercado Libre","url":"https://autos.mercadolibre.cl","search":"https://autos.mercadolibre.cl/{q}_NoIndex_True"},
+{"code":"DE","name":"AutoScout24","url":"https://www.autoscout24.de","search":"https://www.autoscout24.de/lst?atype=C&q={q}"},
+{"code":"ES","name":"coches.net","url":"https://www.coches.net","search":"https://www.coches.net/segunda-mano/?keywords={q}"},
+{"code":"FR","name":"AutoScout24","url":"https://www.autoscout24.fr","search":"https://www.autoscout24.fr/lst?atype=C&q={q}"},
+{"code":"GB","name":"Gumtree","url":"https://www.gumtree.com","search":"https://www.gumtree.com/search?q={q}&category=cars"},
+{"code":"IT","name":"Subito","url":"https://www.subito.it","search":"https://www.subito.it/annunci-italia/vendita/auto/?q={q}"},
+{"code":"MX","name":"Mercado Libre","url":"https://autos.mercadolibre.com.mx","search":"https://autos.mercadolibre.com.mx/{q}_NoIndex_True"},
+{"code":"NL","name":"Marktplaats","url":"https://www.marktplaats.nl","search":"https://www.marktplaats.nl/q/{q}/"},
+{"code":"NO","name":"FINN.no","url":"https://www.finn.no","search":"https://www.finn.no/mobility/search/car?q={q}"},
+{"code":"PL","name":"Otomoto","url":"https://www.otomoto.pl","search":"https://www.otomoto.pl/osobowe?search%5Bq%5D={q}"},
+{"code":"SA","name":"Haraj","url":"https://haraj.com.sa","search":"https://haraj.com.sa/search/{q}/"},
+{"code":"US","name":"AutoTempest","url":"https://www.autotempest.com","search":"https://www.autotempest.com/results?q={q}"},
+{"code":"ZA","name":"Cars.co.za","url":"https://www.cars.co.za","search":"https://www.cars.co.za/usedcars/?q={q}"},
+{"code":"RU","name":"Drom","url":"https://auto.drom.ru","search":"https://auto.drom.ru/search/?q={q}","verified":false},
+{"code":"KZ","name":"Kolesa","url":"https://kolesa.kz","search":"https://kolesa.kz/cars/?q={q}","verified":false},
+{"code":"CO","name":"Mercado Libre","url":"https://autos.mercadolibre.com.co","search":"https://autos.mercadolibre.com.co/{q}_NoIndex_True","verified":false}
+]}
