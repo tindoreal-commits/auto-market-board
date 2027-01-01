@@ -1,55 +1,55 @@
 {
  "meta": {
-  "snapshot": "2026-12-16",
-  "fxDate": "2026-12-16",
+  "snapshot": "2026-12-31",
+  "fxDate": "2026-12-31",
   "source": "exchangerate-api.com",
   "fx": {
    "USD": 1.0,
-   "GBP": 0.778859,
-   "EUR": 0.929738,
-   "PLN": 4.148624,
-   "HUF": 342.364292,
-   "NOK": 10.096643,
-   "CAD": 1.442207,
-   "MXN": 19.874389,
-   "BRL": 5.780241,
-   "ARS": 1627.9758,
-   "CLP": 1031.427894,
-   "COP": 3520.785716,
+   "GBP": 0.786873,
+   "EUR": 0.943107,
+   "PLN": 4.189464,
+   "HUF": 343.026142,
+   "NOK": 10.010484,
+   "CAD": 1.4419,
+   "MXN": 19.985692,
+   "BRL": 5.685033,
+   "ARS": 1628.805,
+   "CLP": 1027.243919,
+   "COP": 3417.346527,
    "AED": 3.6725,
    "SAR": 3.75,
-   "TRY": 51.273343,
-   "ILS": 3.380885,
-   "KWD": 0.313308,
+   "TRY": 51.743979,
+   "ILS": 3.328642,
+   "KWD": 0.312057,
    "QAR": 3.64,
    "JOD": 0.709,
-   "ZAR": 17.621882,
-   "EGP": 54.243576,
-   "MAD": 10.251862,
-   "KES": 130.312603,
-   "NGN": 1386.723494,
-   "GHS": 11.967843,
-   "TZS": 2695.483802,
-   "CNY": 6.707307,
-   "JPY": 161.875849,
-   "KRW": 1340.713379,
-   "THB": 33.964058,
-   "IDR": 18432.534751,
-   "MYR": 4.179743,
-   "VND": 26036.55065,
-   "AUD": 1.553391,
-   "NZD": 1.866278,
-   "RUB": 82.927092,
-   "BYN": 3.034305,
-   "KZT": 467.517235,
-   "UZS": 12250.100693,
-   "KGS": 87.48015,
-   "TMT": 3.500895,
-   "GEL": 2.588972,
-   "AMD": 359.270566,
-   "IRR": 1884858.087321,
-   "PKR": 276.841427,
-   "RSD": 109.603216
+   "ZAR": 17.954529,
+   "EGP": 53.44689,
+   "MAD": 10.288263,
+   "KES": 129.922545,
+   "NGN": 1387.9896,
+   "GHS": 11.955591,
+   "TZS": 2804.571376,
+   "CNY": 6.675404,
+   "JPY": 162.461095,
+   "KRW": 1333.88472,
+   "THB": 33.99453,
+   "IDR": 18498.618612,
+   "MYR": 4.167022,
+   "VND": 25947.578068,
+   "AUD": 1.544765,
+   "NZD": 1.868712,
+   "RUB": 82.60127,
+   "BYN": 3.01199,
+   "KZT": 452.527123,
+   "UZS": 12150.303779,
+   "KGS": 87.422454,
+   "TMT": 3.497737,
+   "GEL": 2.583189,
+   "AMD": 356.755364,
+   "IRR": 2041445.723581,
+   "PKR": 276.474191,
+   "RSD": 110.7616
   },
   "intel": {
    "asOf": "2026-12-03",
@@ -794,7 +794,7 @@
    ],
    "name_en": "United Kingdom",
    "region": "europe",
-   "fx": 0.778859,
+   "fx": 0.786873,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -1033,7 +1033,7 @@
     }
    ],
    "region": "europe",
-   "fx": 0.929738,
+   "fx": 0.943107,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -1252,7 +1252,7 @@
     }
    ],
    "region": "europe",
-   "fx": 0.929738,
+   "fx": 0.943107,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -1459,7 +1459,7 @@
     }
    ],
    "region": "europe",
-   "fx": 0.929738,
+   "fx": 0.943107,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -1672,7 +1672,7 @@
     }
    ],
    "region": "europe",
-   "fx": 0.929738,
+   "fx": 0.943107,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -1848,7 +1848,7 @@
     }
    ],
    "region": "europe",
-   "fx": 0.929738,
+   "fx": 0.943107,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -2049,7 +2049,7 @@
     }
    ],
    "region": "europe",
-   "fx": 0.929738,
+   "fx": 0.943107,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -2244,7 +2244,7 @@
     }
    ],
    "region": "europe",
-   "fx": 10.096643,
+   "fx": 10.010484,
    "intel": {
     "tariff": "0%",
     "tariff_pct": 0.0,
@@ -2472,7 +2472,7 @@
    ],
    "name_en": "Poland",
    "region": "europe",
-   "fx": 4.148624,
+   "fx": 4.189464,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -2689,7 +2689,7 @@
    ],
    "name_en": "Hungary",
    "region": "europe",
-   "fx": 342.364292,
+   "fx": 343.026142,
    "intel": {
     "tariff": "10%",
     "tariff_pct": 10.0,
@@ -2900,7 +2900,7 @@
    ],
    "name_en": "Serbia",
    "region": "europe",
-   "fx": 0.929738,
+   "fx": 0.943107,
    "intel": {
     "tariff": "0%",
     "tariff_pct": 0.0,
@@ -3376,7 +3376,7 @@
     }
    ],
    "region": "na",
-   "fx": 1.442207,
+   "fx": 1.4419,
    "intel": {
     "tariff": "6.1%",
     "tariff_pct": 6.1,
@@ -3595,7 +3595,7 @@
    ],
    "name_en": "Mexico",
    "region": "latam",
-   "fx": 19.874389,
+   "fx": 19.985692,
    "intel": {
     "tariff": "50%",
     "tariff_pct": 50.0,
@@ -3820,7 +3820,7 @@
    ],
    "name_en": "Brazil",
    "region": "latam",
-   "fx": 5.780241,
+   "fx": 5.685033,
    "intel": {
     "tariff": "35%",
     "tariff_pct": 35.0,
@@ -4025,7 +4025,7 @@
    ],
    "name_en": "Argentina",
    "region": "latam",
-   "fx": 1627.9758,
+   "fx": 1628.805,
    "intel": {
     "tariff": "35%",
     "tariff_pct": 35.0,
@@ -4242,7 +4242,7 @@
    ],
    "name_en": "Chile",
    "region": "latam",
-   "fx": 1031.427894,
+   "fx": 1027.243919,
    "intel": {
     "tariff": "0%",
     "tariff_pct": 0.0,
@@ -4453,7 +4453,7 @@
    ],
    "name_en": "Colombia",
    "region": "latam",
-   "fx": 3520.785716,
+   "fx": 3417.346527,
    "intel": {
     "tariff": "40%",
     "tariff_pct": 40.0,
@@ -5063,7 +5063,7 @@
     }
    ],
    "region": "mena",
-   "fx": 51.273343,
+   "fx": 51.743979,
    "intel": {
     "tariff": "10%+25%",
     "tariff_pct": 10.0,
@@ -5249,7 +5249,7 @@
     }
    ],
    "region": "mena",
-   "fx": 3.380885,
+   "fx": 3.328642,
    "intel": {
     "tariff": "50%",
     "tariff_pct": 50.0,
@@ -5417,7 +5417,7 @@
     }
    ],
    "region": "mena",
-   "fx": 0.313308,
+   "fx": 0.312057,
    "intel": {
     "tariff": "5%",
     "tariff_pct": 5.0,
@@ -5931,7 +5931,7 @@
    ],
    "name_en": "South Africa",
    "region": "mena",
-   "fx": 17.621882,
+   "fx": 17.954529,
    "intel": {
     "tariff": "25%",
     "tariff_pct": 25.0,
@@ -6142,7 +6142,7 @@
    ],
    "name_en": "Egypt",
    "region": "mena",
-   "fx": 54.243576,
+   "fx": 53.44689,
    "intel": {
     "tariff": "40%/135%",
     "tariff_pct": 40.0,
@@ -6326,7 +6326,7 @@
    ],
    "name_en": "Morocco",
    "region": "mena",
-   "fx": 10.251862,
+   "fx": 10.288263,
    "intel": {
     "tariff": "2.5%~30%",
     "tariff_pct": 30.0,
@@ -6520,7 +6520,7 @@
    ],
    "name_en": "Kenya",
    "region": "mena",
-   "fx": 130.312603,
+   "fx": 129.922545,
    "intel": {
     "tariff": "25%",
     "tariff_pct": 25.0,
@@ -6720,7 +6720,7 @@
    ],
    "name_en": "Nigeria",
    "region": "mena",
-   "fx": 1386.723494,
+   "fx": 1387.9896,
    "intel": {
     "tariff": "40%",
     "tariff_pct": 40.0,
@@ -6856,7 +6856,7 @@
     }
    ],
    "region": "mena",
-   "fx": 11.967843,
+   "fx": 11.955591,
    "cn": null,
    "intel": {
     "tariff": "5%~20%",
@@ -6993,7 +6993,7 @@
     }
    ],
    "region": "mena",
-   "fx": 2695.483802,
+   "fx": 2804.571376,
    "cn": null,
    "intel": {
     "tariff": "25%",
@@ -7198,7 +7198,7 @@
     }
    ],
    "region": "apac",
-   "fx": 6.707307,
+   "fx": 6.675404,
    "intel": {
     "tariff": "15%",
     "tariff_pct": 15.0,
@@ -7368,7 +7368,7 @@
     }
    ],
    "region": "apac",
-   "fx": 161.875849,
+   "fx": 162.461095,
    "intel": null
   },
   {
@@ -7533,7 +7533,7 @@
     }
    ],
    "region": "apac",
-   "fx": 1340.713379,
+   "fx": 1333.88472,
    "intel": null
   },
   {
@@ -7720,7 +7720,7 @@
     }
    ],
    "region": "apac",
-   "fx": 33.964058,
+   "fx": 33.99453,
    "intel": null
   },
   {
@@ -7907,7 +7907,7 @@
     }
    ],
    "region": "apac",
-   "fx": 18432.534751,
+   "fx": 18498.618612,
    "intel": null
   },
   {
@@ -8078,7 +8078,7 @@
     }
    ],
    "region": "apac",
-   "fx": 4.179743,
+   "fx": 4.167022,
    "intel": null
   },
   {
@@ -8249,7 +8249,7 @@
     }
    ],
    "region": "apac",
-   "fx": 26036.55065,
+   "fx": 25947.578068,
    "intel": null
   },
   {
@@ -8450,7 +8450,7 @@
    ],
    "name_en": "Australia",
    "region": "oceania",
-   "fx": 1.553391,
+   "fx": 1.544765,
    "intel": {
     "tariff": "0%",
     "tariff_pct": 0.0,
@@ -8650,7 +8650,7 @@
    ],
    "name_en": "New Zealand",
    "region": "oceania",
-   "fx": 1.866278,
+   "fx": 1.868712,
    "intel": {
     "tariff": "0%",
     "tariff_pct": 0.0,
@@ -8881,7 +8881,7 @@
    },
    "name_en": "Russia",
    "region": "cis",
-   "fx": 82.927092,
+   "fx": 82.60127,
    "intel": {
     "tariff": "15%",
     "tariff_pct": 15.0,
@@ -9098,7 +9098,7 @@
    },
    "name_en": "Belarus",
    "region": "cis",
-   "fx": 3.034305,
+   "fx": 3.01199,
    "intel": {
     "tariff": "15%",
     "tariff_pct": 15.0,
@@ -9321,7 +9321,7 @@
    },
    "name_en": "Kazakhstan",
    "region": "cis",
-   "fx": 467.517235,
+   "fx": 452.527123,
    "intel": {
     "tariff": "15%",
     "tariff_pct": 15.0,
@@ -9538,7 +9538,7 @@
    },
    "name_en": "Uzbekistan",
    "region": "cis",
-   "fx": 12250.100693,
+   "fx": 12150.303779,
    "intel": {
     "tariff": "15%+0.40 美元/cc",
     "tariff_pct": 15.0,
@@ -9743,7 +9743,7 @@
    },
    "name_en": "Kyrgyzstan",
    "region": "cis",
-   "fx": 87.48015,
+   "fx": 87.422454,
    "intel": {
     "tariff": "15%",
     "tariff_pct": 15.0,
@@ -9887,7 +9887,7 @@
    ],
    "name_en": "Turkmenistan",
    "region": "cis",
-   "fx": 3.500895,
+   "fx": 3.497737,
    "cn": null,
    "intel": {
     "tariff": null,
@@ -10050,7 +10050,7 @@
    ],
    "name_en": "Georgia",
    "region": "sasia",
-   "fx": 2.588972,
+   "fx": 2.583189,
    "cn": null,
    "intel": {
     "tariff": "0%",
@@ -10213,7 +10213,7 @@
    ],
    "name_en": "Armenia",
    "region": "sasia",
-   "fx": 359.270566,
+   "fx": 356.755364,
    "cn": null,
    "intel": {
     "tariff": "15%",
@@ -10419,7 +10419,7 @@
    },
    "name_en": "Iran",
    "region": "sasia",
-   "fx": 1884858.087321,
+   "fx": 2041445.723581,
    "intel": {
     "tariff": "15%~145%",
     "tariff_pct": 15.0,
@@ -10630,7 +10630,7 @@
    },
    "name_en": "Pakistan",
    "region": "sasia",
-   "fx": 276.841427,
+   "fx": 276.474191,
    "intel": {
     "tariff": "50%",
     "tariff_pct": 50.0,
